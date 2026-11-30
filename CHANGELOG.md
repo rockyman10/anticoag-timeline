@@ -2,6 +2,10 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-11-30 — OCEANIC-STROKE label rate units and bleeding wording
+
+- OCEANIC-STROKE: added per-100-person-years units to SUNHARBO label bleeding rates and softened 'higher' to match the label; no numbers changed.
+
 ## 2026-11-28 — Trial snapshot Deeper detail pilot and five-card corrections
 
 - ARISTOTLE, RE-LY, ROCKET AF, ENGAGE AF-TIMI 48 and AUGUSTUS now have a collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT, trial dosing vs the current U.S. label, TTR, conduct, funding, limitations), with each number tied to a page or table source note. scripts/verify-detail.js was added, and "sourceNotes" was added to TRIAL_ATTRIBUTED in scripts/verify-integrity.js.

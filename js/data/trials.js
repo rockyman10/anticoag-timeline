@@ -10291,7 +10291,7 @@ window.ANTICOAG_TRIALS = [
     "intervention": "Asundexian 50 mg daily + planned antiplatelet therapy.",
     "comparator": "Placebo + antiplatelet.",
     "primaryResult": "Ischemic stroke 6.2% vs 8.4%. HR 0.74 (95% CI 0.65–0.84). P<0.001.",
-    "safety": "ISTH major bleeding 1.9% vs 1.7%. No significant overall increase. The U.S. label reports higher ISTH major bleeding within 90 days of starting (4.5 vs 3.1 per 100 person-years; HR 1.46, 95% CI 0.99–2.16), in patients older than 75 (2.6 vs 1.7) and in high-risk TIA (2.9 vs 1.0), and more GI bleeding (2.7 vs 2.1 per 100 patient-years; HR 1.3, 95% CI 1.0–1.6).",
+    "safety": "ISTH major bleeding 1.9% vs 1.7%. No significant overall increase. The U.S. label reports ISTH major bleeding within 90 days of starting of 4.5 vs 3.1 per 100 person-years (HR 1.46, 95% CI 0.99–2.16), and 2.6 vs 1.7 per 100 person-years in patients older than 75 and 2.9 vs 1.0 per 100 person-years in high-risk TIA (no confidence intervals given for these subgroups). It reports more GI bleeding (2.7 vs 2.1 per 100 patient-years; HR 1.3, 95% CI 1.0–1.6).",
     "takeaway": "First positive phase 3 FXIa hard-outcome win. As add-on after noncardioembolic stroke.",
     "cite": "Sharma M, et al. N Engl J Med. 2026;394:1467-1479. SUNHARBO (asundexian). DailyMed setid f48aee87-69a8-45a6-afa5-0917807efb70. Effective 2026-11-09. NDA221291. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f48aee87-69a8-45a6-afa5-0917807efb70",
     "doi": "10.1056/NEJMoa2513880",
@@ -10318,7 +10318,7 @@ window.ANTICOAG_TRIALS = [
         "source": "OCEANIC-STROKE"
       },
       {
-        "text": "Did it add major bleeding? Not significantly overall. The U.S. label reports higher bleeding in the first 90 days, in patients older than 75, in high-risk TIA, and for GI bleeding (see Safety).",
+        "text": "Did it add major bleeding? Not significantly overall. The U.S. label reports numerically higher major bleeding rates in the first 90 days, in patients older than 75 and in high-risk TIA, and more GI bleeding (see Safety).",
         "source": "OCEANIC-STROKE"
       }
     ],

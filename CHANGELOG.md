@@ -2,6 +2,10 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-11-30 — OCEANIC-STROKE label rate units and bleeding wording
+
+- OCEANIC-STROKE: added per-100-person-years units to SUNHARBO label bleeding rates and softened 'higher' to match the label; no numbers changed.
+
 ## 2026-11-28 — Deeper detail for six VTE DOAC trials and three corrections on two cards
 
 - RE-COVER, EINSTEIN-DVT (with the Continued Treatment Study), EINSTEIN-PE, AMPLIFY, Hokusai-VTE and AMPLIFY-EXT now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT, trial dosing vs the current U.S. label, TTR where reported, conduct, funding, limitations), with each number tied to a page, table or figure source note from the full paper, its NEJM supplement or the current U.S. label (PRADAXA v48, XARELTO v65, ELIQUIS v39, SAVAYSA v28).

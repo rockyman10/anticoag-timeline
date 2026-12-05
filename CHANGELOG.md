@@ -6,6 +6,12 @@ Newest first. Record site changes here. The site does not render this file.
 
 - OCEANIC-STROKE: added per-100-person-years units to SUNHARBO label bleeding rates and softened 'higher' to match the label; no numbers changed.
 
+## 2026-11-28 — Deeper detail for six VTE DOAC trials and three corrections on two cards
+
+- RE-COVER, EINSTEIN-DVT (with the Continued Treatment Study), EINSTEIN-PE, AMPLIFY, Hokusai-VTE and AMPLIFY-EXT now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT, trial dosing vs the current U.S. label, TTR where reported, conduct, funding, limitations), with each number tied to a page, table or figure source note from the full paper, its NEJM supplement or the current U.S. label (PRADAXA v48, XARELTO v65, ELIQUIS v39, SAVAYSA v28).
+- Existing-card wording corrected from the same sources: AMPLIFY-EXT primary result now states the prespecified primary outcome (recurrent VTE or death from any cause, 3.8% and 4.2% vs 11.6%; P<0.001 for both is in Results, pp.703–704, not in Table 2) before recurrent VTE or VTE-related death (1.7% and 1.7% vs 8.8%), and strengths now say major bleeding was uncommon in all groups (0.2% and 0.1% vs 0.5% with placebo; 7 events in total). Hokusai-VTE design notes say weight 60 kg or less for the 30 mg dose, as in the paper's Methods and the SAVAYSA label.
+- The same strings are in the Capacitor copies. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-11-28 — Trial snapshot Deeper detail pilot and five-card corrections
 
 - ARISTOTLE, RE-LY, ROCKET AF, ENGAGE AF-TIMI 48 and AUGUSTUS now have a collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT, trial dosing vs the current U.S. label, TTR, conduct, funding, limitations), with each number tied to a page or table source note. scripts/verify-detail.js was added, and "sourceNotes" was added to TRIAL_ATTRIBUTED in scripts/verify-integrity.js.

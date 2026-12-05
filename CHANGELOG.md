@@ -2,6 +2,10 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-05 — KN060
+
+- KN060: added phase 2 factor XI card (TKR), abstract and registry sourced.
+
 ## 2026-11-30 — OCEANIC-STROKE label rate units and bleeding wording
 
 - OCEANIC-STROKE: added per-100-person-years units to SUNHARBO label bleeding rates and softened 'higher' to match the label; no numbers changed.

@@ -2,6 +2,10 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-05 — CACP explanation letters follow the shuffled choices
+
+- Study practice and missed-item review rewrite Choice, Option, and Answer letters, parenthetical letters, and "A is incorrect" to the letter shown on that choice after the display shuffle. Keyed answers and clinical wording stay the same. The Capacitor copy matches.
+
 ## 2026-11-28 — Trial snapshot Deeper detail pilot and five-card corrections
 
 - ARISTOTLE, RE-LY, ROCKET AF, ENGAGE AF-TIMI 48 and AUGUSTUS now have a collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT, trial dosing vs the current U.S. label, TTR, conduct, funding, limitations), with each number tied to a page or table source note. scripts/verify-detail.js was added, and "sourceNotes" was added to TRIAL_ATTRIBUTED in scripts/verify-integrity.js.

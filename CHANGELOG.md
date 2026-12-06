@@ -6,6 +6,10 @@ Newest first. Record site changes here. The site does not render this file.
 
 - KN060: added phase 2 factor XI card (TKR), abstract and registry sourced.
 
+## 2026-12-05 — CACP explanation letters follow the shuffled choices
+
+- Study practice and missed-item review rewrite Choice, Option, and Answer letters, parenthetical letters, and "A is incorrect" to the letter shown on that choice after the display shuffle. Keyed answers and clinical wording stay the same. The Capacitor copy matches.
+
 ## 2026-11-30 — OCEANIC-STROKE label rate units and bleeding wording
 
 - OCEANIC-STROKE: added per-100-person-years units to SUNHARBO label bleeding rates and softened 'higher' to match the label; no numbers changed.

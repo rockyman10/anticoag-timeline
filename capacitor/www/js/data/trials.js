@@ -11180,6 +11180,54 @@ window.ANTICOAG_TRIALS = [
     ]
   },
   {
+    "id": "kn060",
+    "acronym": "KN060",
+    "year": 2026,
+    "yearLabel": "2026",
+    "indication": "FXI pipeline",
+    "status": "recent",
+    "title": "Factor XI Inhibitor for Prevention of Venous Thromboembolism in Patients Undergoing Total Knee Arthroplasty: A Phase 2 Randomized Clinical Trial",
+    "population": "241 patients undergoing primary unilateral total knee arthroplasty at 19 medical centers in China; 213 were included in the efficacy analysis (KN060 2.5 mg/kg 52, 5.0 mg/kg 52, 7.5 mg/kg 54, enoxaparin 55). Of the 213, 157 (73.7%) were women; median age 68 years (IQR 62–70).",
+    "intervention": "KN060, a recombinant humanized factor XI inhibitor, as a single postoperative intravenous infusion of 2.5 mg/kg, 5.0 mg/kg, or 7.5 mg/kg, as given in the trial.",
+    "comparator": "Subcutaneous enoxaparin 40 mg once daily, as given in the trial (open-label).",
+    "primaryResult": "The primary efficacy outcome was VTE found on mandatory digital subtraction angiography of the operated leg on days 10 to 14. VTE occurred in 0 of 52 patients (0%) with KN060 2.5 mg/kg, 1 of 52 (1.9%) with 5.0 mg/kg, and 1 of 54 (1.9%) with 7.5 mg/kg, versus 4 of 55 (7.3%) with enoxaparin. The abstract reports that each KN060 dose group met the noninferiority end point; the margin, confidence intervals and P values are not in the abstract.",
+    "safety": "The principal safety outcome was major or clinically relevant nonmajor bleeding. The abstract reports none. Minor bleeding occurred in 1.8%, 3.6%, and 1.7% of patients in the 2.5 mg/kg, 5.0 mg/kg, and 7.5 mg/kg KN060 groups, and in 3.5% with enoxaparin; the abstract gives no denominators or event counts for these.",
+    "takeaway": "In Chinese patients after primary total knee arthroplasty, a single intravenous KN060 dose was compared with daily enoxaparin in a phase 2 trial. Imaging-detected VTE was 0 of 52, 1 of 52, and 1 of 54 with KN060 versus 4 of 55 with enoxaparin, with no major or clinically relevant nonmajor bleeding. The endpoint was imaging-based, and the trial was small and open-label.",
+    "cite": "Yuan H, et al. JAMA Surg. Published online November 25, 2026.",
+    "doi": "10.1001/jamasurg.2026.5668",
+    "url": "https://doi.org/10.1001/jamasurg.2026.5668",
+    "pmid": "43084330",
+    "expectedResults": null,
+    "background": "The authors state that factor XI is critical for postoperative VTE and that factor XI inhibition prevents VTE effectively in Western populations. This trial asked whether a novel factor XI inhibitor, KN060, would work and be safe in Chinese patients after primary total knee arthroplasty.",
+    "designNotes": "Multicenter, randomized, open-label, positive-controlled, phase 2 trial at 19 medical centers in China. ClinicalTrials.gov NCT06180889. The registry lists the sponsor as Suzhou Alphamab Co., Ltd. (industry) and eligibility as age 18 to 75 years undergoing unilateral total knee arthroplasty, excluding high bleeding risk or abnormal bleeding-related indicators, current venous thrombosis or prior venous thromboembolic disease, acute myocardial infarction or ischemic stroke within 6 months, and malignancy. The abstract defines the primary efficacy outcome as VTE assessed by mandatory digital subtraction angiography of the operated leg on days 10 to 14. The registry describes the primary outcome as a composite of asymptomatic DVT on mandatory bilateral venography, symptomatic DVT, nonfatal or fatal PE, and unexplained death, up to 14 days; the abstract does not describe a composite. The principal safety outcome was major or clinically relevant nonmajor bleeding.",
+    "strengths": "Randomized against an active comparator, with the primary outcome assessed by mandatory imaging on days 10 to 14 rather than by symptoms. Three single-dose levels were tested.",
+    "limitations": "Phase 2 with 0 to 4 primary events per arm, so the comparisons are imprecise. Open-label. The primary endpoint was imaging-detected VTE on days 10 to 14, not symptomatic VTE, death, or long-term outcomes. 213 of 241 enrolled patients were in the efficacy analysis; the abstract does not give the reasons for exclusion. The noninferiority margin and confidence intervals are not in the abstract. No major or clinically relevant nonmajor bleeding was reported, but the registry lists high bleeding risk as an exclusion and the numbers are too small to describe rare bleeding. One country and one surgery. This card draws on the abstract and the registry record, because the full text is not freely available.",
+    "journalClub": "A phase 2 trial with an imaging primary endpoint after knee replacement, where a single infusion was compared with daily enoxaparin. Discuss what 0 to 1 events per KN060 arm can and cannot show, how a noninferiority margin shapes the claim, and why imaging-detected VTE is a surrogate for symptomatic VTE. Compare with PACIFIC-AF, where a phase 2 bleeding result in AF was followed by OCEANIC-AF, stopped early for inferior efficacy; the endpoints and indications differ.",
+    "guidelines": [],
+    "caveats": "Doses are shown only as the trial arms. Phase 2 trial with an imaging primary endpoint. Not a reason to prescribe KN060.",
+    "practiceTakeaway": "In KN060, a phase 2 trial after primary total knee arthroplasty in China, a single postoperative intravenous infusion of KN060 had imaging-detected VTE in 0 of 52, 1 of 52, and 1 of 54 patients versus 4 of 55 with enoxaparin, with no major or clinically relevant nonmajor bleeding. It was a small, open-label trial with an imaging endpoint.",
+    "questionsAnswered": [
+      {
+        "text": "After primary total knee arthroplasty, did a single intravenous KN060 dose meet the trial's noninferiority end point versus daily enoxaparin for imaging-detected VTE on days 10 to 14? The abstract reports that each dose group did, with 0 of 52, 1 of 52, and 1 of 54 events versus 4 of 55; the margin and confidence intervals are not in the abstract.",
+        "source": "KN060"
+      },
+      {
+        "text": "Was there major or clinically relevant nonmajor bleeding? The abstract reports none. Minor bleeding was 1.7% to 3.6% across the arms.",
+        "source": "KN060"
+      }
+    ],
+    "questionsOpen": [
+      {
+        "text": "Does KN060 reduce symptomatic VTE and other clinical outcomes, and does bleeding stay low in larger trials? A phase 2 trial with an imaging endpoint does not answer this.",
+        "source": "KN060"
+      },
+      {
+        "text": "Do the results apply outside the Chinese population studied here? The trial enrolled patients at 19 medical centers in China.",
+        "source": "KN060"
+      }
+    ]
+  },
+  {
     "id": "apache-af",
     "acronym": "APACHE-AF",
     "year": 2021,

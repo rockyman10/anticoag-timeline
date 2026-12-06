@@ -2,6 +2,10 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-05 — KN060
+
+- KN060: added phase 2 factor XI card (TKR), abstract and registry sourced.
+
 ## 2026-12-05 — CACP explanation letters follow the shuffled choices
 
 - Study practice and missed-item review rewrite Choice, Option, and Answer letters, parenthetical letters, and "A is incorrect" to the letter shown on that choice after the display shuffle. Keyed answers and clinical wording stay the same. The Capacitor copy matches.

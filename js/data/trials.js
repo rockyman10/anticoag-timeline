@@ -1676,6 +1676,504 @@ window.ANTICOAG_TRIALS = [
         "source": "ELDERCARE-AF",
         "addressedBy": "ELDERCARE-AF"
       }
+    ],
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 70 vs 70 years.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Men",
+          "value": "59% vs 58%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "CHADS2 score",
+          "value": "Mean 2.0 vs 2.1; score 0 or 1 in 36% vs 37%, 3 or more in 27% vs 29%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Prior stroke or TIA",
+          "value": "14% vs 13%; heart failure 40% vs 38%; treated hypertension 86% vs 87%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Earlier VKA use",
+          "value": "40% (2216 of 5599) had used a VKA and stopped; 15% had taken one in the 30 days before screening and three quarters had taken aspirin.",
+          "src": [
+            "A3"
+          ]
+        },
+        {
+          "label": "Why VKA was unsuitable",
+          "value": "INR monitoring not possible or unlikely at the required intervals 43%; patient refusal 37% (the only reason in 15%); CHADS2 score of 1 21%; more than one reason in about half.",
+          "src": [
+            "A3",
+            "A4"
+          ]
+        },
+        {
+          "label": "Renal function",
+          "value": "Estimated GFR below 50 mL/min in 1198 patients; creatinine above 2.5 mg/dL or CrCl below 25 mL/min was an exclusion.",
+          "src": [
+            "S1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Region",
+          "value": "North America 15% vs 14%; Western Europe 22% vs 23%; Eastern Europe 23% vs 22%; Latin America 21% vs 21%.",
+          "src": [
+            "A1"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "arms": [
+            "Apixaban",
+            "Aspirin"
+          ],
+          "unit": "no. of patients with first event (%/yr)",
+          "comparisons": [
+            "Apixaban vs aspirin"
+          ],
+          "rows": [
+            {
+              "label": "Stroke or systemic embolism (primary)",
+              "values": [
+                "51 (1.6)",
+                "113 (3.7)"
+              ],
+              "effects": [
+                "HR 0.45 (95% CI 0.32–0.62); P<0.001"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Ischemic stroke",
+              "values": [
+                "35 (1.1)",
+                "93 (3.0)"
+              ],
+              "effects": [
+                "HR 0.37 (95% CI 0.25–0.55); P<0.001"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Hemorrhagic stroke",
+              "values": [
+                "6 (0.2)",
+                "9 (0.3)"
+              ],
+              "effects": [
+                "HR 0.67 (95% CI 0.24–1.88); P=0.45"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Disabling or fatal stroke",
+              "values": [
+                "31 (1.0)",
+                "72 (2.3)"
+              ],
+              "effects": [
+                "HR 0.43 (95% CI 0.28–0.65); P<0.001"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Death from any cause",
+              "values": [
+                "111 (3.5)",
+                "140 (4.4)"
+              ],
+              "effects": [
+                "HR 0.79 (95% CI 0.62–1.02); P=0.07"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Hospitalization for cardiovascular cause",
+              "values": [
+                "367 (12.6)",
+                "455 (15.9)"
+              ],
+              "effects": [
+                "HR 0.79 (95% CI 0.69–0.91); P<0.001"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding (primary safety)",
+              "values": [
+                "44 (1.4)",
+                "39 (1.2)"
+              ],
+              "effects": [
+                "HR 1.13 (95% CI 0.74–1.75); P=0.57"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Intracranial bleeding",
+              "values": [
+                "11 (0.4)",
+                "13 (0.4)"
+              ],
+              "effects": [
+                "HR 0.85 (95% CI 0.38–1.90); P=0.69"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Clinically relevant nonmajor bleeding",
+              "values": [
+                "96 (3.1)",
+                "84 (2.7)"
+              ],
+              "effects": [
+                "HR 1.15 (95% CI 0.86–1.54); P=0.35"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Net composite: stroke, embolism, MI, vascular death or major bleeding",
+              "values": [
+                "163 (5.3)",
+                "220 (7.2)"
+              ],
+              "effects": [
+                "HR 0.74 (95% CI 0.60–0.90); P=0.003"
+              ],
+              "src": [
+                "E1"
+              ]
+            }
+          ],
+          "note": "Intention-to-treat; events through May 28, 2010, when the trial was stopped (mean follow-up 1.1 years). Rates are per 100 patient-years. On treatment (up to 2 days after stopping), major bleeding was 45 (1.4%/yr) vs 29 (0.9%/yr), HR 1.54 (95% CI 0.96–2.45); P=0.07.",
+          "noteSrc": [
+            "E1",
+            "E2",
+            "C2"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Prior stroke or TIA",
+          "value": "764 patients: 2.5%/yr vs 8.3%/yr (absolute reduction 5.8 percentage points per year; interaction P=0.18).",
+          "src": [
+            "S2",
+            "S1"
+          ]
+        },
+        {
+          "label": "Age 75 or older",
+          "value": "1897 patients: 20 (2.0%/yr) vs 66 (6.1%/yr) with aspirin; major bleeding 26 (2.6%/yr) vs 24 (2.2%/yr).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Estimated GFR below 50 mL/min",
+          "value": "1198 patients: 16 (2.5%/yr) vs 36 (5.8%/yr); major bleeding 20 (3.2%/yr) vs 16 (2.5%/yr).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Previous VKA use",
+          "value": "2216 patients: 17 (1.4%/yr) vs 52 (4.2%/yr) (interaction P=0.13). The paper reports no significant interactions across subgroups.",
+          "src": [
+            "S1",
+            "S2"
+          ]
+        }
+      ],
+      "nnt": [
+        {
+          "label": "Paper's estimate",
+          "value": "Per 1000 patients treated for 1 year with apixaban instead of aspirin: 21 fewer strokes or systemic emboli, 9 fewer deaths and 33 fewer cardiovascular hospitalizations, at the cost of 2 more major bleeds.",
+          "src": [
+            "N1"
+          ]
+        },
+        {
+          "label": "From Table 3, stroke or systemic embolism",
+          "value": "About 48 patients treated for 1 year per event prevented (3.7 minus 1.6 per 100 patient-years).",
+          "src": [
+            "N2"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Apixaban 5 mg twice daily, or 2.5 mg twice daily with two or more of: age 80 or older, weight 60 kg or less, serum creatinine 1.5 mg/dL or higher (6% vs 7% got the 2.5 mg dose or its placebo). Aspirin 81 to 324 mg daily, chosen by the investigator (81 mg in 65% vs 64%), double-dummy.",
+          "src": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "label": "Current U.S. label",
+          "text": "The ELIQUIS label lists 5 mg twice daily for NVAF and 2.5 mg twice daily with at least 2 of the same three characteristics, matching the trial rule. Its AVERROES table lists on-treatment major bleeding of 45 (1.41%/yr) vs 29 (0.92%/yr) with aspirin.",
+          "src": [
+            "L1",
+            "L2"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "5599 patients at 522 centers in 36 countries, September 10, 2007 to December 23, 2009; 37% from North America or Western Europe.",
+          "src": [
+            "C1",
+            "C3"
+          ]
+        },
+        {
+          "label": "Early stop",
+          "value": "At the first interim analysis (104 events) the benefit exceeded 4 SD; a confirmatory analysis on May 28, 2010 (P=0.000002) led the data and safety monitoring board to advise termination.",
+          "src": [
+            "C2"
+          ]
+        },
+        {
+          "label": "Blinding and adjudication",
+          "value": "Double-blind, double-dummy; outcomes adjudicated by a committee unaware of assignment, with strokes and intracranial bleeds reviewed by neurologists.",
+          "src": [
+            "D1",
+            "C4"
+          ]
+        },
+        {
+          "label": "Permanent discontinuation",
+          "value": "17.9% per year vs 20.5% per year at 2 years (HR 0.88; 95% CI 0.78–0.99); serious adverse events 22% vs 27%.",
+          "src": [
+            "C5"
+          ]
+        },
+        {
+          "label": "Planned size",
+          "value": "5600 patients and 226 primary events for 90% power to detect a 35% relative reduction, assuming 3.3% per year with aspirin.",
+          "src": [
+            "C4"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Bristol-Myers Squibb and Pfizer funded the trial and designed it with the steering committee; data were collected, validated and analyzed at the Population Health Research Institute (Hamilton, Canada), with on-site monitoring by the sponsors.",
+        "src": [
+          "F1",
+          "F2"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "Stopped early for benefit; the authors note this could have inflated the estimate, while pointing out that the stopping boundary was high and had to be crossed on two consecutive reviews.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Aspirin was the comparator, so the trial does not compare apixaban with a VKA; the authors' comparison with warfarin is indirect.",
+          "src": [
+            "LM2"
+          ]
+        },
+        {
+          "text": "On treatment, the major bleeding hazard ratio point estimate was higher (1.54; 95% CI 0.96–2.45) than in the intention-to-treat analysis.",
+          "src": [
+            "E2",
+            "LM2"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main p.810 (PDF p.5), Table 1; p.811 (PDF p.6), Table 1 (continued)",
+        "quote": "Apixaban (N = 2808) / Aspirin (N = 2791). Age — yr 70±9 / 70±10. Male sex 1660 (59) / 1617 (58). Prior stroke or transient ischemic attack 390 (14) / 374 (13). Hypertension, receiving treatment 2408 (86) / 2429 (87). Heart failure 1118 (40) / 1053 (38). CHADS2 Mean score 2.0±1.1 / 2.1±1.1; 0 or 1 1004 (36) / 1022 (37); 2 1045 (37) / 954 (34); ≥3 758 (27) / 812 (29). Region: North America 408 (15) / 396 (14); Latin America 589 (21) / 596 (21); Western Europe 625 (22) / 633 (23); Eastern Europe 639 (23) / 611 (22); Asia and South Africa 547 (19) / 555 (20)."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main pp.807–808 (PDF pp.2–3), Study Design and Oversight",
+        "quote": "... severe renal insufficiency (a serum creatinine level of >2.5 mg per deciliter [221 μmol per liter] or a calculated creatinine clearance of <25 ml per minute) ..."
+      },
+      {
+        "id": "A3",
+        "doc": "main",
+        "locus": "Main pp.808–809 (PDF pp.3–4), Results, Patients",
+        "quote": "A total of 37% of the patients were from North America or Western Europe. In the 30 days before screening, three quarters of the patients had been taking aspirin and 15% had been taking a vitamin K antagonist. Of the 5599 patients enrolled, 2216 (40%) had previously received but discontinued vitamin K antagonist therapy ... In the case of 2387 of the 5599 patients enrolled in the study (43%), the physician had determined that INR measurements could not be obtained or were unlikely to be obtained at the requested intervals. Vitamin K antagonist therapy was considered to be unsuitable for 1195 patients (21%) because the risk of stroke was only moderate, as assessed by a score of 1 on the CHADS2 scale. There were 2092 patients (37%) who did not want to take vitamin K antagonists; in the case of 815 patients (15%), this was the only reason that vitamin K antagonist therapy was unsuitable."
+      },
+      {
+        "id": "A4",
+        "doc": "main",
+        "locus": "Main p.812 (PDF p.7), Table 2",
+        "quote": "Multiple reasons for unsuitability of VKA therapy 1444 (51) / 1440 (52)."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main p.813 (PDF p.8), Table 3",
+        "quote": "Apixaban (N = 2808) / Aspirin (N = 2791), no. of patients with first event (%/yr) / Hazard Ratio (95% CI) / P. Stroke or systemic embolism 51 (1.6) / 113 (3.7) / 0.45 (0.32–0.62) / <0.001. Stroke, systemic embolism, myocardial infarction, death from vascular cause, or major bleeding event 163 (5.3) / 220 (7.2) / 0.74 (0.60–0.90) / 0.003. Ischemic 35 (1.1) / 93 (3.0) / 0.37 (0.25–0.55) / <0.001. Hemorrhagic 6 (0.2) / 9 (0.3) / 0.67 (0.24–1.88) / 0.45. Disabling or fatal 31 (1.0) / 72 (2.3) / 0.43 (0.28–0.65) / <0.001. Death from any cause 111 (3.5) / 140 (4.4) / 0.79 (0.62–1.02) / 0.07. Hospitalization for cardiovascular cause 367 (12.6) / 455 (15.9) / 0.79 (0.69–0.91) / <0.001. Major bleeding 44 (1.4) / 39 (1.2) / 1.13 (0.74–1.75) / 0.57. Intracranial 11 (0.4) / 13 (0.4) / 0.85 (0.38–1.90) / 0.69. Clinically relevant nonmajor 96 (3.1) / 84 (2.7) / 1.15 (0.86–1.54) / 0.35. Footnote: The percent per year is the rate per 100 patient-years of follow-up."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main p.809 (PDF p.4), Results, Adverse Events",
+        "quote": "In an on-treatment analysis, which included only events that occurred in patients while they were receiving the study treatment (i.e., ≤2 days after permanent discontinuation of the study medication), there were 45 major bleeding events (1.4% per year) among patients in the apixaban group, as compared with 29 (0.9% per year) among patients in the aspirin group (hazard ratio, 1.54; 95% CI, 0.96 to 2.45; P = 0.07)."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main p.815 (PDF p.10), Figure 2 (Panels A and B, by subgroup)",
+        "quote": "No. of Patients / Aspirin / Apixaban, no. of events (%/yr) / P Value for Interaction. A Stroke or Systemic Embolism: ≥75 yr 1897 / 66 (6.1) / 20 (2.0) (age 0.08); Estimated GFR <50 ml/min 1198 / 36 (5.8) / 16 (2.5) (0.36); Prior stroke or TIA Yes 764 / 33 (8.3) / 10 (2.5) (0.18); Previous VKA use Yes 2216 / 52 (4.2) / 17 (1.4) (0.13). B Major Bleeding: ≥75 yr 1897 / 24 (2.2) / 26 (2.6); Estimated GFR <50 ml/min 1198 / 16 (2.5) / 20 (3.2)."
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main p.811 (PDF p.6), Subgroup Analyses",
+        "quote": "There were no significant interactions between the treatment effects and various characteristics of the patients (Fig. 2). ... Among 764 patients who were at high risk because of a prior stroke or transient ischemic attack, there was a reduction in the rate of stroke or systemic embolism with apixaban as compared with aspirin (2.5% per year vs. 8.3% per year; absolute rate reduction, 5.8 percentage points per year)."
+      },
+      {
+        "id": "N1",
+        "doc": "main",
+        "locus": "Main p.816 (PDF p.11), Discussion",
+        "quote": "On the basis of the results of the intention-to-treat analysis, treating 1000 patients for 1 year with apixaban rather than with aspirin would prevent 21 strokes or systemic emboli, 9 deaths, and 33 hospitalizations for cardiovascular causes, at the cost of 2 major bleeding events."
+      },
+      {
+        "id": "N2",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 3 (Main p.813, PDF p.8)",
+        "quote": "Stroke or systemic embolism 51 (1.6) / 113 (3.7) %/yr.",
+        "arithmetic": "3.7 − 1.6 = 2.1 events per 100 patient-years; 100/2.1 = 47.6 (about 48) patients treated for 1 year per event prevented. Crude rates, not adjusted."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main p.808 (PDF p.3), Study Design and Oversight",
+        "quote": "Patients were randomly assigned to receive apixaban at a dose of 5 mg twice daily or aspirin at a dose of 81 to 324 mg per day. ... In keeping with the double-dummy design, patients who were assigned to receive apixaban also received an aspirin placebo, and those assigned to receive aspirin also received an apixaban placebo. A reduced dose of apixaban (2.5 mg twice daily) was used throughout the study for patients who met two of the following criteria: an age of 80 years or older, a body weight of 60 kg or less, or a serum creatinine level of 1.5 mg per deciliter (133 μmol per liter) or higher. The dose of aspirin was one to four 81-mg tablets daily, with the dose selected at the discretion of the local investigator."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main p.809 (PDF p.4), Results, Study Treatment",
+        "quote": "A total of 6% of the patients in the apixaban group and 7% in the aspirin group received 2.5 mg twice a day, according to protocol. A daily dose of 81 mg of aspirin or aspirin placebo was used in the case of 65% of the patients in the apixaban group and 64% in the aspirin group."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Highlights (Dosage and Administration, 2.1)",
+        "quote": "[Nonvalvular atrial fibrillation] The recommended dose is 5 mg orally twice daily. (2.1) • In patients with at least 2 of the following characteristics: age greater than or equal to 80 years, body weight less than or equal to 60 kg, or serum creatinine greater than or equal to 1.5 mg/dL, the recommended dose is 2.5 mg orally twice daily. (2.1)"
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 6.1, Table 3 (Bleeding Events in Patients with Nonvalvular Atrial Fibrillation in AVERROES)",
+        "quote": "ELIQUIS N=2798 n (%/year) Aspirin N=2780 n (%/year) Hazard Ratio (95% CI) P-value Major 45 (1.41) 29 (0.92) 1.54 (0.96, 2.45) 0.07"
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main p.807 (PDF p.2), Study Design and Oversight",
+        "quote": "We conducted the study at 522 centers in 36 countries. Enrollment began on September 10, 2007, and was completed on December 23, 2009."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main p.809 (PDF p.4), Results, Early Termination of Study",
+        "quote": "The data and safety monitoring committee reviewed the results of the first planned interim analysis of efficacy on February 19, 2010, at which time 104 events had occurred, and observed a treatment benefit in favor of apixaban for the primary outcome that exceeded 4 SD. The results of a confirmatory analysis were reviewed on May 28, 2010, at which time the P value was 0.000002 (z = 4.76), and study termination was recommended. Events that occurred through May 28, 2010, were included in the primary analyses. ... The mean duration of follow-up through May 28, 2010, was 1.1 years."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main p.806 (PDF p.1), Abstract; pp.808–809 (PDF pp.3–4), Results, Patients",
+        "quote": "In a double-blind study, we randomly assigned 5599 patients with atrial fibrillation ... A total of 37% of the patients were from North America or Western Europe."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main p.808 (PDF p.3), Outcomes; Statistical Analysis",
+        "quote": "All outcomes were adjudicated by a committee whose members were unaware of the treatment assignments. Cases of stroke and intracranial hemorrhage were adjudicated by neurologists. ... We estimated that with a total of 5600 patients enrolled and 226 primary outcome events, the study would have at least 90% power to detect a 35% relative reduction in events with apixaban as compared with aspirin, at a one-side alpha level of 0.025, assuming a rate of the primary outcome of 3.3% per year"
+      },
+      {
+        "id": "C5",
+        "doc": "main",
+        "locus": "Main pp.810–811 (PDF pp.5–6), Results",
+        "quote": "At 2 years, the rates of permanent discontinuation of the study medication were 17.9% per year in the apixaban group and 20.5% per year in the aspirin group; the risk of permanent discontinuation was 12% lower in the apixaban group than in the aspirin group (hazard ratio with apixaban, 0.88; 95% CI, 0.78 to 0.99; P = 0.03). Significantly fewer patients in the apixaban group than in the aspirin group had a serious adverse event (22% vs. 27%, P<0.001)"
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main p.807 (PDF p.2), Study Design and Oversight",
+        "quote": "The study was designed by the steering committee ..., together with the sponsors, Bristol-Myers Squibb and Pfizer. The data were collected, validated, and analyzed at the Population Health Research Institute at Hamilton Health Sciences and McMaster University, Hamilton, Canada, with on-site monitoring by the sponsors."
+      },
+      {
+        "id": "F2",
+        "doc": "main",
+        "locus": "Main p.817 (PDF p.12)",
+        "quote": "Supported by Bristol-Myers Squibb and Pfizer."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main pp.812–813 (PDF pp.7–8), Discussion",
+        "quote": "Although the early termination of the trial is a potential limitation and could theoretically have inflated the estimate of benefit, the threshold for stopping the trial was very high, and the boundary had to be exceeded on two consecutive formal reviews, thereby ensuring the statistical robustness of the findings."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main p.814 (PDF p.9), Discussion",
+        "quote": "These indirect comparisons suggest that apixaban is more effective than clopidogrel plus aspirin and at least as effective as warfarin. The latter hypothesis is being tested in the ongoing ... (ARISTOTLE; NCT00412984). Neither the intention-to-treat analysis nor the on-treatment analysis showed a significant increase in the risk of major bleeding with apixaban as compared with aspirin, although the point estimate of the hazard ratio was higher in the on-treatment analysis."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AVERROES Supplementary Appendix",
+        "citation": "Connolly SJ, et al. N Engl J Med. 2011;364:806-817, Supplementary Appendix (NEJM.org).",
+        "url": "https://doi.org/10.1056/NEJMoa1007432"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      }
     ]
   },
   {
@@ -3519,6 +4017,424 @@ window.ANTICOAG_TRIALS = [
       {
         "text": "The primary efficacy analysis required evaluable venography or events, not every randomized patient, and the trial addressed orthopedic prophylaxis only, so it does not speak to VTE treatment.",
         "source": "ADVANCE-3"
+      }
+    ],
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 60.9 vs 60.6 years (range 19–92 vs 19–93).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Women",
+          "value": "52.8% vs 53.8%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Weight",
+          "value": "Mean 79.9 vs 79.5 kg; body-mass index 28.2 vs 28.1.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Renal function",
+          "value": "Estimated CrCl above 60 mL/min in 87.9% vs 88.0%.",
+          "src": [
+            "A2"
+          ]
+        },
+        {
+          "label": "Previous VTE",
+          "value": "DVT 1.5% vs 1.7%; PE 0.6% vs 0.4%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Surgery",
+          "value": "Previous hip replacement 23.0% vs 23.1%; spinal anesthesia 61.2% vs 59.9%; cemented 27.5% vs 28.7%; osteoarthritis as the indication 57.2% vs 57.8%.",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Region",
+          "value": "Europe 55.2% vs 55.4%; North America 29.9% vs 29.5%.",
+          "src": [
+            "A2"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "arms": [
+            "Apixaban",
+            "Enoxaparin"
+          ],
+          "unit": "no./total no. (%) during the intended treatment period (about 35 days)",
+          "comparisons": [
+            "Apixaban vs enoxaparin"
+          ],
+          "rows": [
+            {
+              "label": "VTE (venographic or symptomatic) or death from any cause (primary)",
+              "values": [
+                "27/1949 (1.4)",
+                "74/1917 (3.9)"
+              ],
+              "effects": [
+                "RR 0.36 (95% CI 0.22–0.54); difference −2.5 points (95% CI −3.5 to −1.5); P<0.001"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Major VTE (proximal DVT, PE or VTE death)",
+              "values": [
+                "10/2199 (0.5)",
+                "25/2195 (1.1)"
+              ],
+              "effects": [
+                "RR 0.40 (95% CI 0.15–0.80); P=0.01"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Symptomatic VTE or VTE death",
+              "values": [
+                "4/2708 (0.1)",
+                "10/2699 (0.4)"
+              ],
+              "effects": [
+                "RR 0.40 (95% CI 0.01–1.28); P=0.11"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Any DVT",
+              "values": [
+                "22/1944 (1.1)",
+                "68/1911 (3.6)"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Death",
+              "values": [
+                "3/2708 (0.1)",
+                "1/2699 (<0.1)"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding",
+              "values": [
+                "22/2673 (0.8)",
+                "18/2659 (0.7)"
+              ],
+              "effects": [
+                "Difference 0.1 points (95% CI −0.3 to 0.6); P=0.54"
+              ],
+              "src": [
+                "E3"
+              ]
+            },
+            {
+              "label": "Clinically relevant nonmajor bleeding",
+              "values": [
+                "109/2673 (4.1)",
+                "120/2659 (4.5)"
+              ],
+              "effects": [
+                "Difference −0.4 points (95% CI −1.5 to 0.7); P=0.43"
+              ],
+              "src": [
+                "E3"
+              ]
+            },
+            {
+              "label": "Major or clinically relevant nonmajor bleeding",
+              "values": [
+                "129/2673 (4.8)",
+                "134/2659 (5.0)"
+              ],
+              "effects": [
+                "Difference −0.2 points (95% CI −1.4 to 1.0)"
+              ],
+              "src": [
+                "E3",
+                "E4"
+              ]
+            }
+          ],
+          "note": "Efficacy denominators are patients with an evaluable outcome (mostly mandatory venography at the end of treatment); bleeding uses treated patients and was counted from the preoperative injection. 13 of the 22 major bleeds with apixaban happened before its first dose (0.3% after it), as did 7 of 18 with enoxaparin before its first postoperative dose (0.4% after it). During follow-up after treatment, symptomatic VTE or VTE-related death: none vs 6 (0.2%).",
+          "noteSrc": [
+            "E1",
+            "E3",
+            "E4",
+            "E5"
+          ]
+        }
+      ],
+      "nnt": [
+        {
+          "label": "Paper's estimate",
+          "value": "One more major VTE prevented for every 147 patients treated with apixaban instead of enoxaparin (absolute reduction 0.7 percentage points).",
+          "src": [
+            "N1"
+          ]
+        },
+        {
+          "label": "From Table 2, primary outcome",
+          "value": "About 40 patients treated per primary event prevented (crude 3.9% minus 1.4%), most of them venographic DVT.",
+          "src": [
+            "N2"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Apixaban 2.5 mg twice daily, first dose 12 to 24 hours after wound closure (mean 19.0 hours), plus placebo injections; or enoxaparin 40 mg subcutaneously once daily started 12 hours (plus or minus 3) before surgery, plus placebo tablets. Both for 32 to 38 days, then bilateral venography.",
+          "src": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "label": "Current U.S. label",
+          "text": "The ELIQUIS label lists 2.5 mg twice daily for prophylaxis after hip replacement, with the first dose 12 to 24 hours after surgery and 35 days of treatment, matching the trial regimen.",
+          "src": [
+            "L1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "5407 patients at 160 sites in 21 countries, March 2007 to May 2009.",
+          "src": [
+            "C1"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Double-blind, double-dummy, stratified by site; an independent committee unaware of assignment adjudicated venograms and all suspected VTE, bleeding, MI, stroke and deaths.",
+          "src": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "label": "Testing plan",
+          "value": "Noninferiority for the primary outcome (relative-risk upper 95% CI below 1.25), then major VTE (below 1.5), then superiority. A blinded review at 80% enrollment (pooled event rate 3.3%) raised the sample to 5406.",
+          "src": [
+            "C2",
+            "C3"
+          ]
+        },
+        {
+          "label": "Not evaluable for the primary outcome",
+          "value": "28.0% (759 of 2708) vs 29.0% (782 of 2699): venography not done (363 vs 364) or not interpretable (396 vs 418); 81.2% vs 81.3% were evaluable for major VTE.",
+          "src": [
+            "C4",
+            "C6"
+          ]
+        },
+        {
+          "label": "Treatment",
+          "value": "Mean 34.0 vs 33.9 days; mean adherence above 99%; 59.5% took an NSAID and 11.7% aspirin at least once.",
+          "src": [
+            "C1"
+          ]
+        },
+        {
+          "label": "Adherence by category",
+          "value": "80% to 120% of doses taken by 96.9% (apixaban) vs 99.4% (enoxaparin); below 80% in 1.2% vs 0.5%; not available in 1.8% vs 0%.",
+          "src": [
+            "C5"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Bristol-Myers Squibb and Pfizer funded the trial; the steering committee designed and supervised it and wrote the manuscript, and the sponsors collected and analyzed the data.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "28.0% vs 29.0% of patients could not be evaluated for the primary outcome; the authors judge this unlikely to have biased the result because reasons and baseline traits were similar.",
+          "src": [
+            "C4"
+          ]
+        },
+        {
+          "text": "The primary outcome was driven by venographic DVT (any DVT 22 vs 68); symptomatic VTE or VTE death was rare (4 vs 10) and not significantly different.",
+          "src": [
+            "E1"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "C6",
+        "doc": "main",
+        "locus": "Main p.2491 (PDF p.5), Figure 1",
+        "quote": "363 Did not undergo venography / 364 Did not undergo venography; 396 Had uninterpretable venogram / 418 Had uninterpretable venogram.",
+        "note": "Figure 1 is rotated on the page; transcribed from a 250-dpi render (img/advance3-fig1-left.png, img/advance3-fig1-right.png)."
+      },
+      {
+        "id": "C5",
+        "doc": "supp",
+        "locus": "Supplementary Appendix p.15 (PDF p.16), Table: Summary of Treatment Compliance - Treated Subjects",
+        "quote": "Apixaban (n=2673) / Enoxaparin (n = 2659). Not available- N (%) 47 ( 1.8) / 0 ( 0.0). < 80%- N (%) 31 ( 1.2) / 12 ( 0.5). 80% - 120%- N (%) 2591 ( 96.9) / 2643 ( 99.4). > 120%- N (%) 4 ( 0.1) / 4 ( 0.2). MEAN (±SD) 99.4 ± 5.9 / 99.1 ± 5.4."
+      },
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main p.2492 (PDF p.6), Table 1",
+        "quote": "Patients Who Underwent Randomization: Apixaban (N = 2708) / Enoxaparin (N = 2699). Female sex 1430 (52.8) / 1451 (53.8). Age — yr Mean 60.9 / 60.6; Range 19–92 / 19–93. Weight — kg Mean 79.9 / 79.5. Body-mass index Mean 28.2 / 28.1. History of venous thromboembolism: Deep-vein thrombosis 41 (1.5) / 47 (1.7); Pulmonary embolism 17 (0.6) / 11 (0.4). Previous orthopedic surgery: Hip replacement 624 (23.0) / 623 (23.1). Type of anesthesia: Spinal 1636/2673 (61.2) / 1593/2659 (59.9)."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main p.2493 (PDF p.7), Table 1 (continued)",
+        "quote": "Apixaban (N = 2708) / Enoxaparin (N = 2699). Use of cement 734/2673 (27.5) / 763/2659 (28.7). Indication for surgery: Osteoarthritis 1529/2673 (57.2) / 1536/2659 (57.8). Geographic region: Europe 1495 (55.2) / 1495 (55.4); North America 809 (29.9) / 797 (29.5). Estimated creatinine clearance >60 ml/min 2381 (87.9) / 2376 (88.0)."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main p.2494 (PDF p.8), Table 2 (Efficacy Outcomes)",
+        "quote": "Apixaban / Enoxaparin, no./total no. (%) / Relative Risk (95% CI) / Absolute Difference in Risk (95% CI), percentage points / P Value. Intended treatment period: All venous thromboembolism and death from any cause 27/1949 (1.4) / 74/1917 (3.9) / 0.36 (0.22 to 0.54) / −2.5 (−3.5 to −1.5) / <0.001. Major venous thromboembolism 10/2199 (0.5) / 25/2195 (1.1) / 0.40 (0.15 to 0.80) / −0.7 (−1.3 to −0.2) / 0.01. Symptomatic venous thromboembolism and death from venous thromboembolism 4/2708 (0.1) / 10/2699 (0.4) / 0.40 (0.01 to 1.28) / −0.2 (−0.6 to 0.06) / 0.11. Deep-vein thrombosis All 22/1944 (1.1) / 68/1911 (3.6). Death 3/2708 (0.1) / 1/2699 (<0.1)."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main p.2490 (PDF p.4), Results, Efficacy",
+        "quote": "The primary efficacy outcome occurred in 27 of the 1949 patients in the apixaban group who could be evaluated for that outcome (1.4%) and in 74 of the 1917 patients in the enoxaparin group who could be evaluated (3.9%) (relative risk with apixaban, 0.36; 95% confidence interval [CI], 0.22 to 0.54; one-sided P<0.001 for noninferiority and two-sided P<0.001 for superiority) (Table 2)."
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main p.2495 (PDF p.9), Table 3 (Bleeding Events during the Treatment Period)",
+        "quote": "Apixaban (N = 2673) / Enoxaparin (N = 2659) / Absolute Risk Difference, percentage points (95% CI) / P Value. Adjudicated major bleeding events: No. of patients 22 / 18; % 0.8 (0.5 to 1.3) / 0.7 (0.4 to 1.1) / 0.1 (–0.3 to 0.6) / 0.54. Events that occurred before the first postoperative dose of study drug 13 (0.5) / 7 (0.3). Adjudicated clinically relevant nonmajor bleeding: No. of patients 109 / 120; % 4.1 (3.4 to 4.9) / 4.5 (3.8 to 5.4) / –0.4 (–1.5 to 0.7) / 0.43. Adjudicated major or clinically relevant nonmajor bleeding events: All events No. of patients 129 / 134; % 4.8 (4.1 to 5.7) / 5.0 (4.3 to 5.9)."
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main p.2493 (PDF p.7), Results, Safety",
+        "quote": "The composite of major and clinically relevant nonmajor bleeding occurred in 129 patients who received apixaban (4.8%) and in 134 patients who received enoxaparin (5.0%) (absolute difference in risk, −0.2 percentage points; 95% CI, −1.4 to 1.0)."
+      },
+      {
+        "id": "E5",
+        "doc": "main",
+        "locus": "Main p.2492 (PDF p.6), Results; p.2496 (PDF p.10), Discussion",
+        "quote": "Symptomatic venous thromboembolism or death related to venous thromboembolism during the follow-up period occurred in none of the patients in the apixaban group and in 6 patients (0.2%) in the enoxaparin group. ... Thirteen of the 22 major bleeding events in the apixaban group occurred before the first dose was administered (Table 3). Thus, after initiation of apixaban therapy, the rate of major bleeding was 0.3% (9 of 2673 patients). In the enoxaparin group, 7 of 18 major bleeding events occurred before the first postoperative dose of enoxaparin, and the rate of major bleeding after the first postoperative dose of enoxaparin was thus 0.4% (11 of 2659 patients)."
+      },
+      {
+        "id": "N1",
+        "doc": "main",
+        "locus": "Main p.2490 (PDF p.4), Results, Efficacy",
+        "quote": "The absolute risk reduction with apixaban was 0.7 percentage points (95% CI, 0.2 to 1.3). With this reduction in risk, one additional episode of major venous thromboembolism would be prevented for every 147 patients treated with apixaban rather than enoxaparin."
+      },
+      {
+        "id": "N2",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 2 (Main p.2494, PDF p.8)",
+        "quote": "All venous thromboembolism and death from any cause 27/1949 (1.4) / 74/1917 (3.9); Deep-vein thrombosis All 22/1944 (1.1) / 68/1911 (3.6).",
+        "arithmetic": "3.9 − 1.4 = 2.5 percentage points; 100/2.5 = 40 patients treated per primary event prevented. Crude proportions among evaluable patients."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main p.2488 (PDF p.2), Study Design and Oversight",
+        "quote": "The study was a randomized, double-blind, double-dummy clinical trial. Potentially eligible patients were identified during a screening period of up to 14 days before surgery and were randomly assigned, with the use of an interactive telephone system, to receive apixaban at a dose of 2.5 mg orally twice daily plus placebo injections once daily or enoxaparin at a dose of 40 mg subcutaneously once daily plus placebo tablets twice daily. The randomization schedule was generated at the randomization center of Bristol-Myers Squibb with the use of SAS software and was stratified according to study site ... Administration of the subcutaneous study medication (enoxaparin or placebo) was to be initiated 12 hours (plus or minus 3 hours) before surgery ... The first dose of the oral study medication (apixaban or placebo) was given 12 to 24 hours after closure of the surgical wound."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main p.2489 (PDF p.3), Study Medications and Assessments",
+        "quote": "Study medications were continued for 32 to 38 days, after which mandatory bilateral venography was performed. ... All venograms and all episodes of suspected symptomatic venous thromboembolism, bleeding, myocardial infarction, stroke, thrombocytopenia, and death were adjudicated by an independent central adjudication committee whose members were unaware of the treatment assignments."
+      },
+      {
+        "id": "D3",
+        "doc": "main",
+        "locus": "Main p.2490 (PDF p.4), Results, Patients",
+        "quote": "The first postoperative dose of study medication was given 19.0±4.6 and 18.9±4.6 hours after closure of the surgical wound in the apixaban and enoxaparin groups, respectively."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 2.1 (Prophylaxis of Deep Vein Thrombosis Following Hip or Knee Replacement Surgery)",
+        "quote": "Prophylaxis of Deep Vein Thrombosis Following Hip or Knee Replacement Surgery The recommended dose of ELIQUIS is 2.5 mg taken orally twice daily. The initial dose should be taken 12 to 24 hours after surgery. • In patients undergoing hip replacement surgery, the recommended duration of treatment is 35 days."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main p.2490 (PDF p.4), Results, Patients",
+        "quote": "Between March 2007 and May 2009, a total of 5407 patients from 160 sites in 21 countries underwent randomization (Fig. 1). ... Mean adherence to the study medication was greater than 99% in both treatment groups (see the Supplementary Appendix). The mean duration of treatment was 34.0±7.7 days in the apixaban group and 33.9±7.8 days in the enoxaparin group. Among the 5332 patients who received at least one dose of the study medication, 3174 (59.5%) received nonsteroidal antiinflammatory drugs, and 622 (11.7%) received aspirin at least once during the treatment period."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main p.2489 (PDF p.3), Statistical Analysis",
+        "quote": "We tested the hypothesis that apixaban would be noninferior to enoxaparin with respect to the primary efficacy outcome, using prespecified noninferiority margins in which the maximum value for the upper limit of the 95% confidence interval for relative risk was 1.25. If noninferiority was established for the primary efficacy outcome, the secondary efficacy outcome would be tested for noninferiority with the use of a prespecified margin in which the maximum value for the upper limit of the 95% confidence interval for relative risk was 1.5. Finally, if apixaban met the prespecified criteria for noninferiority with respect to both the primary and secondary efficacy outcomes, we would test for superiority"
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main p.2490 (PDF p.4), Statistical Analysis",
+        "quote": "after 80% of the patients had been randomly assigned to a group ... When this review was performed, the aggregate primary event rate was 3.3%; therefore, the sample was increased to 5406 patients"
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main p.2496 (PDF p.10), Discussion",
+        "quote": "A total of 28.0% of the patients in the apixaban group (759 of 2708 patients) and 29.0% of the patients in the enoxaparin group (782 of 2699) could not be evaluated for the primary efficacy analyses. These proportions are unlikely to have biased the observed results. Because the patients in the two study groups who could not be evaluated had similar baseline demographic characteristics and similar reasons for not having assessable venograms (Fig. 1), it is probable that the between-group differences in the rates of venous thromboembolism would remain similar. ... Of the patients in the apixaban and enoxaparin groups who underwent randomization, 81.2% (2199 of 2708 patients) and 81.3% (2195 of 2699), respectively, could therefore be evaluated for major venous thromboembolism."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main p.2488 (PDF p.2), Study Design and Oversight",
+        "quote": "The study was designed and supervised by the ADVANCE-3 trial steering committee ... and was funded by Bristol-Myers Squibb and Pfizer. ... The data were collected and analyzed by the study sponsors. The steering committee approved the statistical analysis plan before the database was locked, had full access to the data and analyses, collectively wrote the first and later drafts of the manuscript, made the decision to submit the manuscript for publication"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ADVANCE-3 Supplementary Appendix",
+        "citation": "Lassen MR, et al. N Engl J Med. 2010;363:2487-2498, Supplementary Appendix (NEJM.org).",
+        "url": "https://doi.org/10.1056/NEJMoa1006885"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
       }
     ]
   },
@@ -5793,6 +6709,418 @@ window.ANTICOAG_TRIALS = [
         "source": "API-CAT",
         "addressedBy": "API-CAT"
       }
+    ],
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 57.9 (20 mg), 58.8 (10 mg) and 58.8 (aspirin) years.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Men",
+          "value": "54.4%, 55.0% and 56.9%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Index event",
+          "value": "Isolated DVT 51.0%, 50.1% and 51.0%; isolated PE 34.4%, 33.8% and 32.4%; both 14.0%, 15.9% and 16.0%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Provoked vs unprovoked",
+          "value": "Provoked 60.2%, 57.4% and 58.6%; unprovoked 39.8%, 42.6% and 41.4%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Previous VTE",
+          "value": "17.9%, 17.5% and 17.2%; known thrombophilia 7.1%, 6.6% and 6.2%; active cancer 2.3%, 2.4% and 3.3%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Renal function (CrCl)",
+          "value": "30 to below 50 mL/min in 3.6%, 4.3% and 5.6%; CrCl below 30 mL/min was an exclusion.",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Weight",
+          "value": "Above 90 kg in 32.5%, 32.3% and 30.6%; below 70 kg in 24.9%, 25.1% and 24.5%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Prior anticoagulation",
+          "value": "6 to 12 months of a VKA or DOAC before randomization, with no interruption of more than 7 days; patients needing ongoing full-dose anticoagulation or antiplatelet therapy were excluded.",
+          "src": [
+            "A2"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "arms": [
+            "Rivaroxaban 20 mg",
+            "Rivaroxaban 10 mg",
+            "Aspirin 100 mg"
+          ],
+          "unit": "no. (%) over up to 12 months",
+          "comparisons": [
+            "20 mg vs aspirin",
+            "10 mg vs aspirin"
+          ],
+          "rows": [
+            {
+              "label": "Recurrent fatal or nonfatal VTE (primary)",
+              "values": [
+                "17 (1.5)",
+                "13 (1.2)",
+                "50 (4.4)"
+              ],
+              "effects": [
+                "HR 0.34 (95% CI 0.20–0.59); P<0.001",
+                "HR 0.26 (95% CI 0.14–0.47); P<0.001"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Fatal VTE",
+              "values": [
+                "2 (0.2)",
+                "0",
+                "2 (0.2)"
+              ],
+              "effects": [
+                "—",
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Primary outcome, MI, ischemic stroke or systemic embolism",
+              "values": [
+                "19 (1.7)",
+                "18 (1.6)",
+                "56 (5.0)"
+              ],
+              "effects": [
+                "HR 0.34 (95% CI 0.20–0.57)",
+                "HR 0.32 (95% CI 0.19–0.54)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Death from any cause",
+              "values": [
+                "8 (0.7)",
+                "2 (0.2)",
+                "7 (0.6)"
+              ],
+              "effects": [
+                "—",
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding",
+              "values": [
+                "6 (0.5)",
+                "5 (0.4)",
+                "3 (0.3)"
+              ],
+              "effects": [
+                "HR 2.01 (95% CI 0.50–8.04); P=0.32",
+                "HR 1.64 (95% CI 0.39–6.84); P=0.50"
+              ],
+              "src": [
+                "E3"
+              ]
+            },
+            {
+              "label": "Clinically relevant nonmajor bleeding",
+              "values": [
+                "30 (2.7)",
+                "22 (2.0)",
+                "20 (1.8)"
+              ],
+              "effects": [
+                "HR 1.53 (95% CI 0.87–2.69); P=0.14",
+                "HR 1.09 (95% CI 0.59–2.00); P=0.78"
+              ],
+              "src": [
+                "E3"
+              ]
+            },
+            {
+              "label": "Major or clinically relevant nonmajor bleeding",
+              "values": [
+                "36 (3.3)",
+                "27 (2.4)",
+                "23 (2.0)"
+              ],
+              "effects": [
+                "HR 1.59 (95% CI 0.94–2.69); P=0.08",
+                "HR 1.16 (95% CI 0.67–2.03); P=0.60"
+              ],
+              "src": [
+                "E3"
+              ]
+            }
+          ],
+          "note": "Intention-to-treat (1107, 1127 and 1131 patients who took study drug). Efficacy counts the individual intended treatment period; bleeding counts the time on study drug plus 2 days. 20 mg vs 10 mg for recurrent VTE: HR 1.34 (95% CI 0.65–2.75); P=0.42. Hazard ratios were not given for fatal VTE or death.",
+          "noteSrc": [
+            "E1",
+            "E3",
+            "C3"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Provoked index event",
+          "value": "Recurrent VTE 9/666 (1.4%) with 20 mg, 6/647 (0.9%) with 10 mg and 24/663 (3.6%) with aspirin.",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Unprovoked index event",
+          "value": "8/441 (1.8%), 7/480 (1.5%) and 26/468 (5.6%).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Previous VTE",
+          "value": "3/198 (1.5%), 2/197 (1.0%) and 17/194 (8.8%).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Other prespecified subgroups",
+          "value": "Results for recurrent VTE and for major or clinically relevant nonmajor bleeding were consistent with the overall effects (supplement Figs. S1 through S4).",
+          "src": [
+            "S2"
+          ]
+        }
+      ],
+      "nnt": [
+        {
+          "label": "Paper's estimate",
+          "value": "33 patients treated for up to 12 months with 20 mg, and 30 with 10 mg, instead of aspirin to prevent one fatal or nonfatal recurrent VTE.",
+          "src": [
+            "N1"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Rivaroxaban 20 mg or 10 mg once daily, or aspirin 100 mg once daily, all with food and double-blind, for an intended 12 months (at least 6 months for patients randomized late). Started at least 24 hours after the last DOAC dose, or when the INR was 2.5 or lower after a VKA.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "Current U.S. label",
+          "text": "The XARELTO label lists 10 mg once daily, with or without food, after at least 6 months of standard anticoagulant treatment to reduce the risk of recurrent DVT and/or PE in patients at continued risk, with CrCl 15 mL/min or more; the trial's 20 mg arm is not the labeled extended dose.",
+          "src": [
+            "L1",
+            "D1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "3396 patients from 244 sites in 31 countries, March 2014 to March 2016; 31 (0.9%) who took no study drug were excluded, leaving 3365.",
+          "src": [
+            "C1"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Double-blind, 1:1:1 with matching placebos, stratified by index diagnosis and country; independent blinded adjudication of the index event and all suspected outcomes.",
+          "src": [
+            "D1",
+            "C2"
+          ]
+        },
+        {
+          "label": "Stopped study drug early",
+          "value": "138 (20 mg), 143 (10 mg) and 182 (aspirin) patients; lost to follow-up 3, 3 and 4.",
+          "src": [
+            "C4"
+          ]
+        },
+        {
+          "label": "Statistics",
+          "value": "Superiority of each dose over aspirin; 80 primary events for 90% power. Enrollment was raised from 2850 to 3300 when blinded data showed fewer events than expected.",
+          "src": [
+            "C3"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Bayer Pharmaceuticals sponsored the trial; the steering committee included academic and sponsor-employed authors, and the sponsor collected, maintained and analyzed the data.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "Patients who needed extended full-dose anticoagulation were excluded, so the trial does not show whether 10 mg is enough for them.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Treatment lasted up to 12 months; the authors call for studies of longer treatment.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The trial was not powered to show noninferiority of 10 mg to 20 mg; the authors call conclusions on that comparison speculative.",
+          "src": [
+            "LM1"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main p.1214 (PDF p.4), Table 1",
+        "quote": "Rivaroxaban 20 mg (N = 1107) / Rivaroxaban 10 mg (N = 1127) / Aspirin 100 mg (N = 1131). Male sex 602 (54.4) / 620 (55.0) / 643 (56.9). Age Mean 57.9±14.7 / 58.8±14.7 / 58.8±14.7. Weight <70 kg 276 (24.9) / 283 (25.1) / 277 (24.5); >90 kg 360 (32.5) / 364 (32.3) / 346 (30.6). Creatinine clearance 30 to <50 ml/min 40 (3.6) / 49 (4.3) / 63 (5.6). Isolated deep-vein thrombosis 565 (51.0) / 565 (50.1) / 577 (51.0). Isolated pulmonary embolism 381 (34.4) / 381 (33.8) / 366 (32.4). Both deep-vein thrombosis and pulmonary embolism 155 (14.0) / 179 (15.9) / 181 (16.0). Provoked 666 (60.2) / 647 (57.4) / 663 (58.6). Unprovoked 441 (39.8) / 480 (42.6) / 468 (41.4). Known thrombophilia 79 (7.1) / 74 (6.6) / 70 (6.2). Previous venous thromboembolism 198 (17.9) / 197 (17.5) / 194 (17.2). Active cancer 25 (2.3) / 27 (2.4) / 37 (3.3)."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main pp.1212–1213 (PDF pp.2–3), Patients",
+        "quote": "Patients were eligible for inclusion in the study if they were 18 years of age or older; had objectively confirmed, symptomatic proximal deep-vein thrombosis or pulmonary embolism; had been treated for 6 to 12 months with an anticoagulant agent, including a vitamin K antagonist or a direct oral anticoagulant agent such as dabigatran, rivaroxaban, apixaban, or edoxaban; and had not interrupted therapy for more than 7 days before randomization. Patients were ineligible if they had a contraindication to continued anticoagulant therapy or if they required extended anticoagulant therapy at therapeutic doses or antiplatelet therapy. Additional ineligibility criteria included a calculated creatinine clearance of less than 30 ml per minute"
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main p.1216 (PDF p.6), Table 2 (Prespecified Efficacy Outcomes)",
+        "quote": "Rivaroxaban 20 mg (N = 1107) / 10 mg (N = 1127) / Aspirin 100 mg (N = 1131) / 20 mg vs. aspirin HR (95% CI) / 10 mg vs. aspirin HR (95% CI) / 20 mg vs. 10 mg HR (95% CI) / P Value. Primary efficacy outcome: Recurrent venous thromboembolism 17 (1.5) / 13 (1.2) / 50 (4.4) / 0.34 (0.20–0.59) / 0.26 (0.14–0.47) / 1.34 (0.65–2.75) / 0.42; Fatal venous thromboembolism 2 (0.2) / 0 / 2 (0.2). Other efficacy outcomes: Primary efficacy outcome, myocardial infarction, ischemic stroke, or systemic embolism 19 (1.7) / 18 (1.6) / 56 (5.0) / 0.34 (0.20–0.57) / 0.32 (0.19–0.54) / 1.08 (0.57–2.06) / 0.80. Death from any cause 8 (0.7) / 2 (0.2) / 7 (0.6)."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main p.1211 (PDF p.1), Abstract",
+        "quote": "hazard ratio for 20 mg of rivaroxaban vs. aspirin, 0.34; 95% confidence interval [CI], 0.20 to 0.59; hazard ratio for 10 mg of rivaroxaban vs. aspirin, 0.26; 95% CI, 0.14 to 0.47; P<0.001 for both comparisons"
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main p.1220 (PDF p.10), Table 4 (Prespecified Safety Outcomes)",
+        "quote": "Rivaroxaban 20 mg (N = 1107) / 10 mg (N = 1127) / Aspirin 100 mg (N = 1131) / 20 mg vs. aspirin HR (95% CI), P / 10 mg vs. aspirin HR (95% CI), P. Major bleeding 6 (0.5) / 5 (0.4) / 3 (0.3) / 2.01 (0.50–8.04), 0.32 / 1.64 (0.39–6.84), 0.50. Major or clinically relevant nonmajor bleeding 36 (3.3) / 27 (2.4) / 23 (2.0) / 1.59 (0.94–2.69), 0.08 / 1.16 (0.67–2.03), 0.60. Clinically relevant nonmajor 30 (2.7) / 22 (2.0) / 20 (1.8) / 1.53 (0.87–2.69), 0.14 / 1.09 (0.59–2.00), 0.78. Footnote: Safety outcomes were assessed in the intention-to-treat population during the period of study-drug administration plus a 2-day window."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main p.1218 (PDF p.8), Table 3 (recurrent VTE by risk profile)",
+        "quote": "Rivaroxaban 20 mg / Rivaroxaban 10 mg / Aspirin 100 mg, Recurrent VTE number/total number (percent). Provoked index event 9/666 (1.4) / 6/647 (0.9) / 24/663 (3.6). Unprovoked index event 8/441 (1.8) / 7/480 (1.5) / 26/468 (5.6). History of venous thromboembolism Yes 3/198 (1.5) / 2/197 (1.0) / 17/194 (8.8)."
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main p.1218 (PDF p.8), Results, Other Outcomes",
+        "quote": "In prespecified subgroup analyses of the primary efficacy outcome and the composite outcome of major and clinically relevant nonmajor bleeding, results were consistent with the overall treatment effects (Figs. S1 through S4 in the Supplementary Appendix)."
+      },
+      {
+        "id": "N1",
+        "doc": "main",
+        "locus": "Main p.1221 (PDF p.11), Discussion",
+        "quote": "Consequently, the number of patients who would need to be treated for up to 12 months with rivaroxaban instead of aspirin to prevent one episode of fatal or nonfatal recurrent venous thromboembolism without increasing the risk of bleeding was 33 with the 20-mg dose and 30 with the 10-mg dose."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main p.1213 (PDF p.3), Randomization",
+        "quote": "Randomization with a block size of six was performed with the use of an interactive voice-response system and was stratified according to the index diagnosis (deep-vein thrombosis or pulmonary embolism) and country. Patients were enrolled at least 24 hours after they had received the last dose of a direct oral anticoagulant agent or, if they were receiving a vitamin K antagonist, when the international normalized ratio was 2.5 or lower. Patients were assigned, in a 1:1:1 ratio, to receive 20 mg of rivaroxaban, 10 mg of rivaroxaban, or 100 mg of aspirin, all given once daily with food. Rivaroxaban (20 mg and 10 mg) and matching placebo were provided as identical-appearing, immediate-release film-coated tablets, whereas aspirin and matching placebo were provided as enteric-coated tablets. The intended duration of administration of the study drug was 12 months, but patients who underwent randomization after the requisite number of primary efficacy outcomes had been reached were treated for at least 6 months."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "XARELTO label (DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, v65, effective 2026-09-10), Highlights (Dosage and Administration, 2.1) and Section 2.1, Table 1",
+        "quote": "Reduction in the Risk of Recurrence of DVT and/or PE in patients at continued risk for DVT and/or PE : 10 mg once daily with or without food, after at least 6 months of standard anticoagulant treatment ( 2.1 ) ... Reduction in the Risk of Recurrence of DVT and/or PE in patients at continued risk for DVT and/or PE CrCl ≥15 mL/min 10 mg once daily, after at least 6 months of standard anticoagulant treatment Take with or without food CrCl <15 mL/min Avoid Use"
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main p.1215 (PDF p.5), Results, Study Patients",
+        "quote": "From March 2014 through March 2016, a total of 3396 patients from 244 sites in 31 countries were enrolled. After the exclusion of 31 patients (0.9%) because they did not receive any study drug, 3365 patients were included in the primary analyses."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main p.1212 (PDF p.2), Study Design and Oversight",
+        "quote": "An independent committee whose members were unaware of the study-group assignments adjudicated the qualifying initial diagnosis (deep-vein thrombosis or pulmonary embolism) and all suspected outcomes that occurred during the study."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main pp.1213–1215 (PDF pp.3–5), Statistical Analysis",
+        "quote": "The study was designed to test the hypothesis that each dose of rivaroxaban would be superior to aspirin with respect to the primary efficacy outcome. We determined that the occurrence of 80 primary efficacy outcome events would provide a power of 90% to show the superiority of each dose of rivaroxaban over aspirin ... we calculated that we would need to enroll 2850 patients. However, this number was increased to 3300 when review of blinded data revealed a lower-than-expected overall incidence of the primary efficacy outcome. ... Efficacy outcomes were considered during the individual intended treatment period, whereas safety outcomes were considered during the time from administration of the first dose of a study drug to 48 hours after the administration of the last dose."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main p.1215 (PDF p.5), Figure 1 (Enrollment and Outcomes)",
+        "quote": "Rivaroxaban, 20 mg: 1107 Were included in intention-to-treat and safety analyses; 138 Prematurely discontinued study treatment; 3 Were lost to follow-up. Rivaroxaban, 10 mg: 1127 Were included in intention-to-treat and safety analyses; 143 Prematurely discontinued study treatment; 3 Were lost to follow-up. Aspirin, 100 mg: 1131 Were included in intention-to-treat and safety analyses; 182 Prematurely discontinued study treatment; 4 Were lost to follow-up."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main p.1212 (PDF p.2), Study Design and Oversight",
+        "quote": "The trial was sponsored by Bayer Pharmaceuticals. The steering committee, which included both academic authors and those employed by the sponsor, had final responsibility for the design of the study, the development of the protocol, the oversight of the study, the verification of the data, and the analyses. The sponsor collected, maintained, and analyzed the data; the academic authors had access to the data at all times through the sponsor."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main p.1221 (PDF p.11), Discussion",
+        "quote": "Our study has several potential limitations. First, patients who required extended treatment with therapeutic doses of anticoagulant agents were excluded. Therefore, it remains unknown whether the 10-mg dose of rivaroxaban would be sufficient to prevent recurrence in such patients. Second, in this study and in the previous trial comparing rivaroxaban with placebo for extended treatment of venous thromboembolism, therapy was given for up to 12 months. Consequently, additional studies are needed to determine the utility of continuing treatment for longer periods. Third, our study was not powered to show the noninferiority of the 10-mg dose of rivaroxaban to the established treatment regimen of 20 mg, so any conclusions with respect to this issue are speculative."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EINSTEIN-CHOICE Supplementary Appendix",
+        "citation": "Weitz JI, et al. N Engl J Med. 2017;376:1211-1222, Supplementary Appendix (NEJM.org).",
+        "url": "https://doi.org/10.1056/NEJMoa1700518"
+      },
+      {
+        "label": "XARELTO (rivaroxaban) U.S. prescribing information",
+        "citation": "XARELTO (rivaroxaban). DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610. Version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
+      }
     ]
   },
   {
@@ -5849,7 +7177,7 @@ window.ANTICOAG_TRIALS = [
     "population": "Patients with venous thromboembolism who had completed at least 3 months of anticoagulation. The active-control study had 1,430 patients on dabigatran and 1,426 patients on warfarin.",
     "intervention": "Dabigatran 150 mg twice daily.",
     "comparator": "Warfarin (INR 2.0–3.0).",
-    "primaryResult": "Recurrent venous thromboembolism occurred in 26 of 1,430 (1.8%) with dabigatran vs 18 of 1,426 (1.3%) with warfarin (hazard ratio 1.44; 95% CI 0.78–2.64; P=0.01 for noninferiority). The abstract reports that noninferiority P value and does not print the noninferiority margin.",
+    "primaryResult": "Recurrent venous thromboembolism occurred in 26 of 1,430 (1.8%) with dabigatran vs 18 of 1,426 (1.3%) with warfarin (hazard ratio 1.44; 95% CI 0.78–2.64; P=0.01 for noninferiority against a prespecified hazard-ratio margin of 2.85, which the authors call large).",
     "safety": "Major bleeding occurred in 13 patients (0.9%) with dabigatran vs 25 (1.8%) with warfarin (hazard ratio 0.52; 95% CI 0.27–1.02). Major or clinically relevant bleeding was less frequent with dabigatran (hazard ratio 0.54; 95% CI 0.41–0.71). Acute coronary syndromes occurred in 13 (0.9%) vs 3 (0.2%) (P=0.02).",
     "takeaway": "For extended treatment after venous thromboembolism, dabigatran 150 mg twice daily met the paper’s noninferiority test versus warfarin and had less major or clinically relevant bleeding, with more acute coronary syndromes.",
     "cite": "Schulman S, et al. N Engl J Med. 2013;368:709-718. RE-MEDY is the warfarin comparison in this paper. RE-SONATE is the placebo comparison in the same paper.",
@@ -5860,8 +7188,8 @@ window.ANTICOAG_TRIALS = [
     "background": "After the acute phase of venous thromboembolism, extended anticoagulation can be continued with a vitamin K antagonist. RE-MEDY compared dabigatran with warfarin in people who had already finished at least 3 months of treatment. RE-SONATE, in the same paper, compared dabigatran with placebo.",
     "designNotes": "Randomized. Double-blind, from the paper (“two double-blind, randomized trials”) and from ClinicalTrials.gov NCT00329238 (dabigatran 150 mg twice daily plus warfarin placebo, versus warfarin INR 2.0–3.0 plus dabigatran placebo). The registry lists the primary composite of recurrent VTE or VTE-related death at 18 months and at 36 months. The published recurrent-VTE counts above are the New England Journal of Medicine results. The abstract does not label them as the 18-month or the 36-month row.",
     "strengths": "Double-blind active-control comparison with separate reporting of recurrent VTE, major bleeding, major or clinically relevant bleeding, and acute coronary syndromes.",
-    "limitations": "The noninferiority margin is not printed in the abstract, so the P=0.01 result is quoted with the hazard ratio and confidence interval, not as a margin-free claim. More acute coronary syndromes occurred with dabigatran. This is not the placebo trial (see RE-SONATE) and not an acute-treatment trial (see RE-COVER).",
-    "journalClub": "A published active-control comparison. Double-blind and randomized. Limited by the unprinted noninferiority margin and the acute-coronary-syndrome imbalance. RE-MEDY (versus warfarin) stays separate from RE-SONATE (versus placebo). Same paper, different question.",
+    "limitations": "The noninferiority margin was a hazard ratio of 2.85, which the authors call large; the upper confidence limit (2.64) was close to it. More acute coronary syndromes occurred with dabigatran. This is not the placebo trial (see RE-SONATE) and not an acute-treatment trial (see RE-COVER).",
+    "journalClub": "A published active-control comparison. Double-blind and randomized. Limited by the wide noninferiority margin (hazard ratio 2.85) and the acute-coronary-syndrome imbalance. RE-MEDY (versus warfarin) stays separate from RE-SONATE (versus placebo). Same paper, different question.",
     "guidelines": [
       {
         "society": "CHEST",
@@ -5887,6 +7215,459 @@ window.ANTICOAG_TRIALS = [
       {
         "text": "Acute coronary syndromes were more frequent with dabigatran than with warfarin, and the paper does not establish why, so this remains open.",
         "source": "RE-MEDY"
+      }
+    ],
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 55.4 vs 53.9 years.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Women",
+          "value": "39.1% vs 38.9%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Index event",
+          "value": "DVT only 65.6% vs 64.7%; PE only 22.7% vs 23.5%; both 11.7% vs 11.8%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Renal function (CrCl)",
+          "value": "Mean 104.2 vs 106.6 mL/min (Cockcroft–Gault).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Weight",
+          "value": "Mean 86.1 vs 86.0 kg.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Known thrombophilia",
+          "value": "18.3% vs 18.4%; active cancer 4.2% vs 4.1%.",
+          "src": [
+            "A2"
+          ]
+        },
+        {
+          "label": "Treatment before randomization",
+          "value": "Mean 198 vs 200 days (3 to 12 months required); about two fifths had rolled over from RE-COVER or RE-COVER II.",
+          "src": [
+            "A2",
+            "A3"
+          ]
+        },
+        {
+          "label": "Cardiovascular history",
+          "value": "Coronary artery disease 8.4% vs 6.1% (P=0.02); diabetes 10.5% vs 7.6% (P=0.007); hypertension 40.7% vs 36.5% (P=0.02).",
+          "src": [
+            "A2"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "arms": [
+            "Dabigatran",
+            "Warfarin"
+          ],
+          "unit": "no. of patients (%) over the planned 6 to 36 months",
+          "comparisons": [
+            "Dabigatran vs warfarin"
+          ],
+          "rows": [
+            {
+              "label": "Recurrent or fatal VTE (primary)",
+              "values": [
+                "26 (1.8)",
+                "18 (1.3)"
+              ],
+              "effects": [
+                "HR 1.44 (95% CI 0.78–2.64); P=0.01 for noninferiority (margin 2.85)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Symptomatic DVT",
+              "values": [
+                "17 (1.2)",
+                "13 (0.9)"
+              ],
+              "effects": [
+                "HR 1.32 (95% CI 0.64–2.71)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Symptomatic nonfatal PE",
+              "values": [
+                "10 (0.7)",
+                "5 (0.4)"
+              ],
+              "effects": [
+                "HR 2.04 (95% CI 0.70–5.98)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "All deaths",
+              "values": [
+                "17 (1.2)",
+                "19 (1.3)"
+              ],
+              "effects": [
+                "HR 0.90 (95% CI 0.47–1.72)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding",
+              "values": [
+                "13 (0.9)",
+                "25 (1.8)"
+              ],
+              "effects": [
+                "HR 0.52 (95% CI 0.27–1.02); P=0.06"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major or clinically relevant bleeding",
+              "values": [
+                "80 (5.6)",
+                "145 (10.2)"
+              ],
+              "effects": [
+                "HR 0.54 (95% CI 0.41–0.71); P<0.001"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Any bleeding",
+              "values": [
+                "277 (19.4)",
+                "373 (26.2)"
+              ],
+              "effects": [
+                "HR 0.71 (95% CI 0.61–0.83); P<0.001"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Acute coronary syndrome on treatment",
+              "values": [
+                "13 (0.9)",
+                "3 (0.2)"
+              ],
+              "effects": [
+                "P=0.02"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Adverse event leading to stopping study drug",
+              "values": [
+                "145 (10.1)",
+                "126 (8.8)"
+              ],
+              "effects": [
+                "P=0.26"
+              ],
+              "src": [
+                "E1"
+              ]
+            }
+          ],
+          "note": "Efficacy: patients who took at least one dose, over the planned treatment period. Bleeding: on treatment plus 3 days. Risk difference for the primary outcome at 18 months 0.38 percentage points (95% CI −0.50 to 1.25); both noninferiority criteria were met. The 13 acute coronary syndromes with dabigatran were 10 myocardial infarctions and 3 unstable angina.",
+          "noteSrc": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Symptomatic PE at entry",
+          "value": "Primary outcome 14/491 with dabigatran vs 7/503 with warfarin (interaction P=0.275).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Previous VTE besides the index event",
+          "value": "13/747 vs 13/778 (interaction P=0.200).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Active cancer",
+          "value": "2/60 vs 1/59.",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Age 75 or older",
+          "value": "0/140 vs 0/119. The paper reports no significant subgroup differences in efficacy or bleeding.",
+          "src": [
+            "S1",
+            "E2"
+          ]
+        }
+      ],
+      "nnt": [
+        {
+          "label": "From Table 2, major or clinically relevant bleeding avoided",
+          "value": "About 22 patients treated with dabigatran instead of warfarin per event avoided over the planned 6 to 36 months (crude 10.2% minus 5.6%).",
+          "src": [
+            "N1"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Dabigatran 150 mg twice daily (fixed dose) or warfarin to INR 2.0–3.0, double-dummy with sham INRs, after 3 to 12 months of initial treatment; prior anticoagulant stopped and study drug started at INR 2.3 or lower. Planned treatment 6 to 36 months.",
+          "src": [
+            "D1",
+            "D2",
+            "A3"
+          ]
+        },
+        {
+          "label": "Current U.S. label",
+          "text": "The PRADAXA label lists 150 mg twice daily after previous treatment to reduce the risk of recurrent DVT and PE in adults with CrCl above 30 mL/min, gives no dose for CrCl 30 mL/min or less or dialysis, and lists avoiding P-gp inhibitors when CrCl is below 50 mL/min.",
+          "src": [
+            "L1"
+          ]
+        }
+      ],
+      "ttr": {
+        "text": "Warfarin INR 2.0–3.0 for a median of 65.3% of the time; below range 17.3% and above range 12.2%.",
+        "src": [
+          "T1"
+        ]
+      },
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "2866 patients at 265 sites in 33 countries, July 2006 to July 2010.",
+          "src": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "label": "Design change",
+          "value": "Planned for 18 months of treatment; a lower-than-expected event rate led to a larger sample (2000 to 2850) and planned treatment of 6 to 36 months, analyzed as three duration cohorts combined by meta-analysis.",
+          "src": [
+            "C3",
+            "D2"
+          ]
+        },
+        {
+          "label": "Noninferiority margins",
+          "value": "Hazard ratio upper 95% CI below 2.85 and risk difference below 2.8 percentage points at 18 months; both had to be met.",
+          "src": [
+            "C3"
+          ]
+        },
+        {
+          "label": "Stopped study drug early",
+          "value": "276 (19.3%) vs 281 (19.7%).",
+          "src": [
+            "C4"
+          ]
+        },
+        {
+          "label": "Adjudication",
+          "value": "Central committees unaware of assignment adjudicated recurrent VTE, bleeding, deaths, acute coronary events and liver-test abnormalities.",
+          "src": [
+            "D2"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Boehringer Ingelheim funded, designed and conducted the trial and analyzed the data with a steering committee shared with RE-SONATE; the seven academic authors wrote the manuscript.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "The authors call the noninferiority margin of 2.85 a limitation of the design, since it accepts nearly a threefold increase in risk; the upper 95% CI (2.64) came close to it.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Acute coronary syndromes were more frequent with dabigatran (13 vs 3); the authors say whether dabigatran raises myocardial infarction risk is unclear.",
+          "src": [
+            "E1",
+            "LM2"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main p.712 (PDF p.4), Table 1",
+        "quote": "Active-Control Study: Dabigatran (N = 1430) / Warfarin (N = 1426). Age Mean 55.4±15.0 / 53.9±15.3. Female sex 559 (39.1) / 555 (38.9). Weight Mean 86.1±19.3 / 86.0±18.9. Estimated creatinine clearance — ml/min 104.2±38.6 / 106.6±37.9. Deep-vein thrombosis only 938 (65.6) / 922 (64.7). Pulmonary embolism only 324 (22.7) / 335 (23.5). Both deep-vein thrombosis and pulmonary embolism 167 (11.7) / 168 (11.8). Footnote: Creatinine clearance was estimated according to the Cockcroft–Gault method."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main p.713 (PDF p.5), Table 1 (continued)",
+        "quote": "Active-Control Study: Dabigatran (N = 1430) / Warfarin (N = 1426). Known thrombophilia 262 (18.3) / 263 (18.4). Active cancer 60 (4.2) / 59 (4.1). Coronary artery disease 120 (8.4) / 87 (6.1) (P = 0.02). Diabetes mellitus 150 (10.5) / 108 (7.6) (P = 0.007). Hypertension 582 (40.7) / 520 (36.5) (P = 0.02). Treatment duration before randomization — days 198±157 / 200±117. Enrolled from RE-COVER study: Dabigatran group 236 (16.5) / 254 (17.8); Warfarin group 283 (19.8) / 243 (17.0). Enrolled from RE-COVER II study 70 (4.9) / 55 (3.9).",
+        "arithmetic": "From RE-COVER or RE-COVER II: 236 + 283 + 70 = 589 of 1430 (41.2%) vs 254 + 243 + 55 = 552 of 1426 (38.7%)."
+      },
+      {
+        "id": "A3",
+        "doc": "main",
+        "locus": "Main p.710 (PDF p.2), Study Patients",
+        "quote": "The required duration of initial treatment before trial enrollment was 3 to 12 months for the active-control study and 6 to 18 months for the placebo-control study."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main p.714 (PDF p.6), Table 2 (Active-Control Study)",
+        "quote": "Dabigatran (N = 1430) / Warfarin (N = 1426) / Hazard Ratio (95% CI) / P Value. Primary end point of recurrent or fatal venous thromboembolism 26 (1.8) / 18 (1.3) / 1.44 (0.78–2.64) / 0.01. Symptomatic deep-vein thrombosis 17 (1.2) / 13 (0.9) / 1.32 (0.64–2.71) / 0.46. Symptomatic nonfatal pulmonary embolism 10 (0.7) / 5 (0.4) / 2.04 (0.70–5.98) / 0.19. All deaths 17 (1.2) / 19 (1.3) / 0.90 (0.47–1.72) / 0.74. Major bleeding event 13 (0.9) / 25 (1.8) / 0.52 (0.27–1.02) / 0.06. Major or clinically relevant bleeding event 80 (5.6) / 145 (10.2) / 0.54 (0.41–0.71) / <0.001. Any bleeding event 277 (19.4) / 373 (26.2) / 0.71 (0.61–0.83) / <0.001. Adverse event leading to discontinuation of study drug 145 (10.1) / 126 (8.8) / 0.26. Acute coronary syndrome During treatment 13 (0.9) / 3 (0.2) / 0.02. Footnotes: The P value for the primary outcome is for noninferiority, for which the margin was 2.85. The safety analysis by default was based on the treatment period and a 3-day washout period after the end of treatment."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main p.713 (PDF p.5), Results, Efficacy and Safety in the Active-Control Study",
+        "quote": "the risk difference at 18 months was 0.38 percentage points (95% CI, −0.50 to 1.25) (Fig. 1A), calculated with the use of the meta-analytic approach. ... Dabigatran thus met the criteria for noninferiority to warfarin with regard to the prevention of recurrent or fatal venous thromboembolism (P<0.001 for the risk-difference criterion and P = 0.01 for the hazard–ratio criterion). There were no significant differences in efficacy ... There were no significant differences in the risk of bleeding according to study treatment in predefined subgroups."
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main pp.713–714 (PDF pp.5–6), Results",
+        "quote": "We observed a higher incidence of acute coronary events in the dabigatran group (events in 13 patients [0.9%]: 10 with myocardial infarction and 3 with unstable angina) than in the warfarin group (events in 3 patients [0.2%]: 1 with myocardial infarction and 2 with unstable angina)."
+      },
+      {
+        "id": "S1",
+        "doc": "supp",
+        "locus": "Supplementary Appendix p.11 (PDF p.12), Figure S2 (hazard ratio of the primary outcome by subgroup, active-control study)",
+        "quote": "Dabigatran Event Incidence/N / Warfarin Event Incidence/N / P Value for Interaction. Symptomatic PE Yes 14/491 / 7/503 (0.275). History of ≥1 previous VTE (excluding index event) Yes 13/747 / 13/778 (0.200). Active cancer Yes 2/60 / 1/59. Age ≥75 years 0/140 / 0/119.",
+        "note": "Image-only figure; values read from a 260-dpi render (img/remedy-s2hi-12.png and crops img/remedy-s2-*.png)."
+      },
+      {
+        "id": "N1",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 2 (Main p.714, PDF p.6)",
+        "quote": "Major or clinically relevant bleeding event 80 (5.6) / 145 (10.2).",
+        "arithmetic": "10.2 − 5.6 = 4.6 percentage points; 100/4.6 = 21.7 (about 22). Crude proportions over planned treatment periods of 6 to 36 months, not a fixed-time estimate."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main pp.710–711 (PDF pp.2–3), Randomization and Treatment",
+        "quote": "Prior anticoagulant therapy was discontinued, and the study drug was started when the international normalized ratio (INR) was 2.3 or lower. ... In the active-control study, patients were assigned in a 1:1 ratio to receive active dabigatran (at a fixed dose of 150 mg twice daily) and warfarin-like placebo or active warfarin and a dabigatran-like placebo. ... We adjusted the dose of warfarin or placebo to maintain an INR of 2.0 to 3.0 with the use of a point-of-care instrument that provided an encrypted INR."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main p.711 (PDF p.3), Randomization and Treatment; Follow-up and Outcome Measures",
+        "quote": "The active-control study was initially designed for 18 months of treatment. Because of a lower-than-projected event rate, the protocol was amended to increase the sample and extend the planned treatment period for patients already enrolled who consented to the extension, with the resulting planned study treatment period ranging from 6 to 36 months. ... Central committees, whose members were not aware of the treatment assignments, adjudicated suspected cases of recurrent venous thromboembolism, bleeding, death, acute coronary events (as well as cerebrovascular events in the placebo-control study), and liver-function abnormalities"
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "PRADAXA label (DailyMed setid ba74e3cd-b06f-4145-b284-5fd6b84ff3c9, v48, effective 2025-06-25), Highlights (Dosage and Administration, 2.2) and Section 2.2",
+        "quote": "Reduction in the Risk of Recurrence of DVT and PE in Adult Patients: For patients with CrCl > 30 mL/min: 150 mg orally, twice daily after previous treatment ( 2.2 ) ... Reduction in the Risk of Recurrence of DVT and PE CrCl ≤ 30 mL/min or on dialysis: Dosing recommendations cannot be provided CrCl < 50 mL/min with concomitant use of P-gp inhibitors: Avoid coadministration"
+      },
+      {
+        "id": "T1",
+        "doc": "main",
+        "locus": "Main p.712 (PDF p.4), Results, Treatment and Follow-up",
+        "quote": "In the warfarin group, the INR was in the therapeutic range (2.0 to 3.0) for a median of 65.3% of the time. The INR was below the therapeutic range 17.3% of the time and above the therapeutic range 12.2% of the time."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main p.710 (PDF p.2), Study Patients",
+        "quote": "We recruited patients for the active-control study from 265 sites in 33 countries and for the placebo-control study from 147 sites in 21 countries."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main p.712 (PDF p.4), Results, Patients",
+        "quote": "From July 2006 through July 2010, a total of 2866 patients underwent randomization in the active-control study, and from November 2007 through September 2010, a total of 1353 patients underwent randomization in the placebo-control study"
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main p.711 (PDF p.3), Statistical Analysis",
+        "quote": "with a power of 85% to exclude a hazard ratio of 2.85 (the noninferiority margin for the hazard ratio), ... and an absolute increase in the risk of recurrent venous thromboembolism of 2.8 percentage points at 18 months (the noninferiority margin for the risk difference), at a one-sided alpha level of 0.025. To meet these specifications, we estimated that we would need to enroll 2000 patients. In the protocol amendment described above, the sample was increased to 2850 patients. ... the protocol was further revised to group the study participants into three cohorts according to the duration of treatment (<18 months, 18 months, or >18 months) and to perform a meta-analysis of these three cohorts for the primary efficacy outcome. ... Both estimates had to satisfy the noninferiority criteria for dabigatran to be judged to be noninferior."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main p.712 (PDF p.4), Results, Treatment and Follow-up",
+        "quote": "In the active-control study, the study drug was stopped early in 276 patients (19.3%) in the dabigatran group ... and in 281 patients (19.7%) in the warfarin group"
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main p.710 (PDF p.2), Study Design",
+        "quote": "Both studies had a randomized, double-blind design and enrolled patients who had completed at least 3 months of treatment for venous thromboembolism. Both studies were funded, designed, and conducted, and the data analyzed, by Boehringer Ingelheim in conjunction with the steering committee, which was a common steering committee for the two trials. The members of the steering committee (the seven academic authors), who had independent access to the data, wrote the manuscript and made the decision to submit it for publication."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main p.717 (PDF p.9), Discussion",
+        "quote": "The upper limit of the 95% confidence interval for the hazard ratio (2.64) was close to the predefined noninferiority margin (2.85) ... The prespecified noninferiority margin for the hazard ratio of 2.85 is large, since it allows an increase in risk by a factor of nearly 3 to be accepted as noninferior. This is a limitation of the trial design."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main p.718 (PDF p.10), Discussion",
+        "quote": "There was a higher rate of acute coronary events with dabigatran than with warfarin, with no significant difference in these events between dabigatran and placebo. ... Whether dabigatran increases the risk of myocardial infarction is therefore still unclear."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RE-MEDY and RE-SONATE Supplementary Appendix",
+        "citation": "Schulman S, et al. N Engl J Med. 2013;368:709-718, Supplementary Appendix (NEJM.org).",
+        "url": "https://doi.org/10.1056/NEJMoa1113697"
+      },
+      {
+        "label": "PRADAXA (dabigatran etexilate) U.S. prescribing information",
+        "citation": "PRADAXA (dabigatran etexilate) capsules. DailyMed setid ba74e3cd-b06f-4145-b284-5fd6b84ff3c9. Version 48, effective 2025-06-25.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9"
       }
     ]
   },
@@ -5940,6 +7721,402 @@ window.ANTICOAG_TRIALS = [
         "text": "How does extended DOAC therapy compare with an active antithrombotic rather than placebo? EINSTEIN-CHOICE later compared extended rivaroxaban with aspirin.",
         "source": "EINSTEIN-CHOICE",
         "addressedBy": "EINSTEIN-CHOICE"
+      }
+    ],
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 56.1 vs 55.5 years.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Women",
+          "value": "44.1% vs 45.0%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Index event",
+          "value": "DVT only 63.3% vs 66.6%; PE only 26.9% vs 26.9%; both 6.9% vs 5.3%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Renal function (CrCl)",
+          "value": "Mean 99.6 vs 101.2 mL/min (Cockcroft–Gault).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Known thrombophilia",
+          "value": "12.8% vs 10.3%; previous cancer 6.5% vs 5.6%. Active cancer was an exclusion.",
+          "src": [
+            "A2"
+          ]
+        },
+        {
+          "label": "Treatment before randomization",
+          "value": "Mean 293 vs 299 days (6 to 18 months required).",
+          "src": [
+            "A2",
+            "A3"
+          ]
+        },
+        {
+          "label": "Previous VTE",
+          "value": "Only 2 dabigatran patients had VTE before the index event, so that subgroup is not shown in the supplement.",
+          "src": [
+            "S1"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "arms": [
+            "Dabigatran",
+            "Placebo"
+          ],
+          "unit": "no. of patients (%) over 6 months of treatment",
+          "comparisons": [
+            "Dabigatran vs placebo"
+          ],
+          "rows": [
+            {
+              "label": "Recurrent or fatal VTE or unexplained death (primary)",
+              "values": [
+                "3 (0.4)",
+                "37 (5.6)"
+              ],
+              "effects": [
+                "HR 0.08 (95% CI 0.02–0.25); P<0.001"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Symptomatic DVT",
+              "values": [
+                "2 (0.3)",
+                "22 (3.3)"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Symptomatic nonfatal PE",
+              "values": [
+                "1 (0.1)",
+                "14 (2.1)"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Unexplained death",
+              "values": [
+                "0",
+                "2 (0.3)"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding",
+              "values": [
+                "2 (0.3)",
+                "0"
+              ],
+              "effects": [
+                "Not estimable; P=1.0"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major or clinically relevant bleeding",
+              "values": [
+                "36 (5.3)",
+                "12 (1.8)"
+              ],
+              "effects": [
+                "HR 2.92 (95% CI 1.52–5.60); P=0.001"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Any bleeding",
+              "values": [
+                "72 (10.5)",
+                "39 (5.9)"
+              ],
+              "effects": [
+                "HR 1.82 (95% CI 1.23–2.68); P=0.003"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Adverse event leading to stopping study drug",
+              "values": [
+                "50 (7.3)",
+                "81 (12.3)"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            }
+          ],
+          "note": "Efficacy: patients who took at least one dose, over the planned treatment period. Bleeding: 684 vs 659 treated patients, on treatment plus 3 days; neither major bleed was fatal or in a critical organ. Rectal bleeding 2.8% vs 0.8%. Acute coronary syndrome: 1 in each group. After 12 more months off treatment (completed by 98.5%), the cumulative primary outcome was 6.9% vs 10.7% (HR 0.61; 95% CI 0.42–0.88).",
+          "noteSrc": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Index event PE",
+          "value": "Primary outcome 0/230 with dabigatran vs 14/213 with placebo (interaction P=0.987).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Age 65 or older",
+          "value": "1/237 vs 19/215 (interaction P=0.564 across age groups).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "CrCl 30 to below 50 mL/min",
+          "value": "1/41 vs 1/30 (interaction P=0.371 across CrCl groups). The paper reports no significant subgroup differences in efficacy.",
+          "src": [
+            "S1",
+            "E2"
+          ]
+        }
+      ],
+      "nnt": [
+        {
+          "label": "From Table 3, recurrent VTE prevented",
+          "value": "About 19 patients treated for 6 months per event prevented (crude 5.6% minus 0.4%).",
+          "src": [
+            "N1"
+          ]
+        },
+        {
+          "label": "From Table 3, major or clinically relevant bleeding caused",
+          "value": "About 29 patients treated for 6 months per extra event (crude 5.3% minus 1.8%).",
+          "src": [
+            "N1"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Dabigatran 150 mg twice daily (fixed dose) or matching placebo for 6 months after 6 to 18 months of initial treatment; prior anticoagulant stopped and study drug started at INR 2.3 or lower; no coagulation monitoring.",
+          "src": [
+            "D1",
+            "A3"
+          ]
+        },
+        {
+          "label": "Current U.S. label",
+          "text": "The PRADAXA label lists 150 mg twice daily after previous treatment to reduce the risk of recurrent DVT and PE in adults with CrCl above 30 mL/min, gives no dose for CrCl 30 mL/min or less or dialysis, and lists avoiding P-gp inhibitors when CrCl is below 50 mL/min.",
+          "src": [
+            "L1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "1353 patients at 147 sites in 21 countries, November 2007 to September 2010.",
+          "src": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Double-blind, placebo-controlled, stratified by study center; amended 6 months in to add 12 months of follow-up after treatment ended.",
+          "src": [
+            "D1",
+            "C3"
+          ]
+        },
+        {
+          "label": "Planned size",
+          "value": "36 events for 95% power to detect a 70% relative reduction; about 1800 patients assumed, with a 3% placebo event rate at 6 months.",
+          "src": [
+            "C3"
+          ]
+        },
+        {
+          "label": "Stopped study drug early",
+          "value": "71 (10.4%) vs 99 (15.0%).",
+          "src": [
+            "C4"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Boehringer Ingelheim funded, designed and conducted the trial and analyzed the data with a steering committee shared with RE-MEDY; the seven academic authors wrote the manuscript.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "Treatment lasted 6 months; recurrences continued after stopping, with a cumulative 6.9% vs 10.7% at the end of 12 months' further follow-up.",
+          "src": [
+            "E2",
+            "C3"
+          ]
+        },
+        {
+          "text": "Active cancer was an exclusion, only 2 dabigatran patients had VTE before the index event, and there were too few major bleeds (2 vs 0) to estimate a hazard ratio.",
+          "src": [
+            "A2",
+            "S1",
+            "E1"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main p.712 (PDF p.4), Table 1",
+        "quote": "Placebo-Control Study: Dabigatran (N = 681) / Placebo (N = 662). Age Mean 56.1±15.5 / 55.5±15.1. Female sex 300 (44.1) / 298 (45.0). Estimated creatinine clearance — ml/min 99.6±35.8 / 101.2±37.1. Deep-vein thrombosis only 431 (63.3) / 441 (66.6). Pulmonary embolism only 183 (26.9) / 178 (26.9). Both deep-vein thrombosis and pulmonary embolism 47 (6.9) / 35 (5.3). Footnote: Creatinine clearance was estimated according to the Cockcroft–Gault method."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main p.713 (PDF p.5), Table 1 (continued)",
+        "quote": "Placebo-Control Study: Dabigatran (N = 681) / Placebo (N = 662). Known thrombophilia 87 (12.8) / 68 (10.3). Active cancer 1¶ / 2¶. Previous cancer 44 (6.5) / 37 (5.6). Treatment duration before randomization — days 293±107 / 299±110. Footnote ¶: Active cancer was an exclusion criterion, and the numbers represent protocol violations."
+      },
+      {
+        "id": "A3",
+        "doc": "main",
+        "locus": "Main p.710 (PDF p.2), Study Patients",
+        "quote": "The required duration of initial treatment before trial enrollment was 3 to 12 months for the active-control study and 6 to 18 months for the placebo-control study."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main p.717 (PDF p.9), Table 3 (Placebo-Control Study)",
+        "quote": "Dabigatran (N = 681) / Placebo (N = 662) / Hazard Ratio (95% CI) / P Value. Primary end point of recurrent or fatal venous thromboembolism or unexplained death 3 (0.4) / 37 (5.6) / 0.08 (0.02–0.25) / <0.001. Symptomatic deep-vein thrombosis 2 (0.3) / 22 (3.3). Symptomatic nonfatal pulmonary embolism 1 (0.1) / 14 (2.1). Unexplained death 0 / 2 (0.3). Major bleeding event 2 (0.3) / 0 / Not estimable / 1.0. Major or clinically relevant bleeding event 36 (5.3) / 12 (1.8) / 2.92 (1.52–5.60) / 0.001. Any bleeding event 72 (10.5) / 39 (5.9) / 1.82 (1.23–2.68) / 0.003. Adverse event leading to discontinuation of study drug 50 (7.3) / 81 (12.3). Acute coronary syndrome during treatment 1 (0.1) / 1 (0.2). Footnotes: The safety analysis included 684 patients who received dabigatran and 659 who received placebo. None of the major bleeding events were fatal or occurred in a critical organ."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main p.714 (PDF p.6), Results, Efficacy and Safety in the Placebo-Control Study",
+        "quote": "There were no significant differences in efficacy according to study treatment in predefined subgroups (Fig. S3 in the Supplementary Appendix). The extended 12-month follow-up was completed for 1323 of the 1343 patients who underwent randomization and received the study drug (98.5%), at which point the cumulative incidence of the primary efficacy outcome was 6.9% in the dabigatran group as compared with 10.7% in the placebo group (hazard ratio, 0.61; 95% CI, 0.42 to 0.88)."
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main p.715 (PDF p.7), Results",
+        "quote": "Rectal bleeding occurred in 19 patients (2.8%) in the dabigatran group and in 5 patients (0.8%) in the placebo group, whereas the incidence of bleeding at other sites was similar in the two groups. In this study, there was 1 acute coronary event in each group."
+      },
+      {
+        "id": "S1",
+        "doc": "supp",
+        "locus": "Supplementary Appendix p.12 (PDF p.13), Figure S3 (hazard ratio of the primary outcome by subgroup, placebo-control study)",
+        "quote": "Dabigatran Event Incidence/N / Placebo Event Incidence/N / P Value for Interaction. Qualifying index event as PE Yes 0/230 / 14/213 (0.987). Age ≥65 years 1/237 / 19/215 (age category 0.564). Creatinine clearance 30 to <50 mL/min 1/41 / 1/30 (0.371). Footnote: Only 2 dabigatran patients (no events) had \"History of ≥1 previous VTE (excluding the index event)\", hence these subgroups are not presented.",
+        "note": "Image-only figure apart from the footnote; values read from a 220-dpi render (img/resonate-s3-13.png)."
+      },
+      {
+        "id": "N1",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 3 (Main p.717, PDF p.9)",
+        "quote": "Primary end point 3 (0.4) / 37 (5.6). Major or clinically relevant bleeding event 36 (5.3) / 12 (1.8).",
+        "arithmetic": "Recurrence: 5.6 − 0.4 = 5.2 percentage points; 100/5.2 = 19.2 (about 19). Bleeding: 5.3 − 1.8 = 3.5 percentage points; 100/3.5 = 28.6 (about 29). Crude proportions over the 6-month treatment period."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main pp.710–711 (PDF pp.2–3), Randomization and Treatment",
+        "quote": "Randomization was stratified according to the presence or absence of active cancer and according to the index diagnosis (deep-vein thrombosis or pulmonary embolism) in the active-control study and according to study center in the placebo-control study. Prior anticoagulant therapy was discontinued, and the study drug was started when the international normalized ratio (INR) was 2.3 or lower. ... In the placebo-control study, patients were assigned in a 1:1 ratio to receive dabigatran (at a fixed dose of 150 mg twice daily) or a matching placebo. Laboratory monitoring of coagulation was not performed in the placebo-control study"
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "PRADAXA label (DailyMed setid ba74e3cd-b06f-4145-b284-5fd6b84ff3c9, v48, effective 2025-06-25), Highlights (Dosage and Administration, 2.2) and Section 2.2",
+        "quote": "Reduction in the Risk of Recurrence of DVT and PE in Adult Patients: For patients with CrCl > 30 mL/min: 150 mg orally, twice daily after previous treatment ( 2.2 ) ... Reduction in the Risk of Recurrence of DVT and PE CrCl ≤ 30 mL/min or on dialysis: Dosing recommendations cannot be provided CrCl < 50 mL/min with concomitant use of P-gp inhibitors: Avoid coadministration"
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main p.710 (PDF p.2), Study Patients",
+        "quote": "We recruited patients for the active-control study from 265 sites in 33 countries and for the placebo-control study from 147 sites in 21 countries."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main p.712 (PDF p.4), Results, Patients",
+        "quote": "from November 2007 through September 2010, a total of 1353 patients underwent randomization in the placebo-control study"
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main p.711 (PDF p.3), Follow-up and Outcome Measures; Statistical Analysis",
+        "quote": "The placebo-control study was amended, 6 months after recruitment of the first patient, to extend the follow-up to 12 months after completion of the study treatment to evaluate the long-term risk of recurrence. ... We assumed a 70% reduction in the relative risk of the primary outcome with dabigatran and planned for a power of 95% to detect this difference, at a two-sided alpha of 0.05; on the basis of these specifications, 36 events were required. With an assumed frequency of the primary outcome of 3% at 6 months in the placebo group, a sample of approximately 1800 patients was needed."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main p.712 (PDF p.4), Results, Treatment and Follow-up",
+        "quote": "The study drug was stopped early in 71 patients (10.4%) in the dabigatran group ... and in 99 patients (15.0%) in the placebo group"
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main p.710 (PDF p.2), Study Design",
+        "quote": "Both studies had a randomized, double-blind design and enrolled patients who had completed at least 3 months of treatment for venous thromboembolism. Both studies were funded, designed, and conducted, and the data analyzed, by Boehringer Ingelheim in conjunction with the steering committee, which was a common steering committee for the two trials. The members of the steering committee (the seven academic authors), who had independent access to the data, wrote the manuscript and made the decision to submit it for publication."
+      }
+    ],
+    "sources": [
+      {
+        "label": "RE-MEDY and RE-SONATE Supplementary Appendix",
+        "citation": "Schulman S, et al. N Engl J Med. 2013;368:709-718, Supplementary Appendix (NEJM.org).",
+        "url": "https://doi.org/10.1056/NEJMoa1113697"
+      },
+      {
+        "label": "PRADAXA (dabigatran etexilate) U.S. prescribing information",
+        "citation": "PRADAXA (dabigatran etexilate) capsules. DailyMed setid ba74e3cd-b06f-4145-b284-5fd6b84ff3c9. Version 48, effective 2025-06-25.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9"
       }
     ]
   },
@@ -8028,7 +10205,7 @@ window.ANTICOAG_TRIALS = [
     "status": "published",
     "title": "Rivaroxaban for thromboprophylaxis after hospitalization for medical illness",
     "population": "Medically ill patients at hospital discharge with a modified IMPROVE score of 4 or higher, or a score of 2 or 3 plus a plasma D-dimer more than twice the local upper limit of normal. 12,024 randomized. 12,019 in the intention-to-treat analysis (rivaroxaban 6,007; placebo 6,012). ClinicalTrials.gov NCT02111564.",
-    "intervention": "Rivaroxaban for 45 days after discharge. The New England Journal of Medicine abstract says 10 mg once daily, with the dose adjusted for renal insufficiency. The trial registry (NCT02111564) says 10 mg once daily if creatinine clearance was at least 50 mL/min and 7.5 mg once daily if creatinine clearance was 30 to less than 50 mL/min.",
+    "intervention": "Rivaroxaban for 45 days, started at hospital discharge: 10 mg once daily if creatinine clearance was at least 50 mL/min, or 7.5 mg once daily if it was 30 to below 50 mL/min (paper, Methods).",
     "comparator": "Placebo for 45 days.",
     "primaryResult": "Symptomatic venous thromboembolism or death due to venous thromboembolism occurred in 50 of 6,007 (0.83%) with rivaroxaban versus 66 of 6,012 (1.10%) with placebo (HR 0.76; 95% CI 0.52–1.09; P=0.14). Not significant.",
     "safety": "Major bleeding occurred in 17 of 5,982 (0.28%) versus 9 of 5,980 (0.15%) (HR 1.88; 95% CI 0.84–4.23). Prespecified secondary outcome of symptomatic nonfatal venous thromboembolism was 0.18% versus 0.42% (HR 0.44; 95% CI 0.22–0.89). That secondary result does not replace the primary composite.",
@@ -8039,10 +10216,10 @@ window.ANTICOAG_TRIALS = [
     "pmid": "30145946",
     "expectedResults": null,
     "background": "The risk of venous thromboembolism does not stop at hospital discharge. MARINER tested a short extension of rivaroxaban in selected medically ill patients. It is prophylaxis after medical illness, not treatment of an acute clot, and not the in-hospital MAGELLAN question.",
-    "designNotes": "Randomized, double-blind, placebo-controlled. Treatment started at discharge and lasted 45 days. The primary efficacy outcome includes VTE-related death. The symptomatic nonfatal VTE comparison was prespecified and secondary. The 7.5 mg renal dose is registry text. The abstract says the 10 mg dose was adjusted for renal insufficiency and does not print 7.5 mg.",
+    "designNotes": "Randomized, double-blind, placebo-controlled. Treatment started at discharge and lasted 45 days. The primary efficacy outcome includes VTE-related death. The symptomatic nonfatal VTE comparison was prespecified and secondary. The 7.5 mg dose for creatinine clearance 30 to below 50 mL/min is in the paper's Methods; the abstract says only that the 10 mg dose was adjusted for renal insufficiency.",
     "strengths": "Large double-blind trial with a primary result that was not met, so a secondary VTE reduction cannot be taught as the headline.",
     "limitations": "Primary endpoint not met (P=0.14). Major-bleeding estimate is imprecise (95% CI 0.84–4.23). Selected by IMPROVE score or D-dimer, so the rates are not a description of every discharged medical patient. Not a treatment trial.",
-    "journalClub": "A negative primary trial. Randomized, double-blind, HR 0.76, P=0.14. The secondary nonfatal VTE reduction (HR 0.44) is real and still secondary. MARINER when the question is extended prophylaxis comes after medical discharge.",
+    "journalClub": "A negative primary trial. Randomized, double-blind, HR 0.76, P=0.14. The prespecified secondary outcome of symptomatic nonfatal VTE was lower with rivaroxaban (0.18% vs 0.42%; HR 0.44; 95% CI 0.22–0.89), but with the primary outcome not met it is an exploratory result with unadjusted confidence intervals, so it does not establish benefit. Use MARINER when the question is extended prophylaxis after medical discharge.",
     "guidelines": [
       {
         "society": "ASH",
@@ -8053,7 +10230,7 @@ window.ANTICOAG_TRIALS = [
       }
     ],
     "caveats": "Double-blind. The primary endpoint was not met (0.83% vs 1.10%; HR 0.76; 95% CI 0.52–1.09; P=0.14). Major bleeding 0.28% vs 0.15% (HR 1.88; 95% CI 0.84–4.23). The nonfatal VTE secondary result is not a substitute primary.",
-    "practiceTakeaway": "In MARINER, 45 days of rivaroxaban 10 mg daily after medical-hospital discharge did not significantly reduce symptomatic VTE or VTE death versus placebo (0.83% vs 1.10%; HR 0.76; 95% CI 0.52–1.09). Major bleeding was 0.28% versus 0.15% (HR 1.88; 95% CI 0.84–4.23).",
+    "practiceTakeaway": "In MARINER, 45 days of rivaroxaban after medical-hospital discharge (10 mg once daily if creatinine clearance was at least 50 mL/min; 7.5 mg once daily if 30 to below 50 mL/min, 18.3% of patients) did not significantly reduce symptomatic VTE or VTE death versus placebo (0.83% vs 1.10%; HR 0.76; 95% CI 0.52–1.09). Major bleeding was 0.28% versus 0.15% (HR 1.88; 95% CI 0.84–4.23).",
     "questionsAnswered": [
       {
         "text": "In medically ill patients selected at discharge by IMPROVE score or D-dimer, did 45 days of rivaroxaban 10 mg once daily (adjusted for kidney function), as given in the trial, reduce symptomatic or fatal VTE compared with placebo? No. The primary endpoint was not met.",
@@ -8068,6 +10245,462 @@ window.ANTICOAG_TRIALS = [
       {
         "text": "A prespecified secondary outcome, symptomatic nonfatal VTE, was lower with rivaroxaban. That result is hypothesis-generating, so the role of post-discharge prophylaxis remains open.",
         "source": "MARINER"
+      }
+    ],
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 69.7 years in both groups; 75 or older 35.9% vs 35.6%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Men",
+          "value": "52.1% vs 52.5%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Reason for admission",
+          "value": "Heart failure 40.6% vs 39.9%; respiratory insufficiency or COPD exacerbation 26.2% vs 26.8%; infectious disease 17.5% vs 17.4%; ischemic stroke 14.3% vs 14.4%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Renal function (CrCl)",
+          "value": "30 to below 50 mL/min in 18.3% of each group (the 7.5 mg stratum).",
+          "src": [
+            "A1",
+            "D1"
+          ]
+        },
+        {
+          "label": "Risk enrichment",
+          "value": "Modified IMPROVE score 4 or more 33.6% vs 34.5%; d-dimer more than twice the upper limit of normal 70.4% vs 70.5%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Index stay",
+          "value": "Mean 6.7 days in hospital; ICU or CCU stay 54.3% vs 53.9%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Antiplatelet use",
+          "value": "Aspirin 52.6% vs 50.7%; thienopyridine 6.0% vs 6.5%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "White race",
+          "value": "96.3% vs 96.6%.",
+          "src": [
+            "A1"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "arms": [
+            "Rivaroxaban",
+            "Placebo"
+          ],
+          "unit": "no./total no. (%) over the 45-day treatment phase",
+          "comparisons": [
+            "Rivaroxaban vs placebo"
+          ],
+          "rows": [
+            {
+              "label": "Symptomatic VTE or VTE-related death (primary)",
+              "values": [
+                "50/6007 (0.83)",
+                "66/6012 (1.10)"
+              ],
+              "effects": [
+                "HR 0.76 (95% CI 0.52–1.09); P=0.14"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Primary, CrCl 50 mL/min or more (10 mg)",
+              "values": [
+                "32/4909 (0.65)",
+                "48/4913 (0.98)"
+              ],
+              "effects": [
+                "HR 0.67 (95% CI 0.43–1.04)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Primary, CrCl 30 to below 50 mL/min (7.5 mg)",
+              "values": [
+                "18/1098 (1.64)",
+                "18/1099 (1.64)"
+              ],
+              "effects": [
+                "HR 1.00 (95% CI 0.52–1.92)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "VTE-related death",
+              "values": [
+                "43/6007 (0.72)",
+                "46/6012 (0.77)"
+              ],
+              "effects": [
+                "HR 0.93 (95% CI 0.62–1.42)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Symptomatic VTE",
+              "values": [
+                "11/6007 (0.18)",
+                "25/6012 (0.42)"
+              ],
+              "effects": [
+                "HR 0.44 (95% CI 0.22–0.89)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Symptomatic VTE or death from any cause",
+              "values": [
+                "78/6007 (1.30)",
+                "107/6012 (1.78)"
+              ],
+              "effects": [
+                "HR 0.73 (95% CI 0.54–0.97)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Death from any cause",
+              "values": [
+                "71/6007 (1.18)",
+                "89/6012 (1.48)"
+              ],
+              "effects": [
+                "HR 0.80 (95% CI 0.58–1.09)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding (principal safety outcome)",
+              "values": [
+                "17/5982 (0.28)",
+                "9/5980 (0.15)"
+              ],
+              "effects": [
+                "HR 1.88 (95% CI 0.84–4.23)"
+              ],
+              "src": [
+                "E2"
+              ]
+            },
+            {
+              "label": "Fatal bleeding",
+              "values": [
+                "2/5982 (0.03)",
+                "0/5980"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E2"
+              ]
+            },
+            {
+              "label": "Nonmajor clinically relevant bleeding",
+              "values": [
+                "85/5982 (1.42)",
+                "51/5980 (0.85)"
+              ],
+              "effects": [
+                "HR 1.66 (95% CI 1.17–2.35)"
+              ],
+              "src": [
+                "E2"
+              ]
+            }
+          ],
+          "note": "Efficacy in the intention-to-treat population; bleeding in the safety population. The primary outcome was not significant, so the secondary outcomes are exploratory, and the confidence intervals are not adjusted. Risk difference for the primary outcome −0.27 percentage points (95% CI −0.61 to 0.08).",
+          "noteSrc": [
+            "E1",
+            "E3"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Age 75 or older",
+          "value": "Primary outcome 25/2154 (1.2%) vs 34/2140 (1.6%); HR 0.73 (95% CI 0.43–1.22).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Region",
+          "value": "Most patients were in Eastern Europe (4985 rivaroxaban and 4988 placebo): 41/4985 (0.8%) vs 51/4988 (1.0%); HR 0.80 (95% CI 0.53–1.21). North America 0/166 vs 3/168.",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Interactions",
+          "value": "No significant interactions for the primary outcome. For major bleeding, interactions with length of the index stay (P=0.02) and in-hospital thromboprophylaxis (P=0.03).",
+          "src": [
+            "S2"
+          ]
+        }
+      ],
+      "nnt": [
+        {
+          "label": "Paper's estimate",
+          "value": "About 430 treated to prevent one symptomatic VTE, and 856 to cause one major bleed (from risk differences of −0.24 and 0.13 percentage points). The primary outcome itself was not significant.",
+          "src": [
+            "N1"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Started at discharge (or the next day) and taken for 45 days with or without food: rivaroxaban 10 mg once daily if CrCl was 50 mL/min or more, or 7.5 mg once daily if CrCl was 30 to below 50 mL/min, vs placebo.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "Current U.S. label",
+          "text": "The XARELTO label's dosing for acutely ill medical patients is the in-hospital-start regimen studied in MAGELLAN: 10 mg once daily in hospital and after discharge for a total of 31 to 39 days, in patients not at high risk of bleeding with CrCl 15 mL/min or more.",
+          "src": [
+            "L1",
+            "L2"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "12,024 patients randomized at 671 centers in 36 countries, June 2014 to January 2018; 12,019 in the intention-to-treat analysis.",
+          "src": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Double-blind, placebo-controlled, 1:1, stratified by country and CrCl; contacts at about days 7, 21 and 45; blinded adjudication of VTE, bleeding, MI, stroke and deaths.",
+          "src": [
+            "C3",
+            "C4"
+          ]
+        },
+        {
+          "label": "Sample size",
+          "value": "Event-driven target of 161 primary events (about 8000 patients); raised to 12,000 when blinded event rates were low, and stopped before 161 events.",
+          "src": [
+            "C5",
+            "LM1"
+          ]
+        },
+        {
+          "label": "Adherence",
+          "value": "Permanent discontinuation before day 45 in 8.9%; temporary interruption 2.9% vs 3.1%; more than 90% compliance in 93.4% vs 93.1%.",
+          "src": [
+            "C2",
+            "C6"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Supported by Janssen Research and Development. An executive committee with the sponsor designed and oversaw the trial; a sponsor-paid contract research organization collected the data, and the sponsor did the statistical analysis with the executive committee.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "The placebo-group event rate was 1.1%, not the expected 2.5%, despite IMPROVE and d-dimer enrichment, and enrollment stopped before the 161 planned primary events.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "VTE-related death included sudden deaths where PE could not be ruled out; the authors say this definition probably included deaths not due to PE.",
+          "src": [
+            "LM2",
+            "LM1"
+          ]
+        },
+        {
+          "text": "The authors list possible underdosing of patients with moderate renal impairment (the 7.5 mg stratum) as a limitation.",
+          "src": [
+            "LM1",
+            "D1"
+          ]
+        },
+        {
+          "text": "Not all screened patients were recorded; the authors cite earlier studies suggesting the entry criteria fit about 25 to 30% of hospitalized medical patients.",
+          "src": [
+            "LM1"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main p.1122 (PDF p.5), Table 1",
+        "quote": "Rivaroxaban (N = 6007) / Placebo (N = 6012). Mean age — yr 69.7 / 69.7. Age ≥75 yr — no. (%) 2154 (35.9) / 2140 (35.6). Male sex — no. (%) 3130 (52.1) / 3154 (52.5). White race 5782 (96.3) / 5808 (96.6). 30 to <50 ml/min 1098 (18.3) / 1099 (18.3). Heart failure 2435/6003 (40.6) / 2399/6011 (39.9). Respiratory insufficiency or exacerbation of COPD 1575/6003 (26.2) / 1611/6011 (26.8). Ischemic stroke 860/6003 (14.3) / 866/6011 (14.4). Infectious disease 1048/6003 (17.5) / 1045/6011 (17.4). Mean duration of index hospitalization — days 6.7 / 6.7. ICU or CCU stay 3260 (54.3) / 3240 (53.9). Modified IMPROVE VTE risk score ≥4 2019 (33.6) / 2075 (34.5). d-Dimer level more than twice the upper limit of the normal range 4226 (70.4) / 4239 (70.5). Aspirin use 3159 (52.6) / 3046 (50.7). Thienopyridine use 360 (6.0) / 388 (6.5)."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main p.1123 (PDF p.6), Table 2",
+        "quote": "Rivaroxaban / Placebo / Hazard Ratio (95% CI). Symptomatic VTE or VTE-related death 50/6007 (0.83) / 66/6012 (1.10) / 0.76 (0.52–1.09); P = 0.14. Creatinine clearance ≥50 ml/min, 10-mg dose 32/4909 (0.65) / 48/4913 (0.98) / 0.67 (0.43–1.04). Creatinine clearance 30 to <50 ml/min, 7.5-mg dose 18/1098 (1.64) / 18/1099 (1.64) / 1.00 (0.52–1.92). VTE-related death 43/6007 (0.72) / 46/6012 (0.77) / 0.93 (0.62–1.42). Symptomatic VTE 11/6007 (0.18) / 25/6012 (0.42) / 0.44 (0.22–0.89). Symptomatic VTE or death from any cause 78/6007 (1.30) / 107/6012 (1.78) / 0.73 (0.54–0.97). Death from any cause 71/6007 (1.18) / 89/6012 (1.48) / 0.80 (0.58–1.09). The confidence intervals have not been adjusted, and inferences drawn from the intervals may not be reproducible."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main p.1123 (PDF p.6), Table 2, Safety outcomes",
+        "quote": "Principal safety outcome: major bleeding 17/5982 (0.28) / 9/5980 (0.15) / 1.88 (0.84–4.23). Fatal 2/5982 (0.03) / 0/5980. Nonmajor clinically relevant bleeding 85/5982 (1.42) / 51/5980 (0.85) / 1.66 (1.17–2.35)."
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main p.1123 (PDF p.6), Results, Efficacy Outcomes",
+        "quote": "The difference in risk (rivaroxaban minus placebo) was −0.27 percentage points (95% CI, −0.61 to 0.08). ... Since superiority was not established in the primary efficacy analysis"
+      },
+      {
+        "id": "S1",
+        "doc": "supp",
+        "locus": "Supplementary Appendix p.24 (PDF p.24), Figure S1 (subgroups of primary efficacy endpoint)",
+        "quote": "Rivaroxaban n/N (%) / Placebo n/N (%) / HR and 95% CIs. Age >= 75: 25/2154 (1.2) / 34/2140 (1.6) / 0.73 (0.43, 1.22). Geographic region: North America 0/166 (0.0) / 3/168 (1.8); Eastern Europe 41/4985 (0.8) / 51/4988 (1.0) / 0.80 (0.53, 1.21).",
+        "note": "Image-only figure; values read from 110- and 250-dpi renders (img/mariner-s1-24.png, img/mariner-s1-crop.png, img/mariner-s1-hr.png). The figure lists 48/4912 for placebo CrCl >= 50 where Table 2 gives 48/4913; the card uses Table 2."
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main p.1123 (PDF p.6), Efficacy Outcomes; p.1124 (PDF p.7), Safety Outcomes",
+        "quote": "There were no significant interactions between subgroups and trial regimen. ... There were no significant interactions between the trial regimen and any subgroup variable, with the exception of the duration of the index hospitalization (P = 0.02) and in-hospital receipt of thromboprophylaxis (P = 0.03)."
+      },
+      {
+        "id": "N1",
+        "doc": "main",
+        "locus": "Main p.1125 (PDF p.8), Discussion",
+        "quote": "it was associated with fewer symptomatic venous thromboembolic events than placebo (risk difference, −0.24 percentage points). The incidence of major bleeding during treatment with rivaroxaban was low (0.28%; difference in risk vs. placebo, 0.13 percentage points). These differences in risk suggest that the number of patients needed to treat to prevent one symptomatic venous thromboembolism event is 430, whereas the number needed to cause one major bleed is 856."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main pp.1119–1120 (PDF pp.2–3), Trial Regimen and Follow-up",
+        "quote": "Randomization was performed on the day of discharge from the hospital or the next day ... The rivaroxaban regimen was 10 mg once daily for patients with a creatinine clearance of at least 50 ml per minute or 7.5 mg once daily for patients with a creatinine clearance of at least 30 but less than 50 ml per minute. The first dose of rivaroxaban or placebo was given as soon as possible after randomization and not later than the next day. The trial agent was taken with or without food for 45 days."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main p.1122 (PDF p.5), Results, Patients and Trial Regimen",
+        "quote": "From June 2014 through January 2018, a total of 12,024 patients underwent randomization at 671 centers in 36 countries."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main p.1121 (PDF p.4), Figure 1; pp.1122–1123 (PDF pp.5–6), Results",
+        "quote": "12,019 Patients were included in the intention-to-treat analysis ... Permanent discontinuation of rivaroxaban or placebo before 45 days occurred in 8.9% of patients (Fig. 1). Temporary interruption of the regimen occurred in 176 patients (2.9%) assigned to rivaroxaban and in 183 patients (3.1%) assigned to placebo."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main pp.1119–1120 (PDF pp.2–3), Trial Design and Oversight; Trial Regimen and Follow-up",
+        "quote": "The Medically Ill Patient Assessment of Rivaroxaban versus Placebo in Reducing Post-Discharge Venous Thrombo-Embolism Risk (MARINER) trial was a randomized, double-blind, placebocontrolled, multinational clinical trial. ... Patients were randomly assigned in a 1:1 ratio to receive either rivaroxaban or placebo. ... with stratification according to country and creatinine clearance ... All the patients were contacted at approximately 7 days (range, 5 to 12), 21 days (range, 18 to 28), and 45 days (range, 45 to 49) after randomization"
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main p.1120 (PDF p.3), Outcome Measures",
+        "quote": "A clinical events committee, the members of which were unaware of the trial-group assignments, adjudicated all suspected episodes of venous thromboembolism, bleeding, myocardial infarction, and stroke and all deaths"
+      },
+      {
+        "id": "C5",
+        "doc": "main",
+        "locus": "Main pp.1120–1121 (PDF pp.3–4), Statistical Analysis",
+        "quote": "The sample size was event-driven, with a targeted total number of events of the primary efficacy outcome of 161 ... We estimated that a total of approximately 8000 patients would be needed in order to observe 161 events ... the protocol was amended to increase the maximum number of patients enrolled to 12,000."
+      },
+      {
+        "id": "C6",
+        "doc": "supp",
+        "locus": "Supplementary Appendix p.11 (PDF p.11), Table S3",
+        "quote": "Treatment compliance >90%, n (%) 5589 (93.4) / 5568 (93.1)."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main p.1119 (PDF p.2), Trial Design and Oversight; p.1126 (PDF p.9)",
+        "quote": "An executive committee in collaboration with the sponsor (Janssen Research and Development) was responsible for the trial design, protocol, and oversight and served as the writing committee. ... The data were collected by a contract research organization (Parexel) that was paid by the sponsor. ... The sponsor performed the statistical analysis in collaboration with the executive committee. ... Supported by Janssen Research and Development."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main pp.1126–1127 (PDF pp.9–10), Discussion",
+        "quote": "Despite the use of a validated risk score and elevated d-dimer levels to enrich the rate of primary events, the incidence in the placebo group was 1.1% rather than the expected 2.5%. ... The low incidence prompted the decision to stop enrollment before accumulation of the prespecified 161 patients with primary events. Other limitations included the difficulty in defining venous thromboembolism–related death and the possible underdosing of patients with moderate renal impairment. In this trial, we did not record all the patients who were assessed for inclusion ... our inclusion criteria would represent approximately 25 to 30% of all hospitalized medical patients."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main pp.1125–1126 (PDF pp.8–9), Discussion",
+        "quote": "The broader definition we used probably included some deaths that were not due to pulmonary embolism"
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "XARELTO label (DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, v65, effective 2026-09-10), Highlights (Dosage and Administration, 2.1) and Section 2.1, Table 1",
+        "quote": "Prophylaxis of VTE in Acutely Ill Medical Patients at Risk for Thromboembolic Complications Not at High Risk of Bleeding : 10 mg once daily, with or without food, in hospital and after hospital discharge for a total recommended duration of 31 to 39 days ( 2.1 ) ... Prophylaxis of VTE in Acutely Ill Medical Patients at Risk for Thromboembolic Complications Not at High Risk of Bleeding CrCl ≥15 mL/min 10 mg once daily, in hospital and after hospital discharge, for a total recommended duration of 31 to 39 days"
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "XARELTO label (DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, v65, effective 2026-09-10), Section 14.5",
+        "quote": "The efficacy and safety of XARELTO for prophylaxis of venous thromboembolism in acutely ill medical patients at risk for thromboembolic complications not at high risk of bleeding was evaluated in the MAGELLAN study"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MARINER Supplementary Appendix",
+        "citation": "Spyropoulos AC, et al. N Engl J Med. 2018;379:1118-1127, Supplementary Appendix (NEJM.org).",
+        "url": "https://doi.org/10.1056/NEJMoa1805090"
+      },
+      {
+        "label": "XARELTO (rivaroxaban) U.S. prescribing information",
+        "citation": "XARELTO (rivaroxaban). DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610. Version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
       }
     ]
   },
@@ -11135,6 +13768,488 @@ window.ANTICOAG_TRIALS = [
         "text": "Could a selected, lower-bleeding-risk group benefit from prophylaxis after discharge? MARINER later tested 45 days of rivaroxaban against placebo after discharge in patients selected by risk score or D-dimer, and the primary outcome was not significantly reduced.",
         "source": "MAGELLAN",
         "addressedBy": "MARINER"
+      }
+    ],
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Median 71.0 years in both groups; 75 or older 38.3% vs 38.6%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Men",
+          "value": "55.6% vs 52.7%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Reason for admission",
+          "value": "Infectious disease 45.8% vs 45.1%; heart failure 32.3% vs 32.4%; respiratory insufficiency 27.3% vs 28.7%; ischemic stroke 17.3% in both; active cancer 7.3% in both.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Renal function (CrCl)",
+          "value": "Below 30 mL/min 2.0% vs 1.6%; 30 to below 50 mL/min 19.5% vs 19.9% (Cockcroft–Gault, day 1).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Hospital stay",
+          "value": "Median 11.0 days in both groups.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Race",
+          "value": "White 68.7% vs 67.7%; Asian 19.9% in both.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Eligibility",
+          "value": "Age 40 or older, hospitalized for a specified acute medical illness for less than 72 hours before randomization, with reduced mobility.",
+          "src": [
+            "A2"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "arms": [
+            "Rivaroxaban 10 mg (35 days)",
+            "Enoxaparin 40 mg (10 days), then placebo"
+          ],
+          "unit": "no. (%); denominators differ by analysis population",
+          "comparisons": [
+            "Rivaroxaban vs enoxaparin"
+          ],
+          "rows": [
+            {
+              "label": "Primary VTE composite, day 10 (per-protocol)",
+              "values": [
+                "78/2938 (2.7)",
+                "82/2993 (2.7)"
+              ],
+              "effects": [
+                "RR 0.97 (95% CI 0.71–1.31); P=0.003 for noninferiority"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Primary VTE composite, day 35 (modified ITT)",
+              "values": [
+                "131/2967 (4.4)",
+                "175/3057 (5.7)"
+              ],
+              "effects": [
+                "RR 0.77 (95% CI 0.62–0.96); P=0.02"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Primary VTE composite, days 11 to 35",
+              "values": [
+                "72/2934 (2.5)",
+                "114/3017 (3.8)"
+              ],
+              "effects": [
+                "RR 0.65 (95% CI 0.49–0.87); P=0.004"
+              ],
+              "src": [
+                "E2"
+              ]
+            },
+            {
+              "label": "VTE-related death, day 35",
+              "values": [
+                "19 (0.6)",
+                "30 (1.0)"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Death from any cause, day 35",
+              "values": [
+                "159/3096 (5.1)",
+                "153/3169 (4.8)"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E3"
+              ]
+            },
+            {
+              "label": "Clinically relevant bleeding, day 10",
+              "values": [
+                "111/3997 (2.8)",
+                "49/4001 (1.2)"
+              ],
+              "effects": [
+                "RR 2.3 (95% CI 1.63–3.17); P<0.001"
+              ],
+              "src": [
+                "E4"
+              ]
+            },
+            {
+              "label": "Clinically relevant bleeding, day 35",
+              "values": [
+                "164/3997 (4.1)",
+                "67/4001 (1.7)"
+              ],
+              "effects": [
+                "RR 2.5 (95% CI 1.85–3.25); P<0.001"
+              ],
+              "src": [
+                "E4"
+              ]
+            },
+            {
+              "label": "Major bleeding, day 35",
+              "values": [
+                "43 (1.1)",
+                "15 (0.4)"
+              ],
+              "effects": [
+                "RR 2.9 (95% CI 1.60–5.15); P<0.001"
+              ],
+              "src": [
+                "E4"
+              ]
+            },
+            {
+              "label": "Fatal bleeding, day 35",
+              "values": [
+                "7 (0.2)",
+                "1 (<0.1)"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E4"
+              ]
+            },
+            {
+              "label": "Net clinical benefit or harm, day 35",
+              "values": [
+                "286/3042 (9.4)",
+                "240/3082 (7.8)"
+              ],
+              "effects": [
+                "RR 1.21 (95% CI 1.03–1.43); P=0.02"
+              ],
+              "src": [
+                "E3"
+              ]
+            }
+          ],
+          "note": "Primary composite: asymptomatic proximal DVT, symptomatic DVT, symptomatic nonfatal PE or VTE-related death. Clinically relevant bleeding is major or clinically relevant nonmajor bleeding (safety population). Net clinical benefit or harm at day 10 also favored enoxaparin: 216/3266 (6.6%) vs 151/3291 (4.6%), RR 1.44 (95% CI 1.18–1.77). Relative risks were not given for components or death.",
+          "noteSrc": [
+            "E3",
+            "E4"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Age 75 or older",
+          "value": "Day 35 primary outcome 60/1084 (5.5%) vs 102/1149 (8.9%); clinically relevant bleeding 75/1530 (4.9%) vs 29/1548 (1.9%).",
+          "src": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "label": "Active cancer",
+          "value": "Day 35 primary outcome 20/202 (9.9%) vs 15/203 (7.4%) (interaction P=0.0741); clinically relevant bleeding 16/294 (5.4%) vs 5/290 (1.7%).",
+          "src": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "label": "Other prespecified subgroups",
+          "value": "No evidence of heterogeneity by subgroup for the day 35 primary outcome or for clinically relevant bleeding (age, sex and acute medical condition).",
+          "src": [
+            "S3"
+          ]
+        },
+        {
+          "label": "Patients not at high bleeding risk (label analysis)",
+          "value": "After removing patients with bronchiectasis or pulmonary cavitation, active cancer, dual antiplatelet therapy, active gastroduodenal ulcer or bleeding in the previous three months (19.4%): day 35 primary outcome 94/2419 (3.9%) vs 143/2506 (5.7%), RR 0.68 (95% CI 0.53–0.88); major bleeding 22 (0.7%) vs 15 (0.5%); clinically relevant nonmajor bleeding 93 (2.9%) vs 34 (1.1%).",
+          "src": [
+            "L2",
+            "L3"
+          ]
+        }
+      ],
+      "nnt": [
+        {
+          "label": "Day 35 VTE composite",
+          "value": "About 77 patients treated with extended rivaroxaban instead of enoxaparin then placebo to prevent one primary event (crude, from Table 2).",
+          "src": [
+            "N1"
+          ]
+        },
+        {
+          "label": "Day 35 clinically relevant bleeding",
+          "value": "About 42 treated to cause one additional clinically relevant bleed (crude, from Table 4).",
+          "src": [
+            "N2"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Rivaroxaban 10 mg by mouth once daily for 35±4 days with subcutaneous placebo for 10±4 days, or subcutaneous enoxaparin 40 mg once daily for 10±4 days with oral placebo for 35±4 days.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "Current U.S. label",
+          "text": "The XARELTO label lists 10 mg once daily, with or without food, in hospital and after discharge for a total of 31 to 39 days in acutely ill medical patients at risk for thromboembolic complications and not at high risk of bleeding, and lists avoiding use when CrCl is below 15 mL/min.",
+          "src": [
+            "L1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "8428 patients enrolled at 556 sites in 52 countries, December 2007 to July 2010; 8101 randomized (4050 vs 4051).",
+          "src": [
+            "C1"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Double-blind, double-dummy, active-comparator trial; ultrasonography for asymptomatic DVT at day 10 and day 35; blinded central adjudication.",
+          "src": [
+            "D1",
+            "C2"
+          ]
+        },
+        {
+          "label": "Not evaluable at day 35",
+          "value": "Beyond 53 vs 50 patients who took no study drug, 1030 vs 944 more were excluded from the day 35 modified ITT analysis, mainly for lack of an adequate VTE assessment.",
+          "src": [
+            "C3"
+          ]
+        },
+        {
+          "label": "Statistics",
+          "value": "Noninferiority at day 10 (relative-risk margin 1.5), superiority at day 35; 2876 evaluable patients per group for at least 90% power.",
+          "src": [
+            "C4"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Bayer HealthCare Pharmaceuticals and Janssen Research and Development sponsored the trial; the sponsors collected and analyzed the data, and the steering committee designed and supervised the study.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "Asymptomatic proximal DVT found by routine ultrasonography made up most primary events (103 of 131 vs 133 of 175 at day 35); the authors note ultrasonography is not done routinely in medical patients.",
+          "src": [
+            "LM1",
+            "E1"
+          ]
+        },
+        {
+          "text": "A substantial share of randomized patients could not be evaluated for the primary outcome; the authors say the effect of the missing data is not clear.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Extended rivaroxaban did not lower death from any cause, and the prespecified net clinical benefit or harm outcome was more frequent with rivaroxaban at day 10 (RR 1.44) and day 35 (RR 1.21).",
+          "src": [
+            "LM2",
+            "E3"
+          ]
+        },
+        {
+          "text": "The labeled population (not at high bleeding risk) comes from a label analysis that excluded the 19.4% of patients with high bleeding-risk features, who had an excess of bleeding with rivaroxaban.",
+          "src": [
+            "L2"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main p.518 (PDF p.6), Table 1",
+        "quote": "Rivaroxaban (N = 4050) / Enoxaparin (N = 4051). Median age — yr 71.0 / 71.0. Male sex — no. (%) 2253 (55.6) / 2136 (52.7). Median duration of hospitalization — days 11.0 / 11.0. Creatinine clearance <30 ml/min 82 (2.0) / 64 (1.6); 30 to <50 ml/min 788 (19.5) / 807 (19.9). White 2784 (68.7) / 2744 (67.7). Asian 804 (19.9) / 806 (19.9). Infectious disease 1854 (45.8) / 1828 (45.1). Heart failure 1308 (32.3) / 1312 (32.4). Respiratory insufficiency 1105 (27.3) / 1163 (28.7). Ischemic stroke 699 (17.3) / 700 (17.3). Active cancer 296 (7.3) / 296 (7.3). Age ≥75 yr 1551 (38.3) / 1565 (38.6). Creatinine clearance levels were calculated with the use of the equation of Cockcroft and Gault. The values shown are day 1 levels."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main p.514 (PDF p.2), Patients, Treatments, and Follow-up",
+        "quote": "Patients were eligible for the study if they were 40 years of age or older, had been hospitalized for a specified acute medical illness for less than 72 hours before randomization, and had reduced mobility."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main p.519 (PDF p.7), Table 2",
+        "quote": "Day 10: Rivaroxaban (N = 2938) / Enoxaparin (N = 2993). Composite primary efficacy outcome 78 (2.7) / 82 (2.7), 0.97 (0.71– 1.31), P 0.003. Day 35: Rivaroxaban (N = 2967) / Enoxaparin–Placebo (N = 3057). Composite primary efficacy outcome 131 (4.4) / 175 (5.7), 0.77 (0.62– 0.96), P 0.02. Asymptomatic proximal DVT 103 (3.5) / 133 (4.4). VTE-related death 19 (0.6) / 30 (1.0)."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main p.516 (PDF p.4), Results, Efficacy Outcomes",
+        "quote": "Primary efficacy outcome events between day 11 and day 35 occurred in 72 of 2934 patients (2.5%) who received ... and in 114 of 3017 patients (3.8%) who received enoxaparin followed by placebo (relative risk with rivaroxaban, 0.65; 95% CI, 0.49 to 0.87; P = 0.004)"
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main p.520 (PDF p.8), Table 3",
+        "quote": "Day 35: Death from any cause 159/3096 (5.1) / 153/3169 (4.8). Net clinical benefit or harm: Day 10 216/3266 (6.6) / 151/3291 (4.6) 1.44 (1.18–1.77) <0.001; Day 35 286/3042 (9.4) / 240/3082 (7.8) 1.21 (1.03–1.43) 0.02."
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main p.521 (PDF p.9), Table 4",
+        "quote": "Rivaroxaban (N = 3997) / Enoxaparin–Placebo (N = 4001). Clinically relevant bleeding: principal safety outcome at day 10 111 (2.8) / 49 (1.2) 2.3 (1.63–3.17) <0.001. Clinically relevant bleeding: principal safety outcome at day 35 164 (4.1) / 67 (1.7) 2.5 (1.85– 3.25) <0.001. Any major bleeding 43 (1.1) / 15 (0.4) 2.9 (1.60–5.15) <0.001. Fatal major bleeding 7 (0.2) / 1 (<0.1)."
+      },
+      {
+        "id": "S1",
+        "doc": "supp",
+        "locus": "Supplementary Appendix p.6 (PDF p.7), Figure S1 (subgroups, primary efficacy outcome day 35)",
+        "quote": "Rivaroxaban n/N (%) / Enoxaparin/placebo n/N (%) / P-value for heterogeneity. ≥75 years 60/1084 (5.5%) / 102/1149 (8.9). Active cancer Yes 20/202 (9.9%) / 15/203 (7.4%); P 0.0741.",
+        "note": "Image-only figure; values read from 170- and 300-dpi renders (img/magellan-s-07.png, img/magellan-s1-crop.png)."
+      },
+      {
+        "id": "S2",
+        "doc": "supp",
+        "locus": "Supplementary Appendix p.7 (PDF p.8), Figure S2 (subgroups, principal safety outcome day 35)",
+        "quote": "Rivaroxaban n/N (%) / Enoxaparin/placebo n/N (%) / P-value for heterogeneity. ≥75 years 75/1530 (4.9%) / 29/1548 (1.9%). Active cancer Yes 16/294 (5.4%) / 5/290 (1.7%); P 0.6005.",
+        "note": "Image-only figure; values read from 170- and 300-dpi renders (img/magellan-s-08.png, img/magellan-s2-crop.png)."
+      },
+      {
+        "id": "S3",
+        "doc": "main",
+        "locus": "Main p.516 (PDF p.4), Efficacy Outcomes; p.520 (PDF p.8), Safety Outcomes; p.515 (PDF p.3), Statistical Analysis",
+        "quote": "There was no evidence of heterogeneity according to subgroup with respect to the primary outcome at day 35 ... There was no evidence of heterogeneity according to subgroup with respect to clinically relevant bleeding at day 35 ... reported in subgroups defined according to age, sex, and acute medical condition."
+      },
+      {
+        "id": "N1",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 2 (Main p.519, PDF p.7)",
+        "quote": "Composite primary efficacy outcome, day 35: 131 (4.4) / 175 (5.7).",
+        "arithmetic": "5.7 − 4.4 = 1.3 percentage points; 100/1.3 = 76.9 (about 77). Crude proportions over 35 days, not from the paper."
+      },
+      {
+        "id": "N2",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 4 (Main p.521, PDF p.9)",
+        "quote": "Clinically relevant bleeding at day 35: 164 (4.1) / 67 (1.7).",
+        "arithmetic": "4.1 − 1.7 = 2.4 percentage points; 100/2.4 = 41.7 (about 42). Crude proportions, not from the paper."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main p.514 (PDF p.2), Patients, Treatments, and Follow-up",
+        "quote": "Eligible patients were randomly assigned to receive subcutaneous enoxaparin, 40 mg once daily, for 10±4 days and oral placebo, once daily, for 35±4 days or to receive subcutaneous placebo, once daily, for 10±4 days and oral rivaroxaban, 10 mg once daily, for 35±4 days. The protocol called for ultrasonography to be performed in all patients for the detection of asymptomatic deep-vein thrombosis after the last dose of study medication or matching placebo was administered on day 10±4 and on day 35±4"
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main p.516 (PDF p.4), Results, Study Populations",
+        "quote": "From December 2007 through July 2010, a total of 8428 patients were enrolled at 556 sites in 52 countries. Of these patients, 8101 underwent randomization: 4050 to the rivaroxaban group and 4051 to the enoxaparin group"
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main p.514 (PDF p.2), Study Oversight and Outcome Measures",
+        "quote": "MAGELLAN was a randomized, double-blind, active-comparator–controlled, multinational clinical trial. ... All outcomes were assessed by an independent, central adjudication committee whose members were unaware of the study assignments."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main p.516 (PDF p.4), Results, Study Populations",
+        "quote": "A total of 53 patients in the rivaroxaban group and 50 patients in the enoxaparin group did not receive the study medication and were excluded from the safety analyses. In the rivaroxaban group, an additional 765 patients were excluded from the modified intention-to-treat analysis at day 10 and 1030 at day 35, with the lack of an adequate assessment of venous thromboembolism as the main reason for exclusion. In the enoxaparin group, an additional 730 patients were excluded from the modified intention-to-treat analysis at day 10 and 944 at day 35."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main p.515 (PDF p.3), Statistical Analysis",
+        "quote": "We estimated that with a sample of 2876 patients per group who could be evaluated for the coprimary efficacy outcomes, the study would have at least 90% power to determine both the noninferiority (for the day 10 analysis) and superiority (for the day 35 analysis) of rivaroxaban as compared with enoxaparin. ... The estimate of the sample size assumed a relative risk noninferiority margin of 1.5."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main p.514 (PDF p.2), Study Oversight",
+        "quote": "The study was designed and supervised by the steering committee (see the Supplementary Appendix, available with the full text of this article at NEJM.org) and was sponsored by Bayer HealthCare Pharmaceuticals and Janssen Research and Development. ... The data were collected and analyzed by the sponsors."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main p.522 (PDF p.10), Discussion",
+        "quote": "One limitation of our trial was the inclusion of asymptomatic proximal deep-vein thrombosis, as detected on ultrasonography, as part of the primary efficacy outcome. Ultrasonography is not performed routinely in medical patients. ... Second, a substantial subgroup of patients who underwent randomization could not be evaluated for the primary outcome because they did not undergo"
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main p.521 (PDF p.9), Discussion",
+        "quote": "However, there was no reduction with rivaroxaban in the rate of death from any cause, and the incidence was similar in the two groups ... The prespecified analysis of net clinical benefit or harm did not show a benefit with rivaroxaban at either day 10 or day 35."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "XARELTO label (DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, v65, effective 2026-09-10), Highlights (Dosage and Administration, 2.1) and Section 2.1, Table 1",
+        "quote": "Prophylaxis of VTE in Acutely Ill Medical Patients at Risk for Thromboembolic Complications Not at High Risk of Bleeding : 10 mg once daily, with or without food, in hospital and after hospital discharge for a total recommended duration of 31 to 39 days ( 2.1 ) ... Prophylaxis of VTE in Acutely Ill Medical Patients at Risk for Thromboembolic Complications Not at High Risk of Bleeding CrCl ≥15 mL/min 10 mg once daily, in hospital and after hospital discharge, for a total recommended duration of 31 to 39 days Take with or without food CrCl <15 mL/min Avoid Use"
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "XARELTO label (DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, v65, effective 2026-09-10), Section 14.5, Table 25",
+        "quote": "Patients with bronchiectasis/pulmonary cavitation, active cancer, dual antiplatelet therapy or active gastroduodenal ulcer or any bleeding in the previous three months (19.4%) all had an excess of bleeding with XARELTO compared with enoxaparin/placebo. Therefore, patients meeting these criteria were excluded from the following analyses presented below. ... Events from Day 1 to Day 35, mITT analysis set XARELTO 10 mg N=2419 n (%) Enoxaparin 40 mg/placebo N=2506 n (%) RR (95% CI) Primary Composite Endpoint at Day 35 94 (3.9) 143 (5.7) 0.68 (0.53, 0.88)"
+      },
+      {
+        "id": "L3",
+        "doc": "label",
+        "locus": "XARELTO label (DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, v65, effective 2026-09-10), Section 6.1, Table 9",
+        "quote": "XARELTO 10 mg N=3218 n (%) Enoxaparin 40 mg /placebo N=3229 n (%) Major bleeding ... 22 (0.7) 15 (0.5) ... Clinically relevant non-major bleeding events (CRNM) 93 (2.9) 34 (1.1)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "MAGELLAN Supplementary Appendix",
+        "citation": "Cohen AT, et al. N Engl J Med. 2013;368:513-523, Supplementary Appendix (NEJM.org).",
+        "url": "https://doi.org/10.1056/NEJMoa1111096"
+      },
+      {
+        "label": "XARELTO (rivaroxaban) U.S. prescribing information",
+        "citation": "XARELTO (rivaroxaban). DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610. Version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
       }
     ]
   },

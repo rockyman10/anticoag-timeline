@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* verify-detail.js — checks the optional trial `detail` block and its `sourceNotes`.
- * Proposed home: scripts/verify-detail.js (or fold into scripts/verify-integrity.js as check "detail").
+ * detail and sourceNotes live in js/data/trial-details.js, keyed by trial id.
  * Usage: node scripts/verify-detail.js [repoRoot] [--json]
  * Checks (all ERROR unless noted):
  *   detail-shape    detail keys limited to the schema; arrays of {label,value|text,src[]}; endpoints rows have values[] matching arms[] and effects[] matching comparisons[]
@@ -15,9 +15,30 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const args = process.argv.slice(2), root = path.resolve(args.find(a => !a.startsWith("--")) || path.join(__dirname, ".."));
 const asJson = args.includes("--json");
-const win = {}; vm.runInContext(fs.readFileSync(path.join(root, "js/data/trials.js"), "utf8"), vm.createContext({ window: win }));
+const win = {};
+const ctx = vm.createContext({ window: win });
+vm.runInContext(fs.readFileSync(path.join(root, "js/data/trials.js"), "utf8"), ctx, { filename: "js/data/trials.js" });
+const detailsPath = path.join(root, "js/data/trial-details.js");
+if (!fs.existsSync(detailsPath)) {
+  console.error("verify-detail: FAILED — js/data/trial-details.js missing");
+  process.exit(1);
+}
+vm.runInContext(fs.readFileSync(detailsPath, "utf8"), ctx, { filename: "js/data/trial-details.js" });
 const T = win.ANTICOAG_TRIALS || [];
+const DMAP = win.ANTICOAG_TRIAL_DETAILS;
+const DIDS = win.ANTICOAG_TRIAL_DETAIL_IDS;
 const out = []; const add = (level, check, where, msg) => out.push({ level, check, where, msg });
+const normSpace = s => String(s || "").replace(/\s+/g, " ").trim();
+if (!DMAP || typeof DMAP !== "object" || Array.isArray(DMAP)) add("ERROR", "detail-shape", "js/data/trial-details.js", "window.ANTICOAG_TRIAL_DETAILS missing");
+if (!Array.isArray(DIDS) || !DIDS.length) add("ERROR", "detail-shape", "js/data/trials.js", "window.ANTICOAG_TRIAL_DETAIL_IDS missing");
+const idList = Array.isArray(DIDS) ? DIDS : [];
+const mapIds = DMAP && typeof DMAP === "object" && !Array.isArray(DMAP) ? Object.keys(DMAP) : [];
+if (new Set(idList).size !== idList.length) add("ERROR", "detail-shape", "ANTICOAG_TRIAL_DETAIL_IDS", "duplicate id");
+const idSet = new Set(idList);
+for (const id of mapIds) if (!idSet.has(id)) add("ERROR", "detail-shape", "trial-details " + id, "missing from ANTICOAG_TRIAL_DETAIL_IDS");
+for (const id of idList) if (mapIds.indexOf(id) === -1) add("ERROR", "detail-shape", "trial-details " + id, "listed but missing from ANTICOAG_TRIAL_DETAILS");
+const trialIds = new Set((Array.isArray(T) ? T : []).map(t => t && t.id));
+for (const id of mapIds) if (!trialIds.has(id)) add("ERROR", "detail-shape", "trial-details " + id, "no matching trial card");
 
 const LIST_KEYS = ["baseline", "subgroups", "nnt", "dosing", "conduct", "limitations"];
 const OBJ_KEYS = ["ttr", "funding"];
@@ -41,9 +62,23 @@ const WORD = [
 
 let withDetail = 0;
 T.forEach((t, i) => {
+  if (t && (t.detail !== undefined || t.sourceNotes !== undefined)) {
+    add("ERROR", "detail-shape", `trials[${i}] ${t.id}`, "detail and sourceNotes belong in js/data/trial-details.js");
+    delete t.detail;
+    delete t.sourceNotes;
+  }
+  const rec = t && DMAP && DMAP[t.id];
+  if (rec) {
+    t.detail = rec.detail;
+    t.sourceNotes = rec.sourceNotes;
+  }
   if (!t || t.detail === undefined) { if (t && t.sourceNotes) add("ERROR", "detail-shape", `trials[${i}] ${t.id}`, "sourceNotes without detail"); return; }
   withDetail++;
   const W = `trials[${i}] ${t.id}`, D = t.detail, notes = Array.isArray(t.sourceNotes) ? t.sourceNotes : [];
+  const cardLim = normSpace(t.limitations);
+  if (cardLim && Array.isArray(D.limitations)) D.limitations.forEach((it, j) => {
+    if (normSpace(it && it.text) === cardLim) add("ERROR", "detail-dup", `${W} detail.limitations[${j}]`, "duplicates the card limitations string; keep that sentence in one place");
+  });
   if (!notes.length) add("ERROR", "detail-src", W, "detail present but sourceNotes missing/empty");
   const byId = new Map(); const used = new Set();
   notes.forEach((n, j) => {

@@ -35,6 +35,13 @@ jobs:
           cp -R js/. _site/js/
           cp -R icons/. _site/icons/
 
+          # Deeper detail is lazy-loaded from this file. It has to be in the
+          # teaching artifact so Pages and the offline app can open it.
+          if [ ! -s "_site/js/data/trial-details.js" ]; then
+            echo "::error::Missing _site/js/data/trial-details.js"
+            exit 1
+          fi
+
           # Hard-fail if forbidden trees ever land in the artifact
           for bad in capacitor drafts docs node_modules .git; do
             if [ -e "_site/$bad" ]; then

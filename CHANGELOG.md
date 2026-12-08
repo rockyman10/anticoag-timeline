@@ -2,6 +2,18 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-08 — Batch-3 Deeper detail uses the same file
+
+- AVERROES, EINSTEIN-CHOICE, RE-MEDY, RE-SONATE, ADVANCE-3, MAGELLAN and MARINER now live in `js/data/trial-details.js` with the other Deeper detail cards. A-CLOSE stays a card without that block. Wording is unchanged, including the RE-MEDY and MARINER corrections. The Capacitor copy matches.
+- Educational only. Wording stays DOAC. reviewedBy unchanged.
+
+## 2026-12-08 — Deeper detail loads from its own file
+
+- The Deeper detail block and its source notes for the 11 cards that have them (RE-LY, ROCKET AF, ARISTOTLE, ENGAGE AF-TIMI 48, AUGUSTUS, RE-COVER, EINSTEIN-DVT, EINSTEIN-PE, AMPLIFY, Hokusai-VTE, AMPLIFY-EXT) now live in `js/data/trial-details.js`, keyed by trial id. `trials.js` keeps the card fields the timeline, search, Learn, and CACP features read. Opening the Trial snapshot for one of those cards loads the file and shows "Loading deeper detail…" in the Deeper detail section until it arrives. More details starts the same load. If the load fails, the rest of the card stays up and Retry tries again.
+- The journal-club Limitations paragraph and the Deeper detail Limitations bullets are different sentences. Each is stored once and shown once. A bullet that repeats the journal Limitations sentence is not shown a second time. No card wording changed.
+- `scripts/verify-detail.js` reads the new file. The verify workflow runs the existing verify scripts on push and pull_request. The Capacitor copy matches, so the file is in the offline app.
+- Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-12-07 — A-CLOSE
 
 - A-CLOSE: added antiplatelet card (clopidogrel monotherapy vs extended DAPT, high-ischemic-risk patients 12 months after DES), abstract and registry sourced.

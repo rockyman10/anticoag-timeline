@@ -183,7 +183,8 @@ function impScan(s, where, inTrialField) {
 for (const x of visible) {
   if (x.p.includes(".changelog[")) continue; // history text describes edits, not visitors
   const segs = x.p.split(".").slice(1).map(seg => seg.replace(/\[\d+\]/g, ""));
-  const trialField = DISTRACTOR(x.p) || (x.file.endsWith("trials.js") && segs.some(seg => TRIAL_ATTRIBUTED.has(seg))) || segs.some(seg => seg === "labelGuidance" || seg === "guidelineSources");
+  const trialDataFile = /(?:^|\/)(?:trials|trial-details)\.js$/.test(x.file);
+  const trialField = DISTRACTOR(x.p) || (trialDataFile && segs.some(seg => TRIAL_ATTRIBUTED.has(seg))) || segs.some(seg => seg === "labelGuidance" || seg === "guidelineSources");
   impScan(x.s, `${x.file} ${x.p}`, trialField);
 }
 for (const { h, t } of htmlText) {

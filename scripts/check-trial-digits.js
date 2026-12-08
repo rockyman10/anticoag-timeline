@@ -1,8 +1,10 @@
 #!/usr/bin/env node
 /* scripts/check-trial-digits.js — prove trial-card wording edits did not change digits.
- * Compares every string on every card in js/data/trials.js with the same string on
- * origin/main (override with --base <ref>). A mismatch is any field whose digit
- * characters, in order, differ. Ratio tokens such as 1:1 are checked the same way.
+ * Compares every string on every card with the same string on origin/main
+ * (override with --base <ref>). Deeper detail in js/data/trial-details.js is
+ * merged back onto the card first, on each side, so a split file still matches
+ * an inline card. A mismatch is any field whose digit characters, in order,
+ * differ. Ratio tokens such as 1:1 are checked the same way.
  * Usage: node scripts/check-trial-digits.js [--base origin/main]
  * Exit 1 if any field mismatches. It never edits files.
  */
@@ -16,12 +18,46 @@ const args = process.argv.slice(2);
 const baseIdx = args.indexOf("--base");
 const base = baseIdx >= 0 ? args[baseIdx + 1] : "origin/main";
 const rel = "js/data/trials.js";
+const detailsRel = "js/data/trial-details.js";
 
 function load(src, filename) {
   const win = {};
   vm.runInNewContext(src, { window: win }, { filename });
   if (!Array.isArray(win.ANTICOAG_TRIALS)) throw new Error(filename + ": ANTICOAG_TRIALS missing");
   return win.ANTICOAG_TRIALS;
+}
+function readRev(rev, relPath) {
+  if (!rev) return fs.readFileSync(path.join(root, relPath), "utf8");
+  try {
+    return execFileSync("git", ["show", `${rev}:${relPath}`], { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+  } catch (e) {
+    return null;
+  }
+}
+function loadDetails(src, filename) {
+  if (!src) return null;
+  const win = {};
+  vm.runInNewContext(src, { window: win }, { filename });
+  return win.ANTICOAG_TRIAL_DETAILS || null;
+}
+function merge(trials, details) {
+  if (!details) return trials;
+  return trials.map(t => {
+    const rec = details[t.id];
+    if (!rec) return t;
+    const copy = Object.assign({}, t);
+    if (rec.detail !== undefined) copy.detail = rec.detail;
+    if (rec.sourceNotes !== undefined) copy.sourceNotes = rec.sourceNotes;
+    return copy;
+  });
+}
+function loadCombined(rev) {
+  const tSrc = readRev(rev, rel);
+  if (tSrc == null) {
+    console.error(`check-trial-digits: cannot read ${rev || "working tree"}:${rel}`);
+    process.exit(1);
+  }
+  return merge(load(tSrc, (rev || "working") + ":" + rel), loadDetails(readRev(rev, detailsRel), (rev || "working") + ":" + detailsRel));
 }
 function digits(s) { return (String(s).match(/\d/g) || []).join(""); }
 function ratios(s) { return (String(s).match(/\d(?::\d)+/g) || []).join("|"); }
@@ -31,15 +67,8 @@ function walk(v, p, out) {
   else if (v && typeof v === "object") for (const k of Object.keys(v)) walk(v[k], `${p}.${k}`, out);
 }
 
-const head = load(fs.readFileSync(path.join(root, rel), "utf8"), rel);
-let baseSrc;
-try {
-  baseSrc = execFileSync("git", ["show", `${base}:${rel}`], { cwd: root, encoding: "utf8" });
-} catch (e) {
-  console.error(`check-trial-digits: cannot read ${base}:${rel}`);
-  process.exit(1);
-}
-const baseTrials = load(baseSrc, `${base}:${rel}`);
+const head = loadCombined(null);
+const baseTrials = loadCombined(base);
 const baseById = new Map(baseTrials.map(t => [t.id, t]));
 const mismatches = [];
 let fields = 0;

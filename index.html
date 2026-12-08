@@ -3039,9 +3039,95 @@
     ["funding", "Funding"],
     ["limitations", "Limitations"]
   ];
+  function trialHasDetail(t) {
+    const ids = window.ANTICOAG_TRIAL_DETAIL_IDS;
+    return !!(t && Array.isArray(ids) && ids.indexOf(t.id) !== -1);
+  }
+  function mergedTrialDetail(t) {
+    const all = window.ANTICOAG_TRIAL_DETAILS;
+    const rec = all && all[t.id];
+    if (!rec) return t;
+    return Object.assign({}, t, { detail: rec.detail, sourceNotes: rec.sourceNotes });
+  }
+  function loadTrialDetailsOnce() {
+    if (window.ANTICOAG_TRIAL_DETAILS) return Promise.resolve(window.ANTICOAG_TRIAL_DETAILS);
+    if (window.__trialDetailsPromise) return window.__trialDetailsPromise;
+    window.__trialDetailsPromise = new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = "js/data/trial-details.js";
+      s.async = true;
+      s.onload = () => {
+        if (window.ANTICOAG_TRIAL_DETAILS) resolve(window.ANTICOAG_TRIAL_DETAILS);
+        else {
+          window.__trialDetailsPromise = null;
+          reject(new Error("Trial details loaded without data"));
+        }
+      };
+      s.onerror = () => {
+        window.__trialDetailsPromise = null;
+        reject(new Error("Trial details failed to load"));
+      };
+      document.head.appendChild(s);
+    });
+    return window.__trialDetailsPromise;
+  }
+  let detailLoadToken = 0;
+  function renderDetailSlot(t) {
+    if (!trialHasDetail(t)) return "";
+    if (!window.ANTICOAG_TRIAL_DETAILS) {
+      return `<div class="fld dd-wrap" id="dd-slot" style="margin-top:.55rem" role="status"><div class="lab">Deeper detail</div><p class="dd-p">Loading deeper detail…</p></div>`;
+    }
+    const rec = window.ANTICOAG_TRIAL_DETAILS[t.id];
+    if (!rec || !rec.detail) {
+      return `<div class="fld dd-wrap" id="dd-slot" style="margin-top:.55rem" role="alert"><div class="lab">Deeper detail</div><p class="dd-p">Deeper detail for this card is not available.</p></div>`;
+    }
+    return renderDetailBlock(mergedTrialDetail(t));
+  }
+  function wireDetailRetry(id) {
+    const retry = document.getElementById("dd-retry");
+    if (!retry) return;
+    retry.onclick = () => {
+      const slot = document.getElementById("dd-slot");
+      if (slot) {
+        slot.setAttribute("role", "status");
+        slot.innerHTML = `<div class="lab">Deeper detail</div><p class="dd-p">Loading deeper detail…</p>`;
+      }
+      ensureTrialDetails(byId[id]);
+    };
+  }
+  function paintDetailSlot(id) {
+    const slot = document.getElementById("dd-slot");
+    const t = byId[id];
+    if (!slot || !t || detailMode !== "summary") return;
+    const html = renderDetailSlot(t);
+    if (html) slot.outerHTML = html;
+    else slot.remove();
+  }
+  function ensureTrialDetails(t) {
+    if (!trialHasDetail(t)) return;
+    if (window.ANTICOAG_TRIAL_DETAILS && window.ANTICOAG_TRIAL_DETAILS[t.id]) return;
+    const token = ++detailLoadToken;
+    const id = t.id;
+    loadTrialDetailsOnce().then(() => {
+      if (token !== detailLoadToken || openId !== id) return;
+      paintDetailSlot(id);
+    }).catch(() => {
+      if (token !== detailLoadToken || openId !== id) return;
+      const slot = document.getElementById("dd-slot");
+      if (!slot || detailMode !== "summary") return;
+      slot.setAttribute("role", "alert");
+      slot.innerHTML = `<div class="lab">Deeper detail</div><p class="dd-p">Deeper detail could not be loaded.</p><button type="button" class="btn sm" id="dd-retry">Retry</button>`;
+      wireDetailRetry(id);
+    });
+  }
   function renderDetailBlock(t) {
-    const D = t && t.detail;
+    let D = t && t.detail;
     if (!D) return "";
+    if (Array.isArray(D.limitations) && t.limitations) {
+      const cardLim = String(t.limitations).replace(/\s+/g, " ").trim();
+      const limitations = D.limitations.filter(it => String(it && it.text || "").replace(/\s+/g, " ").trim() !== cardLim);
+      if (limitations.length !== D.limitations.length) D = Object.assign({}, D, { limitations });
+    }
     const rows = L => `<dl class="dd-list">${L.map(it => `<dt>${esc(it.label)}</dt><dd>${esc(it.value ?? it.text)}</dd>`).join("")}</dl>`;
     const para = o => `<p class="dd-p">${esc(o.text)}</p>`;
     const plain = L => `<ul class="dd-ul">${L.map(it => `<li>${esc(it.text)}</li>`).join("")}</ul>`;
@@ -3084,7 +3170,7 @@
         <div class="fld span2"><div class="lab">Important caveats</div><div class="val">${esc(jc.caveats)}</div></div>
       </div>
       ${gSec}
-      ${renderDetailBlock(t)}
+      ${renderDetailSlot(t)}
       <div class="cite">${linkifyText(t.cite)}${doi}</div>`;
   }
   function renderPredictGate() {
@@ -3291,6 +3377,7 @@
     document.getElementById("d-year").textContent = t.yearLabel + (t.status === "pending" ? " · expected" : "");
     document.getElementById("d-body").innerHTML = detailMode === "journal" ? renderJournalBody(t) : renderSummaryBody(t);
     if (detailMode !== "journal") wirePredict(t);
+    ensureTrialDetails(t);
     syncDetailChrome(t);
     setDocTitle(t);
     if (!opts.skipRoute) setRoute("trial", trialSlug(t), opts.replaceRoute);

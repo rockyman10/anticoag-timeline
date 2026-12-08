@@ -2,6 +2,10 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-07 — A-CLOSE
+
+- A-CLOSE: added antiplatelet card (clopidogrel monotherapy vs extended DAPT, high-ischemic-risk patients 12 months after DES), abstract and registry sourced.
+
 ## 2026-12-07 — Deeper detail for seven more DOAC trial cards
 
 - AVERROES, EINSTEIN-CHOICE, RE-MEDY, RE-SONATE, ADVANCE-3, MAGELLAN and MARINER now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT, trial dosing vs the current U.S. label, TTR where reported, conduct, funding, limitations), with each number tied to a page, table or figure source note from the full paper, its NEJM supplement or the current U.S. label (ELIQUIS v39, XARELTO v65, PRADAXA v48).

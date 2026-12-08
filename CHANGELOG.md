@@ -6,6 +6,13 @@ Newest first. Record site changes here. The site does not render this file.
 
 - A-CLOSE: added antiplatelet card (clopidogrel monotherapy vs extended DAPT, high-ischemic-risk patients 12 months after DES), abstract and registry sourced.
 
+## 2026-12-07 — Deeper detail for seven more DOAC trial cards
+
+- AVERROES, EINSTEIN-CHOICE, RE-MEDY, RE-SONATE, ADVANCE-3, MAGELLAN and MARINER now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT, trial dosing vs the current U.S. label, TTR where reported, conduct, funding, limitations), with each number tied to a page, table or figure source note from the full paper, its NEJM supplement or the current U.S. label (ELIQUIS v39, XARELTO v65, PRADAXA v48).
+- Existing-card wording corrected from the full paper: RE-MEDY primary result, limitations and journal-club notes give the prespecified noninferiority margin (hazard ratio 2.85, which the authors call large) that the abstract does not print. MARINER intervention and design notes give the 7.5 mg once-daily dose for creatinine clearance 30 to below 50 mL/min from the paper's Methods (p.1120) instead of citing the registry.
+- MARINER journal club now treats the prespecified secondary symptomatic nonfatal VTE result as exploratory, with unadjusted confidence intervals, so it does not establish benefit. The practice takeaway names both the 10 mg and 7.5 mg once-daily regimens (18.3% of patients).
+- The same strings are in the Capacitor copies. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-12-05 — KN060
 
 - KN060: added phase 2 factor XI card (TKR), abstract and registry sourced.

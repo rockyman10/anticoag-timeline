@@ -6274,6 +6274,54 @@ window.ANTICOAG_TRIALS = [
     ]
   },
   {
+    "id": "a-close",
+    "acronym": "A-CLOSE",
+    "year": 2026,
+    "yearLabel": "2026",
+    "indication": "vascular",
+    "status": "recent",
+    "title": "Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients",
+    "population": "3203 patients in South Korea with high-risk clinical or lesion characteristics in whom a drug-eluting stent had been implanted 12 months earlier (clopidogrel monotherapy 1601, extended DAPT 1602). The abstract gives no age or sex data.",
+    "intervention": "Clopidogrel monotherapy. ClinicalTrials.gov lists clopidogrel 75 mg once daily, without aspirin.",
+    "comparator": "Extended DAPT with clopidogrel plus aspirin (open-label). ClinicalTrials.gov lists aspirin 100 mg/day and clopidogrel 75 mg/day.",
+    "primaryResult": "The primary end point was net adverse clinical events, a composite of death from any cause, myocardial infarction, stent thrombosis, stroke, or BARC type 2, 3, or 5 bleeding at 24 months (noninferiority margin, 2.3 percentage points). A primary end-point event occurred in 80 patients (5.0%) with clopidogrel monotherapy and in 81 (5.1%) with extended DAPT (risk difference, −0.1 percentage points; 90% CI, −1.3 to 1.2; P=0.001 for noninferiority).",
+    "safety": "BARC type 2, 3, or 5 bleeding, the key secondary bleeding end point, occurred in 28 patients (1.8%) with clopidogrel monotherapy and in 65 (4.1%) with extended DAPT (hazard ratio, 0.43; 95% CI, 0.27 to 0.67; P<0.001). The key secondary ischemic end point, death from any cause, myocardial infarction, stent thrombosis, or stroke, occurred in 60 patients (3.7%) with monotherapy and in 26 (1.6%) with extended DAPT (hazard ratio, 2.33; 95% CI, 1.47 to 3.69; P<0.001). The abstract reports that serious adverse events were similar in the two groups.",
+    "takeaway": "In high-ischemic-risk patients 12 months after a drug-eluting stent, clopidogrel monotherapy was noninferior to extended DAPT for 24-month net adverse clinical events (5.0% vs 5.1%). The net result hides a trade-off: the key secondary ischemic end point was higher with monotherapy (3.7% vs 1.6%; hazard ratio 2.33), and BARC type 2, 3, or 5 bleeding was lower (1.8% vs 4.1%; hazard ratio 0.43).",
+    "cite": "Lee SJ, et al. N Engl J Med. 2026;395(22):2213-2224.",
+    "doi": "10.1056/NEJMoa2608533",
+    "url": "https://doi.org/10.1056/NEJMoa2608533",
+    "pmid": "42670964",
+    "expectedResults": null,
+    "background": "The authors state that the effect of clopidogrel monotherapy compared with extended DAPT (clopidogrel and aspirin) beyond 12 months after drug-eluting stent implantation remains uncertain in patients at high risk for recurrent ischemic events. A-CLOSE tested this in high-ischemic-risk patients.",
+    "designNotes": "Open-label noninferiority trial conducted in South Korea. Patients were randomly assigned in a 1:1 ratio to clopidogrel monotherapy or extended DAPT 12 months after drug-eluting stent implantation, with 24-month follow-up. ClinicalTrials.gov NCT03947229. The primary end point was a net composite that includes both ischemic events and BARC type 2, 3, or 5 bleeding. Key secondary ischemic and bleeding end points were tested in a prespecified hierarchical order. The registry lists the high-risk clinical criteria as acute coronary syndrome, previous cerebrovascular accident, peripheral artery intervention, heart failure (LVEF ≤40%), diabetes treated with medication, and chronic renal insufficiency including end-stage renal diseases; high-risk lesion criteria include left main disease, bifurcation lesions, chronic total occlusion, in-stent restenosis, graft lesions, diffuse long lesions requiring total stent length ≥28 mm, calcified lesions requiring atherectomy, multivessel disease with multiple stents, and small-vessel disease requiring stent diameter of ≤2.5 mm. Registry exclusions include age >80 years, need for chronic oral anticoagulation, and major bleeding within 3 months before randomization. Funded by Chong Kun Dang and Samjin.",
+    "strengths": "Large randomized comparison (3203 patients) in a high-ischemic-risk population, with a stated noninferiority margin and prespecified key secondary ischemic and bleeding end points reported separately from the net composite.",
+    "limitations": "Open-label. South Korean sites only. The primary end point is a net composite, so similar net rates can reflect opposing ischemic and bleeding effects, as seen here. The abstract does not report death, myocardial infarction, stent thrombosis, stroke, or major bleeding separately, nor age, sex, analysis population, or multiplicity handling for the key secondary end points. This card draws on the abstract and the registry record, because the full text is not freely available.",
+    "journalClub": "A net adverse clinical events primary end point that met noninferiority, with the key secondary ischemic end point higher on clopidogrel monotherapy (hazard ratio 2.33) and bleeding lower (hazard ratio 0.43). Discuss how to read a neutral net composite when its components move in opposite directions, how the 90% CI for the primary risk difference relates to the 2.3-percentage-point margin, and why the abstract alone cannot show which ischemic component drove the difference.",
+    "guidelines": [],
+    "caveats": "Open-label. Doses are shown only as listed on ClinicalTrials.gov. Primary net composite 5.0% vs 5.1% (noninferior). Key secondary ischemic end point 3.7% vs 1.6% (hazard ratio 2.33); BARC type 2, 3, or 5 bleeding 1.8% vs 4.1% (hazard ratio 0.43). The trial compared two antiplatelet regimens (clopidogrel monotherapy vs clopidogrel plus aspirin); the registry excludes patients who need chronic oral anticoagulation.",
+    "practiceTakeaway": "In A-CLOSE, among high-ischemic-risk patients 12 months after drug-eluting stent implantation, clopidogrel monotherapy was noninferior to extended DAPT for 24-month net adverse clinical events (5.0% vs 5.1%; risk difference −0.1 percentage points; 90% CI −1.3 to 1.2). The key secondary ischemic end point was higher with monotherapy (3.7% vs 1.6%; hazard ratio 2.33), while BARC type 2, 3, or 5 bleeding was lower (1.8% vs 4.1%; hazard ratio 0.43).",
+    "questionsAnswered": [
+      {
+        "text": "In high-ischemic-risk patients 12 months after a drug-eluting stent, was clopidogrel monotherapy noninferior to extended DAPT for net adverse clinical events at 24 months? Yes: 5.0% vs 5.1% (risk difference −0.1 percentage points; 90% CI −1.3 to 1.2; P=0.001 for noninferiority), against a margin of 2.3 percentage points.",
+        "source": "A-CLOSE"
+      },
+      {
+        "text": "Did the ischemic and bleeding components move the same way? No. The key secondary ischemic end point was higher with monotherapy (3.7% vs 1.6%; hazard ratio 2.33), and the key secondary bleeding end point was lower (1.8% vs 4.1%; hazard ratio 0.43).",
+        "source": "A-CLOSE"
+      }
+    ],
+    "questionsOpen": [
+      {
+        "text": "Which ischemic component (death, myocardial infarction, stent thrombosis, or stroke) drove the higher key secondary ischemic end point with clopidogrel monotherapy? The abstract does not report the components separately.",
+        "source": "A-CLOSE"
+      },
+      {
+        "text": "Do the results apply outside South Korea, and to patients who need oral anticoagulation? All sites were in South Korea, and the registry excludes patients who need chronic oral anticoagulation.",
+        "source": "A-CLOSE"
+      }
+    ]
+  },
+  {
     "id": "woest",
     "acronym": "WOEST",
     "year": 2013,

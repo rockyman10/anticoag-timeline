@@ -2,6 +2,10 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-07 — A-CLOSE
+
+- A-CLOSE: added antiplatelet card (clopidogrel monotherapy vs extended DAPT, high-ischemic-risk patients 12 months after DES), abstract and registry sourced.
+
 ## 2026-12-05 — KN060
 
 - KN060: added phase 2 factor XI card (TKR), abstract and registry sourced.

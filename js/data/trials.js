@@ -1284,15 +1284,7 @@ window.ANTICOAG_TRIALS = [
     "strengths": "Double-blind active-control comparison with separate reporting of recurrent VTE, major bleeding, major or clinically relevant bleeding, and acute coronary syndromes.",
     "limitations": "The noninferiority margin was a hazard ratio of 2.85, which the authors call large; the upper confidence limit (2.64) was close to it. More acute coronary syndromes occurred with dabigatran. This is not the placebo trial (see RE-SONATE) and not an acute-treatment trial (see RE-COVER).",
     "journalClub": "A published active-control comparison. Double-blind and randomized. Limited by the wide noninferiority margin (hazard ratio 2.85) and the acute-coronary-syndrome imbalance. RE-MEDY (versus warfarin) stays separate from RE-SONATE (versus placebo). Same paper, different question.",
-    "guidelines": [
-      {
-        "society": "CHEST",
-        "document": "CHEST Guideline on Antithrombotic Therapy for VTE (Second Update)",
-        "year": 2021,
-        "note": "2021 CHEST Guideline on Antithrombotic Therapy for VTE (Second Update) lists the combined RE-MEDY and RE-SONATE report as reference 201, but its text discusses only the placebo-controlled RE-SONATE comparison, so only the reference is given. Active-control extended-treatment comparison of dabigatran with warfarin. RE-SONATE covers the placebo comparison.",
-        "url": "https://journal.chestnet.org/article/S0012-3692(21)01506-3/fulltext"
-      }
-    ],
+    "guidelines": [],
     "caveats": "Double-blind. Recurrent VTE 1.8% vs 1.3% (hazard ratio 1.44; 95% CI 0.78–2.64; P=0.01 for noninferiority) and less major or clinically relevant bleeding (hazard ratio 0.54). Acute coronary syndromes were more frequent with dabigatran (0.9% vs 0.2%). These rates stay separate from RE-SONATE.",
     "practiceTakeaway": "In RE-MEDY, dabigatran 150 mg twice daily was noninferior to warfarin for recurrent VTE after at least 3 months of anticoagulation (1.8% vs 1.3%; HR 1.44; 95% CI 0.78–2.64). Major bleeding was 0.9% vs 1.8% (HR 0.52; 95% CI 0.27–1.02, not significant). Major or clinically relevant nonmajor bleeding had HR 0.54 (95% CI 0.41–0.71), and acute coronary syndromes were 0.9% vs 0.2%.",
     "questionsAnswered": [

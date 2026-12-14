@@ -2,6 +2,10 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-14 — RE-MEDY guideline entry removed
+
+- RE-MEDY: removed the CHEST 2021 guideline entry. The guideline names the shared RE-MEDY and RE-SONATE paper only as reference 201 (p e608); its text and Table 17 (pp e584–e585) use only the RE-SONATE comparison. RE-SONATE keeps its CHEST entry. No other card text changed. The name RE-MEDY also appears in reference 178 (p e607), a pooled thrombophilia analysis cited in the antiphospholipid Table 12 footnote (p e577).
+
 ## 2026-12-08 — Batch-3 Deeper detail uses the same file
 
 - AVERROES, EINSTEIN-CHOICE, RE-MEDY, RE-SONATE, ADVANCE-3, MAGELLAN and MARINER now live in `js/data/trial-details.js` with the other Deeper detail cards. A-CLOSE stays a card without that block. Wording is unchanged, including the RE-MEDY and MARINER corrections. The Capacitor copy matches.

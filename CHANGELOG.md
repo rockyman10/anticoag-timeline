@@ -2,6 +2,11 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-14 — Deeper detail for seven more trial cards
+
+- BRIDGE, PAUSE, PERIOP2, TIMING, AXADIA-AFNET 8, CANVAS and ALONE-AF now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT where the paper allows one, trial dosing vs the current U.S. label, TTR where reported, conduct, funding, limitations). Each number is tied to a section, table or figure source note from the free full text in PubMed Central (with the BMJ, Circulation or AXADIA supplement where open access), or the current U.S. label (ELIQUIS v39, XARELTO v65, PRADAXA v48, FRAGMIN v29). The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and each card gets a sources list with the PMC link and the labels used.
+- No existing card wording changed. The same strings are in the Capacitor copies. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-12-08 — Batch-3 Deeper detail uses the same file
 
 - AVERROES, EINSTEIN-CHOICE, RE-MEDY, RE-SONATE, ADVANCE-3, MAGELLAN and MARINER now live in `js/data/trial-details.js` with the other Deeper detail cards. A-CLOSE stays a card without that block. Wording is unchanged, including the RE-MEDY and MARINER corrections. The Capacitor copy matches.

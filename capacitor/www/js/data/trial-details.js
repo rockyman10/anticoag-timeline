@@ -8253,6 +8253,7200 @@ window.ANTICOAG_TRIAL_DETAILS = {
       }
     ]
   },
+  "bridge": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 71.8 vs 71.6 years (no bridging vs bridging).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Men",
+          "value": "73.3% vs 73.4%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Weight",
+          "value": "Mean 96.2 vs 95.4 kg.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Stroke risk",
+          "value": "Mean CHADS2 2.3 vs 2.4; overall, 38.3% had a CHADS2 score of 3 or higher.",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Prior stroke or TIA",
+          "value": "Stroke 8.3% vs 10.6%; transient ischemic attack 8.3% vs 8.2%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Heart failure or LV dysfunction",
+          "value": "30.4% vs 33.2%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Mitral valve disease",
+          "value": "17.4% vs 15.2% (valvular AF, including mitral disease, was eligible).",
+          "src": [
+            "A1",
+            "A3"
+          ]
+        },
+        {
+          "label": "Renal function (CrCl)",
+          "value": "Mean 88.1 vs 87.6 mL/min; below 30 mL/min was excluded.",
+          "src": [
+            "A1",
+            "A3"
+          ]
+        },
+        {
+          "label": "Antiplatelet use",
+          "value": "Aspirin 34.1% vs 35.2%; clopidogrel 3.2% vs 2.2%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Race",
+          "value": "White 90.5% vs 90.9%.",
+          "src": [
+            "A1"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Outcomes at 30 days after the procedure",
+          "arms": [
+            "No bridging (placebo)",
+            "Bridging (dalteparin)"
+          ],
+          "unit": "no. (%); 918 vs 895 patients with outcome data",
+          "comparisons": [
+            "No bridging vs bridging"
+          ],
+          "rows": [
+            {
+              "label": "Arterial thromboembolism (primary)",
+              "values": [
+                "4 (0.4)",
+                "3 (0.3)"
+              ],
+              "effects": [
+                "Difference 0.1 percentage points (95% CI −0.6 to 0.8); P=0.01 for noninferiority, P=0.73 for superiority"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Stroke",
+              "values": [
+                "2 (0.2)",
+                "3 (0.3)"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Transient ischemic attack",
+              "values": [
+                "2 (0.2)",
+                "0"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Systemic embolism",
+              "values": [
+                "0",
+                "0"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding (primary safety)",
+              "values": [
+                "12 (1.3)",
+                "29 (3.2)"
+              ],
+              "effects": [
+                "RR 0.41 (95% CI 0.20–0.78); P=0.005 for superiority"
+              ],
+              "src": [
+                "E1",
+                "E3"
+              ]
+            },
+            {
+              "label": "Minor bleeding",
+              "values": [
+                "110 (12.0)",
+                "187 (20.9)"
+              ],
+              "effects": [
+                "P<0.001"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Myocardial infarction",
+              "values": [
+                "7 (0.8)",
+                "14 (1.6)"
+              ],
+              "effects": [
+                "P=0.10"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Deep-vein thrombosis",
+              "values": [
+                "0",
+                "1 (0.1)"
+              ],
+              "effects": [
+                "P=0.25"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Pulmonary embolism",
+              "values": [
+                "0",
+                "1 (0.1)"
+              ],
+              "effects": [
+                "P=0.25"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Death",
+              "values": [
+                "5 (0.5)",
+                "4 (0.4)"
+              ],
+              "effects": [
+                "P=0.88"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Arterial thromboembolism, as-treated",
+              "values": [
+                "3/875 (0.3)",
+                "3/847 (0.4)"
+              ],
+              "effects": [
+                "Difference 0.0 percentage points (95% CI −0.7 to 0.7); P=0.006 for noninferiority"
+              ],
+              "src": [
+                "E2"
+              ]
+            }
+          ],
+          "note": "Patients with arterial thromboembolism had a mean CHADS2 score of 2.6 (range 1 to 4); five of the seven events followed a minor procedure, at a median of 19.0 days. Major bleeding occurred at a median of 7.0 days after the procedure, and none was fatal.",
+          "noteSrc": [
+            "E2",
+            "E3"
+          ]
+        }
+      ],
+      "nnt": [
+        {
+          "label": "Major bleeding",
+          "value": "About 52 patients managed without bridging instead of with dalteparin bridging to avoid one major bleed over 30 days (crude, from Table 3).",
+          "src": [
+            "N1"
+          ]
+        },
+        {
+          "label": "Minor bleeding",
+          "value": "About 11 patients managed without bridging to avoid one minor bleed (crude, from Table 3).",
+          "src": [
+            "N2"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Warfarin was stopped 5 days before the procedure. Dalteparin 100 IU/kg or matching placebo was injected subcutaneously twice daily from 3 days before the procedure, with the last preprocedure dose about 24 hours before, then restarted 12 to 24 hours after a minor (low-bleeding-risk) procedure or 48 to 72 hours after a major (high-bleeding-risk) procedure and continued until the INR was 2.0 or higher once. Warfarin was restarted the evening of or the day after the procedure at the usual dose.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "INR check",
+          "text": "The protocol called for an INR 1 day before the procedure, with oral vitamin K 1.0 to 2.5 mg if it was above 1.8 and optional vitamin K at 1.5 to 1.8.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "As given",
+          "text": "Mean 5.0 doses before and 16.0 doses after the procedure; mean dalteparin dose 9093 IU twice daily; all protocol doses given in 86.5% before and 96.5% after the procedure.",
+          "src": [
+            "D2"
+          ]
+        },
+        {
+          "label": "Current U.S. label",
+          "text": "The FRAGMIN label lists unstable angina and non-Q-wave MI prophylaxis, DVT prophylaxis, extended VTE treatment in adults with cancer, and pediatric VTE treatment; perioperative bridging during warfarin interruption is not among its listed indications.",
+          "src": [
+            "L1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "1884 patients at 108 sites in the United States and Canada, July 2009 to December 2014 (950 no bridging, 934 bridging); 71 withdrew without outcome data, leaving 1813 analyzed. 1722 had the planned procedure.",
+          "src": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "label": "Procedures",
+          "value": "Most common were gastrointestinal (44.0%), cardiothoracic (17.2%) and orthopedic (9.2%). 89.4% were minor by the trial classification, but investigators treated 69.1% as low bleeding risk.",
+          "src": [
+            "C2"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Randomized, double-blind, placebo-controlled; matching placebo in identical vials; outcomes adjudicated independently and blindly.",
+          "src": [
+            "C3"
+          ]
+        },
+        {
+          "label": "Statistics",
+          "value": "Noninferiority margin 1.0 percentage point (one-sided 0.025). The original target was 1813 per group; after lower-than-expected event rates the sample size was revised to 2526 and then to 1882.",
+          "src": [
+            "C4"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "National Heart, Lung, and Blood Institute grants for the clinical and data coordinating centers. Eisai supplied dalteparin through an unrestricted investigator-initiated grant and had no role in design, conduct, analysis or the manuscript.",
+        "src": [
+          "F1",
+          "C3"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "Few patients had a CHADS2 score of 5 or 6, and major procedures with high thromboembolic and bleeding risk (carotid endarterectomy, major cancer surgery, cardiac surgery, neurosurgery) were not represented.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Patients with mechanical heart valves were not included, and the authors say the findings do not apply to them.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Arterial thromboembolism was rarer than expected (0.4% observed vs about 1.0% planned), and the authors call the 1.0-point noninferiority margin large relative to the observed rate.",
+          "src": [
+            "LM2"
+          ]
+        },
+        {
+          "text": "The sample size was cut because of the low event rate; the authors state power was kept for the two primary end points.",
+          "src": [
+            "LM2"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Table 1",
+        "quote": "Characteristic | No Bridging (N = 950) | Bridging (N = 934) Age — yr | 71.8±8.74 | 71.6±8.88 Male sex — no. (%) | 696 (73.3) | 686 (73.4) ... White | 860 (90.5) | 849 (90.9) ... Weight — kg | 96.2±24.87 | 95.4±23.50 CHADS 2 score ‡ Mean | 2.3±1.03 | 2.4±1.07 ... CHF or left ventricular dysfunction — no. (%) | 289 (30.4) | 310 (33.2) ... Stroke — no. (%) | 79 (8.3) | 99 (10.6) Transient ischemic attack — no. (%) | 79 (8.3) | 77 (8.2) Mitral valve disease — no. (%) | 165 (17.4) | 142 (15.2) ... Creatinine clearance — ml/min | 88.1±39.50 | 87.6±40.14 Medication use — no. (%) Aspirin | 324 (34.1) | 329 (35.2) Clopidogrel | 30 (3.2) | 21 (2.2)"
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Results section (Patients)",
+        "quote": "The mean CHADS 2 score (CHADS 2 scores range from 1 to 6, with higher scores indicating a greater risk of stroke) was 2.3; 38.3% of patients had a CHADS 2 score of 3 or higher."
+      },
+      {
+        "id": "A3",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Methods section (Patients)",
+        "quote": "(patients with atrial fibrillation associated with valvular disease, including mitral valve disease, were eligible) ... Patients were not eligible if they had one or more of the following: a mechanical heart valve; stroke, systemic embolism, or transient ischemic attack within the previous 12 weeks; major bleeding within the previous 6 weeks; creatinine clearance of less than 30 ml per minute"
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Table 3",
+        "quote": "Outcome | No Bridging (N = 918) | Bridging (N = 895) | P Value number of patients (percent) Primary Arterial thromboembolism | 4 (0.4) | 3 (0.3) | 0.01 * , 0.73 † Stroke | 2 (0.2) | 3 (0.3) | Transient ischemic attack | 2 (0.2) | 0 | Systemic embolism | 0 | 0 | Major bleeding | 12 (1.3) | 29 (3.2) | 0.005 † Secondary Death | 5 (0.5) | 4 (0.4) | 0.88 † Myocardial infarction | 7 (0.8) | 14 (1.6) | 0.10 † Deep-vein thrombosis | 0 | 1 (0.1) | 0.25 † Pulmonary embolism | 0 | 1 (0.1) | 0.25 † Minor bleeding | 110 (12.0) | 187 (20.9) | <0.001 †"
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Results section (Study Outcomes)",
+        "quote": "At 30 days after the procedure, the incidence of arterial thromboembolism was 0.4% (four events among 918 patients) in the no-bridging group and 0.3% (three events among 895 patients) in the bridging group (mean between-group difference, 0.1 percentage points; 95% confidence interval [CI], −0.6 to 0.8; P = 0.01 for noninferiority; P = 0.73 for superiority) ( Table 3 ). In an as-treated analysis, the rates of arterial thromboembolism were 0.3% (three events among 875 patients) in the no-bridging group and 0.4% (three events among 847 patients) in the bridging group (mean between-group difference, 0.0 percentage points; 95% CI, −0.7 to 0.7; P = 0.006 for noninferiority). Patients in whom arterial thromboembolism occurred had a mean CHADS 2 score of 2.6 (range, 1 to 4), and five of the seven events occurred after a minor procedure. The median time to an arterial thromboembolism event after the procedure was 19.0 days"
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Results section (Study Outcomes)",
+        "quote": "Major bleeding occurred in 1.3% of the patients (12 of 918) in the no-bridging group and in 3.2% (29 of 895) in the bridging group, which indicated that no bridging was superior to bridging with regard to major bleeding (relative risk, 0.41; 95% CI, 0.20 to 0.78; P = 0.005). None of the instances of major bleeding were fatal. ... The median time to a major bleeding outcome after the procedure was 7.0 days"
+      },
+      {
+        "id": "N1",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 3 (Main, PMC4931686)",
+        "quote": "Major bleeding | 12 (1.3) | 29 (3.2) | 0.005 †",
+        "arithmetic": "29/895 = 3.24%; 12/918 = 1.31%; 3.24 − 1.31 = 1.93 percentage points; 100/1.93 = 51.8 (about 52). Crude 30-day proportions, not from the paper."
+      },
+      {
+        "id": "N2",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 3 (Main, PMC4931686)",
+        "quote": "Minor bleeding | 110 (12.0) | 187 (20.9) | <0.001 †",
+        "arithmetic": "187/895 = 20.89%; 110/918 = 11.98%; 20.89 − 11.98 = 8.91 percentage points; 100/8.91 = 11.2 (about 11). Crude 30-day proportions, not from the paper."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Methods section (Procedures) and Figure 1 legend",
+        "quote": "Warfarin treatment was stopped 5 days before the procedure, and administration of the study drug (dalteparin or matching placebo) was started 3 days before the procedure. The last preprocedure dose of dalteparin or placebo was given in the morning approximately 24 hours before the procedure. ... Warfarin treatment was restarted on the evening of or the day after the procedure, at the patient’s usual dose. Administration of dalteparin or placebo was resumed 12 to 24 hours after a minor (or low-bleeding-risk) procedure and 48 to 72 hours after a major (or high-bleeding-risk) procedure. ... It was recommended that the international normalized ratio (INR) be measured 1 day before the procedure; if the INR was greater than 1.8, oral vitamin K (1.0 to 2.5 mg) was recommended; if the INR was 1.5 to 1.8, oral vitamin K was optional. ... Administration of the study drug was continued after the procedure until the INR was 2.0 or higher on one occasion. ... dalteparin sodium (100 IU per kilogram of body weight administered subcutaneously twice daily)"
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Results section (Perioperative Anticoagulant Management)",
+        "quote": "The mean (±SD) number of doses of study drug administered was 5.0±1.1 before the procedure and 16.0±7.9 after the procedure ( Table 2 ). The mean dose of dalteparin administered was 9093±2240 IU subcutaneously twice daily. Adherence to the study-drug protocol, defined as administration of 100% of protocol-specified doses of study drug, was 86.5% before the procedure and 96.5% after the procedure."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Results section (Patients)",
+        "quote": "we recruited 1884 patients during the period from July 2009 through December 2014 at 108 sites in the United States and Canada; 950 patients were assigned to the placebo (no-bridging) group, and 934 patients were assigned to receive bridging treatment with dalteparin (bridging group)."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Results section (Patients; Study Outcomes)",
+        "quote": "Of the 1884 patients enrolled in the trial, 1722 actually underwent the anticipated procedure (as-treated group), and 162 did not. ... The most common procedures were gastrointestinal (44.0%), cardiothoracic (17.2%), and orthopedic (9.2%). Overall, 89.4% of patients underwent a procedure that was classified as minor (low bleeding risk) according to the prespecified classification; however, 69.1% were treated as having a low bleeding risk by the site investigator. ... Of the 1884 patients enrolled in the trial, 71 discontinued participation and did not provide outcome data; therefore, data from 1813 patients were available for the analysis"
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Methods section (Study Design and Oversight; Procedures; Study Outcomes)",
+        "quote": "The BRIDGE trial was a randomized, double-blind, placebo-controlled trial. ... Eisai donated the dalteparin, and University of Iowa Pharmaceuticals prepared the matching placebo. Eisai had no role in the design or conduct of the study, the analysis of the data, or the preparation of the manuscript. ... The study drugs were provided in identical vials. ... All study outcomes were independently and blindly adjudicated."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Methods section (Statistical Analysis)",
+        "quote": "The primary analysis of efficacy was a noninferiority analysis with a one-sided test at the 0.025 level. The noninferiority margin was set at 1.0%. ... the required sample size was 1813 per group. ... we determined that a revised sample size of 2526 would provide at least 90% power for each primary end point. ... A revised sample size of 1882 was calculated on the basis of the estimate that this would provide nearly 90% power for the two primary end points."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Acknowledgments section",
+        "quote": "Supported by grants from the National Heart, Lung, and Blood Institute for the clinical coordinating center (U01HL087229 ... and for the data coordinating center (U01HL086755 ... Eisai supplied the active drug, dalteparin sodium (Fragmin), through an unrestricted investigator-initiated grant"
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Discussion section (limitations)",
+        "quote": "Few patients had a CHADS 2 score of 5 or 6, although the mean score of 2.3 is similar to that among patients with atrial fibrillation who were assessed in recent trials and patient registries ... Patients undergoing major surgical procedures associated with high rates of arterial thromboembolism and bleeding (e.g., carotid endarterectomy, major cancer surgery, cardiac surgery, or neurosurgery) 19 , 33 were not represented in the trial ... In addition, the findings should not be applied to patients with mechanical heart valves, who were specifically not included in the trial."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (PMC author manuscript, PMC4931686), Discussion section (limitations)",
+        "quote": "Second, the overall rate of arterial thromboembolism was lower than expected, which potentially affected the power of the trial to detect a benefit associated with bridging. Although we had expected perioperative arterial thromboembolism rates to be approximately 1.0%, 8 , 9 , 12 , 24 the observed rate (0.4%) is similar to rates in recent studies ... In addition, the noninferiority margin we selected turned out to be large in relation to the actual observed event rate ... Fourth, the reduction in the study sample size may raise concerns. This reduction was driven by the lower rate of arterial thromboembolism overall, with the proviso that power was maintained to address the primary study hypotheses."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "FRAGMIN label (DailyMed setid 23527b8b-9b28-4e6d-9751-33b143975ac7, v29, effective 2026-12-08), Highlights (Indications and Usage, 1.1 to 1.5)",
+        "quote": "indicated for • Prophylaxis of ischemic complications of unstable angina and non-Q-wave myocardial infarction ( 1.1 ) • Prophylaxis of deep vein thrombosis (DVT) in abdominal surgery, hip replacement surgery or medical patients with severely restricted mobility during acute illness ( 1.2 ) • Extended treatment of symptomatic venous thromboembolism (VTE) to reduce the recurrence in adult patients with cancer. In these patients, the FRAGMIN therapy begins with the initial VTE treatment and continues for six months ( 1.3 ) • Treatment of symptomatic venous thromboembolism (VTE) to reduce the recurrence in pediatric patients from birth (gestational age at least 35 weeks) ( 1.4 ) • Limitations of Use FRAGMIN is not indicated for the acute treatment of VTE ( 1.5 )"
+      }
+    ]
+  },
+  "pause": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 73.1, 72.4 and 72.0 years (apixaban, dabigatran and rivaroxaban cohorts).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Men",
+          "value": "64.0%, 68.6% and 67.0%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Stroke risk",
+          "value": "Mean CHA2DS2-VASc 3.5, 3.5 and 3.3; mean CHADS2 2.1, 2.2 and 2.0.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Renal function (CrCl)",
+          "value": "Mean 77.9, 85.9 and 82.2 mL/min (Cockcroft–Gault). Excluded below 25 mL/min on apixaban and below 30 mL/min on dabigatran or rivaroxaban.",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Lower-dose DOAC",
+          "value": "20.0%, 37.1% and 16.7% were on the lower dose (apixaban 2.5 mg twice daily, dabigatran 110 mg twice daily or rivaroxaban 15 mg daily).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Antiplatelet use",
+          "value": "Aspirin 12.4%, 14.7% and 9.1%; a P2Y12 inhibitor 0.9%, 1.0% and 1.0%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Active cancer",
+          "value": "8.3%, 8.5% and 9.9%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Race",
+          "value": "White 95.8%, 97.9% and 96.6%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Procedures",
+          "value": "High bleeding risk 32.3%, 34.1% and 34.5%; neuraxial anesthesia 8.2%, 8.5% and 6.5%.",
+          "src": [
+            "A1"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "30-day outcomes by DOAC cohort (primary analysis, at least 1 dose interrupted)",
+          "arms": [
+            "Apixaban (n=1257)",
+            "Dabigatran (n=668)",
+            "Rivaroxaban (n=1082)"
+          ],
+          "unit": "no. (%) [95% CI]; the CI is 1-sided for major bleeding and arterial thromboembolism and 2-sided for the other outcomes",
+          "rows": [
+            {
+              "label": "Major bleeding (primary)",
+              "values": [
+                "17 (1.35) [0–2.00]",
+                "6 (0.90) [0–1.73]",
+                "20 (1.85) [0–2.65]"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Arterial thromboembolism (primary)",
+              "values": [
+                "2 (0.16) [0–0.48]",
+                "4 (0.60) [0–1.33]",
+                "4 (0.37) [0–0.82]"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Death",
+              "values": [
+                "3 (0.24) [0.08–0.70]",
+                "3 (0.45) [0.15–1.31]",
+                "3 (0.28) [0.09–0.81]"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Myocardial infarction",
+              "values": [
+                "1 (0.08)",
+                "0",
+                "0"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Deep vein thrombosis",
+              "values": [
+                "2 (0.16)",
+                "1 (0.15)",
+                "0"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Pulmonary embolism",
+              "values": [
+                "4 (0.32)",
+                "1 (0.15)",
+                "1 (0.09)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Clinically relevant nonmajor bleeding",
+              "values": [
+                "21 (1.67) [1.10–2.54]",
+                "13 (1.95) [1.14–3.30]",
+                "26 (2.4) [1.65–3.50]"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Minor bleeding",
+              "values": [
+                "54 (4.3)",
+                "38 (5.69)",
+                "62 (5.73)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding, per-protocol, %",
+              "values": [
+                "1.2 [0–1.89]",
+                "1.0 [0–1.93]",
+                "1.69 [0–2.53]"
+              ],
+              "src": [
+                "E2"
+              ]
+            },
+            {
+              "label": "Arterial thromboembolism, per-protocol, %",
+              "values": [
+                "0.19 [0–0.56]",
+                "0.50 [0–1.25]",
+                "0.42 [0–0.94]"
+              ],
+              "src": [
+                "E2"
+              ]
+            },
+            {
+              "label": "Residual level below 50 ng/mL at surgery, %",
+              "values": [
+                "90.5",
+                "95.1",
+                "96.8"
+              ],
+              "src": [
+                "E3"
+              ]
+            }
+          ],
+          "note": "One-sided P values against the 2% major-bleeding threshold: apixaban .051, dabigatran .02, rivaroxaban .36; against the 1.5% arterial thromboembolism threshold: <.001, .03 and .001. All arterial thromboembolic events were ischemic strokes. Levels were measured in 2541 patients (84.5%) and were not available to clinicians.",
+          "noteSrc": [
+            "E1",
+            "E3",
+            "C3",
+            "C6"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Procedure bleeding risk",
+          "value": "Major bleeding with high-bleeding-risk procedures 2.96%, 0.88% and 2.95%; with low-bleeding-risk procedures 0.59%, 0.91% and 1.27%. The authors note bleeding appeared higher after high-bleeding-risk procedures in the apixaban and rivaroxaban cohorts.",
+          "src": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "label": "High-bleeding-risk residual levels",
+          "value": "Of 1007 patients with a high-bleeding-risk procedure, 832 (82.6%) had a level measured; 98.8% were below 50 ng/mL. A level of 30 to 49.9 ng/mL was found in 4.8% (apixaban), 0.55% (dabigatran) and 14.0% (rivaroxaban).",
+          "src": [
+            "E3"
+          ]
+        },
+        {
+          "label": "Dabigatran with CrCl below 50 mL/min",
+          "value": "Patients with a low-bleeding-risk (54) or high-bleeding-risk (26) procedure had a longer preoperative interruption: median 64.4 and 110.2 hours.",
+          "src": [
+            "D2"
+          ]
+        },
+        {
+          "label": "Neuraxial anesthesia",
+          "value": "230 patients had neuraxial anesthesia and were managed the same as all 1007 high-bleeding-risk patients.",
+          "src": [
+            "LM3"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the study",
+          "text": "Patients were long-term users of apixaban 5 or 2.5 mg twice daily, dabigatran 150 or 110 mg twice daily, or rivaroxaban 20 or 15 mg daily. The DOAC was omitted 1 day before a low-bleeding-risk procedure and 2 days before a high-bleeding-risk procedure (longer for dabigatran with CrCl below 50 mL/min), and resumed about 24 hours after a low-bleeding-risk procedure or 48 to 72 hours after a high-bleeding-risk procedure once hemostasis was achieved. No heparin bridging; patients at high VTE risk could get prophylactic-dose heparin after surgery.",
+          "src": [
+            "A2",
+            "D1",
+            "D3"
+          ]
+        },
+        {
+          "label": "Measured intervals",
+          "text": "Median interruption before low-bleeding-risk procedures 39.3 hours (apixaban), 39.7 hours (dabigatran, CrCl ≥50 mL/min) and 48 hours (rivaroxaban); before high-bleeding-risk procedures 63.8, 63.2 and 72 hours. Prophylactic-dose LMWH after high-bleeding-risk procedures: 32.8%, 37.3% and 35.1%.",
+          "src": [
+            "D2"
+          ]
+        },
+        {
+          "label": "Current U.S. label: apixaban",
+          "text": "The ELIQUIS label lists stopping at least 48 hours before procedures with a moderate or high bleeding risk and at least 24 hours before low-risk procedures, says bridging during the 24 to 48 hours off drug is not generally required, and lists restarting once adequate hemostasis is established.",
+          "src": [
+            "L1"
+          ]
+        },
+        {
+          "label": "Current U.S. label: rivaroxaban",
+          "text": "The XARELTO label lists stopping at least 24 hours before the procedure and restarting as soon as adequate hemostasis is established.",
+          "src": [
+            "L2"
+          ]
+        },
+        {
+          "label": "Current U.S. label: dabigatran",
+          "text": "The PRADAXA capsule label lists stopping 1 to 2 days (CrCl ≥ 50 mL/min) or 3 to 5 days (CrCl < 50 mL/min) before invasive or surgical procedures, with longer times considered for major surgery or spinal procedures. Its AF doses are 150 mg twice daily (CrCl > 30 mL/min) and 75 mg twice daily (CrCl 15 to 30 mL/min); the 110 mg dose in PAUSE is not among them.",
+          "src": [
+            "L3",
+            "L4",
+            "A2"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "3640 screened and 3007 (82.6%) enrolled at 23 sites in Canada, the United States and Europe, August 2014 to July 2018: 1257 apixaban, 668 dabigatran, 1082 rivaroxaban.",
+          "src": [
+            "C1"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Prospective management cohort with 3 DOAC cohorts, not randomized: the authors considered a randomized design but judged no suitable comparator management existed. Outcomes were adjudicated blind to cohort, procedure bleeding risk and drug levels.",
+          "src": [
+            "C2",
+            "C3"
+          ]
+        },
+        {
+          "label": "Protocol adherence",
+          "value": "159 (5.3%) deviated from the interruption protocol, 202 (6.7%) from the resumption protocol and 22 (0.7%) were lost to follow-up, leaving 2624 (87.3%) for the per-protocol analysis.",
+          "src": [
+            "C4"
+          ]
+        },
+        {
+          "label": "Statistics",
+          "value": "987 patients per cohort for 80% power (1-sided, .05) to exclude a 2% major-bleeding rate at an expected 1%, raised by 10% to 1097. The dabigatran cohort fell short of this as dabigatran use declined during the study.",
+          "src": [
+            "C5",
+            "LM2"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Canadian Institutes of Health Research and the Heart and Stroke Foundation of Canada, with CanVECTOR network support; Aniara-Hyphen Biomed gave the anti–factor Xa and dilute thrombin time assays in kind. The funders had no role in design, conduct, analysis or the manuscript.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "No comparator group: the study reports event rates with one standardized protocol, and the authors explain that no suitable alternative management existed to randomize against.",
+          "src": [
+            "C2"
+          ]
+        },
+        {
+          "text": "Edoxaban users were not included, so the results are not generalizable to edoxaban; patients with VTE were also not included.",
+          "src": [
+            "LM2"
+          ]
+        },
+        {
+          "text": "The 50 ng/mL residual-level cut point was not established, and most patients were White.",
+          "src": [
+            "LM2"
+          ]
+        },
+        {
+          "text": "The dabigatran cohort was smaller than planned (668 vs 987), although the authors judge it sufficient for the study hypotheses.",
+          "src": [
+            "LM2",
+            "C5",
+            "C1"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Table 1",
+        "quote": "Apixaban Cohort (n = 1257) | Dabigatran Cohort (n = 668) | Rivaroxaban Cohort (n = 1082) ... Age, mean (SD), y | 73.1 (9.15) | 72.4 (9.9) | 72.0 (9.3) ... Male | 805 (64.0) | 458 (68.6) | 725 (67.0) ... White | 1204 (95.8) | 654 (97.9) | 1045 (96.6) ... CHADS 2 a | 2.1 (1.3) | 2.2 (1.3) | 2.0 (1.3) ... CHADS 2 –VA 2 Sc b | 3.5 (1.7) | 3.5 (1.6) | 3.3 (1.6) ... Active cancer d | 105 (8.3) | 57 (8.5) | 107 (9.9) ... Creatinine clearance, ml/min e | 77.9 (32.0) | 85.9 (35.7) | 82.2 (32.8) ... Lower-dose DOAC regimen f | 252 (20.0) | 248 (37.1) | 181 (16.7) ... Aspirin | 156 (12.4) | 98 (14.7) | 99 (9.1) ... P2Y 12 inhibitor g | 12 (0.9) | 7 (1.0) | 11 (1.0) ... High bleeding risk | 406 (32.3) | 228 (34.1) | 373 (34.5) ... Neuraxial | 103 (8.2) | 57 (8.5) | 70 (6.5) ... e Based on Cockroft-Gault formula. f Apixaban 2.5 mg twice daily, or dabigatran etexilate 110 mg twice daily, or rivaroxaban 15 mg daily."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Methods section (Patients)",
+        "quote": "adults (aged ≥18 years) with AF who were long-term users of apixaban (5 mg or 2.5 mg twice daily), dabigatran etexilate (150 mg or 110 mg twice daily), or rivaroxaban (20 mg or 15 mg daily) ... Patients were excluded if they fit 1 or more of the following criteria: creatinine clearance (CrCl) level less than 25 ml/min for apixaban users or CrCl level less than 30 ml/min for dabigatran or rivaroxaban users"
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Table 3",
+        "quote": "Apixaban (n = 1257) | Dabigatran Etexilate (n = 668) | Rivaroxaban (n = 1082) ... Major bleeding a |  |  | No. (%) | 17 (1.35) | 6 (0.90) | 20 (1.85) 1-Sided 95% CI | 0-2.00 | 0-1.73 | 0-2.65 P value | .051 | .02 | .36 Arterial thromboembolism b , c |  |  | No. (%) | 2 (0.16) | 4 (0.60) | 4 (0.37) 1-Sided 95% CI | 0-0.48 | 0-1.33 | 0-0.82 P value | <.001 | .03 | .001 Secondary Death |  |  | No. (%) | 3 (0.24) | 3 (0.45) | 3 (0.28) 2-Sided 95% CI | 0.08-0.70 | 0.15-1.31 | 0.09-0.81 Myocardial infarction |  |  | No. (%) | 1 (0.08) | 0 (0) | 0 (0) ... Deep vein thrombosis |  |  | No. (%) | 2 (0.16) | 1 (0.15) | 0 (0) ... Pulmonary embolism |  |  | No. (%) | 4 (0.32) | 1 (0.15) | 1 (0.09) ... Clinically relevant nonmajor bleeding |  |  | No. (%) | 21 (1.67) | 13 (1.95) | 26 (2.4) 2-Sided 95% CI | 1.10-2.54 | 1.14-3.30 | 1.65-3.50 Minor bleeding |  |  | No. (%) | 54 (4.3) | 38 (5.69) | 62 (5.73) ... c All episodes of arterial thromboembolism were ischemic stroke."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Results section (Study Outcomes, per-protocol analysis)",
+        "quote": "In the secondary analysis of patients who adhered to the DOAC therapy interruption and resumption protocols, the 30-day postoperative rate of major bleeding was 1.2% (95% CI, 0%-1.89%) in the apixaban cohort, 1.0% (95% CI, 0%-1.93%) in the dabigatran cohort, and 1.69% (95% CI, 0%-2.53%) in the rivaroxaban cohort. The rate of arterial thromboembolism was 0.19% (95% CI, 0%-0.56%) in the apixaban cohort, 0.50% (95% CI, 0%-1.25%) in the dabigatran cohort, and 0.42% (95% CI, 0%-0.94%) in the rivaroxaban cohort"
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Results section (Study Outcomes, residual anticoagulant level)",
+        "quote": "Preoperative DOAC treatment levels were measured for 2541 patients (84.5%) ... The proportion of patients with a level less than 50 ng/mL was 90.5% in the apixaban cohort, 95.1% in the dabigatran cohort, and 96.8% in the rivaroxaban cohort. Among 1007 patients who had a high–bleeding-risk procedure, 832 (82.6%) had anticoagulant measurements, of whom the proportion with a residual anticoagulant level less than 50 ng/mL was 98.8%. The proportion of patients with a residual anticoagulant level of 30 to 49.9 ng/mL in the high–bleeding-risk procedure group was 4.8% in the apixaban cohort, 0.55% in the dabigatran cohort, and 14.0% in the rivaroxaban cohort."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Table 4",
+        "quote": "Low bleeding risk No. (%) | 851 (67.7) | 440 (65.9) | 709 (65.5) 30-d Postoperative rate of major bleeding, % (95% CI) | 0.59 (0-1.20) | 0.91 (0-2.01) | 1.27 (0-2.17) High bleeding risk No. (%) | 406 (32.3) | 228 (34.1) | 373 (34.5) 30-d Postoperative rate of major bleeding, % (95% CI) | 2.96 (0-4.68 | 0.88 (0-2.62) | 2.95 (0-4.76)"
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Discussion section",
+        "quote": "When the findings were assessed according to procedure-associated high– and low–bleeding risk, rates of major bleeding appeared to be higher among patients with a high–bleeding-risk procedure in the apixaban and rivaroxaban cohorts."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Abstract (Interventions) and Methods section (Procedures)",
+        "quote": "The DOAC regimens were omitted for 1 day before a low–bleeding-risk procedure and 2 days before a high–bleeding-risk procedure. ... Patients using dabigatran with a CrCl level less than 50 mL/min had longer interruption intervals to account for renal dependence of dabigatran clearance. ... After the operation, DOAC regimens were resumed 1 day (approximately 24 hours) after a low–bleeding-risk procedure and 2 to 3 days (48-72 hours) after a high–bleeding-risk procedure, provided that hemostasis was achieved."
+      },
+      {
+        "id": "D3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Methods section (Procedures)",
+        "quote": "Patients at high risk for venous thromboembolism could receive a prophylactic dose of heparin after the operation until DOAC therapy resumption."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Table 2",
+        "quote": "Apixaban |  |  |  |  |  |  | Low bleeding risk (n = 851) | 1 (1-1) | 39.3 (37.4-41.5) | 819 (96.24) | 1 (1-1) | 22.2 (19.3-31.9) | 745 (87.5) | 16 (1.9) High bleeding risk (n = 406) | 2 (2-2) | 63.8 (61-67 | 378 (93.1) | 3 (2-4) | 67.8 (45.1-91.4) | 399 (98.3) | 133 (32.8) Dabigatran etexilate, CrCl ≥50 mL/min |  |  |  |  |  |  | Low bleeding risk (n = 386) | 1 (1-1) | 39.7 (38-41.9) | 368 (95.34) | NA | NA | NA | NA High bleeding risk (n = 202) | 2 (2-2) | 63.2 (61.5-67.2) | 187 (92.57) | NA | NA | NA | NA Dabigatran, CrCl <50 mL/min |  |  |  |  |  |  | Low bleeding risk (n = 54) | 2 (2-2) | 64.4 (62-66) | 50 (92.59) | NA | NA | NA | NA High bleeding risk (n = 26) | 4 (4-4) | 110.2 (108.3-112.7) | 22 (84.62) | NA | NA | NA | NA ... High bleeding risk (n = 228) | NA | NA | NA | 3 (2-3) | 66.4 (45.1-81.4) | 227 (99.6) | 85 (37.3) Rivaroxiban |  |  |  |  |  |  | Low bleeding risk (n = 709) | 1 (1-1) | 48 (40.7-51) | 674 (95.06) | 1 (1-1) | 25 (20.8-33.5) | 641 (90.41) | 8 (1.13) High bleeding risk (n = 373) | 2 (2-2) | 72 (65.6-75) | 350 (93.83) | 3 (2-4) | 69.4 (46.4-94) | 370 (99.2) | 131 (35.1)"
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Results section (Patients)",
+        "quote": "We screened 3640 patients from August 1, 2014, through July 31, 2018, from 23 clinical sites in Canada, the United States, and Europe ... Of these patients, 3007 (82.6%) were enrolled and were included in the primary analysis: 1257 (41.8%) in the apixaban cohort, 668 (22.2%) in the dabigatran cohort, and 1082 (36.0%) in the rivaroxaban cohort"
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Methods section (Study Design and Oversight)",
+        "quote": "PAUSE is a prospective management study involving DOAC-treated patients with AF who required anticoagulant therapy interruption for elective surgery or procedure. Patients were separated into 3 cohorts on the basis of DOAC used (apixaban, dabigatran, or rivaroxaban) ... A randomized clinical trial design was considered to assess the proposed (experimental) management but was not adopted because no alternative strategy existed that would be suitable as a comparator (control) management."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Methods section (Procedures; Clinical Outcomes and Residual Anticoagulant Level)",
+        "quote": "Blood samples were taken from patients just before the procedure to measure their residual anticoagulant level, but these results were not available for clinical use. ... were independently adjudicated by a committee that was blinded to the DOAC cohort, procedure bleeding risk, and preoperative DOAC treatment levels."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Results section (Perioperative Anticoagulant Management)",
+        "quote": "Of the 3007 patients in the primary analysis cohort (≥1 dose interrupted), 159 (5.3%) deviated from the DOAC therapy interruption protocol, 202 (6.7%) deviated from the DOAC therapy resumption protocol, and 22 (0.7%) were lost to follow-up, leaving 2624 patients (87.3%) to be included in the per protocol analysis."
+      },
+      {
+        "id": "C5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Methods section (Study Hypothesis and Sample Size Determination)",
+        "quote": "The required sample size was 987 patients per DOAC cohort, which provided 80% power at the .05 significance level (1-sided) to detect a proportion that was lower than 2% for major bleeding. ... based on an expected rate of 1% ... The number of patients per DOAC cohort was increased by 10% (to 1097) to anticipate cancelled operations and patients lost to follow-up."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Discussion section (Limitations and Strengths)",
+        "quote": "Third, the dabigatran cohort did not reach the expected sample size, owing to the decrease in dabigatran use compared with other DOAC regimens during the study, but the number of patients accrued was sufficient to address the study hypotheses in this cohort. Fourth, patients using edoxaban tosylate were not included as the drug was not available for clinical use when the PAUSE study started, and the results are not generalizable to this DOAC. Fifth, the 50 ng/mL cut point used in this study to define a clinically important residual preoperative DOAC level was not established, and further study is needed to assess a correlation between preoperative DOAC treatment levels and bleeding. Sixth, most patients included were white, and additional studies are needed in nonwhite populations. Seventh, patients with venous thromboembolism, who represent a different study population, 36 were not included."
+      },
+      {
+        "id": "LM3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Discussion section (Limitations and Strengths)",
+        "quote": "Second, although few patients (n = 230) received neuraxial anesthesia, in whom there was a concern about bleeding risk during the operation associated with an excessive residual anticoagulant level, the management of such patients was the same as all patients undergoing a high–bleeding-risk procedure (n = 1007)."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Article Information section (Funding/Support; Role of the Funder/Sponsor)",
+        "quote": "Funding/Support: The PAUSE study was funded by grant 313156 from the Canadian Institutes of Health Research and grant G-14-0006136 from the Heart and Stroke Foundation of Canada. Additional support was provided by the CanVECTOR research network. In-kind support was obtained from Aniara-Hyphen Biomed, which provided the anti–factor Xa and dilute thrombin time assays. Role of the Funder/Sponsor: The funders had no role in the design and conduct of the study; collection, management, analysis, and interpretation of the data; preparation, review, or approval of the manuscript; and decision to submit the manuscript for publication."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 2.4",
+        "quote": "2.4 Temporary Interruption for Surgery and Other Interventions ELIQUIS should be discontinued at least 48 hours prior to elective surgery or invasive procedures with a moderate or high risk of unacceptable or clinically significant bleeding [see Warnings and Precautions (5.2) ] . ELIQUIS should be discontinued at least 24 hours prior to elective surgery or invasive procedures with a low risk of bleeding or where the bleeding would be non-critical in location and easily controlled. Bridging anticoagulation during the 24 to 48 hours after stopping ELIQUIS and prior to the intervention is not generally required. ELIQUIS should be restarted after the surgical or other procedures as soon as adequate hemostasis has been established."
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "XARELTO label (DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, v65, effective 2026-09-10), Section 2.4",
+        "quote": "2.4 Discontinuation for Surgery and other Interventions If anticoagulation must be discontinued to reduce the risk of bleeding with surgical or other procedures, XARELTO should be stopped at least 24 hours before the procedure to reduce the risk of bleeding ... XARELTO should be restarted after the surgical or other procedures as soon as adequate hemostasis has been established"
+      },
+      {
+        "id": "L3",
+        "doc": "label",
+        "locus": "PRADAXA label (DailyMed setid ba74e3cd-b06f-4145-b284-5fd6b84ff3c9, v48, effective 2025-06-25), Section 2 (Surgery and Other Interventions)",
+        "quote": "Surgery and Other Interventions If possible, discontinue PRADAXA Capsules in adults 1 to 2 days (CrCl ≥ 50 mL/min) or 3 to 5 days (CrCl < 50 mL/min) before invasive or surgical procedures because of the increased risk of bleeding. Consider longer times for patients undergoing major surgery, spinal puncture, or placement of a spinal or epidural catheter or port"
+      },
+      {
+        "id": "L4",
+        "doc": "label",
+        "locus": "PRADAXA label (DailyMed setid ba74e3cd-b06f-4145-b284-5fd6b84ff3c9, v48, effective 2025-06-25), Highlights (Dosage and Administration, 2.2)",
+        "quote": "Reduction in Risk of Stroke and Systemic Embolism in Non-valvular AF CrCl > 30 mL/min: 150 mg twice daily CrCl 15 to 30 mL/min: 75 mg twice daily"
+      },
+      {
+        "id": "C6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6686768), Methods section (Statistical Analysis)",
+        "quote": "We hypothesized that, for each DOAC cohort, the PAUSE management would be associated with a 1% rate of major bleeding (with the upper limit of the 1-sided 95% CI to exclude a 2% rate) and a 0.5% rate of arterial thromboembolism (with the upper limit of the 1-sided 95% CI to exclude a 1.5% rate)."
+      }
+    ]
+  },
+  "periop2": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 69.2 vs 70.1 years (placebo vs dalteparin).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Men",
+          "value": "65.9% vs 63.1%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Weight",
+          "value": "Mean 84.9 vs 86.6 kg.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Indication",
+          "value": "Atrial fibrillation only 76.3% vs 81.6%; mechanical valve 23.7% vs 18.4% (P=0.01). Overall 20.7% had a mechanical valve, and 32.8% of them also had AF.",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Stroke risk (AF patients)",
+          "value": "Mean CHADS2 2.5 vs 2.4; overall average 2.42, with 41.2% scoring 3.0 or higher.",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Prior stroke or TIA",
+          "value": "25.2% vs 20.2% (P=0.02).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Hypertension and diabetes",
+          "value": "Hypertension 78.0% vs 82.3%; diabetes 29.1% vs 31.1%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Heart failure",
+          "value": "18.6% vs 15.8%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Antiplatelet use",
+          "value": "Aspirin 24.5% overall; other antiplatelet agents 1.7%.",
+          "src": [
+            "A2"
+          ]
+        },
+        {
+          "label": "Procedure bleeding risk",
+          "value": "890 had a high-bleeding-risk procedure (359 placebo, 531 dalteparin); endoscopic procedures were the most common in that group (129 vs 132).",
+          "src": [
+            "S1"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Outcomes at 90 days (Table 4: day 30, post hoc)",
+          "arms": [
+            "No postoperative bridging (placebo)",
+            "Postoperative dalteparin"
+          ],
+          "unit": "no. (%); 650 vs 820 patients",
+          "comparisons": [
+            "Risk difference, % (95% CI); P"
+          ],
+          "rows": [
+            {
+              "label": "Major thromboembolism (primary)",
+              "values": [
+                "8 (1.2)",
+                "8 (1.0)"
+              ],
+              "effects": [
+                "−0.3 (−1.3 to 0.8); P=0.64"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Ischemic stroke",
+              "values": [
+                "3 (0.5)",
+                "1 (0.1)"
+              ],
+              "effects": [
+                "P=0.33"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Transient ischemic attack",
+              "values": [
+                "0",
+                "1 (0.1)"
+              ],
+              "effects": [
+                "P=1"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Venous thromboembolism",
+              "values": [
+                "2 (0.3)",
+                "3 (0.4)"
+              ],
+              "effects": [
+                "P=1"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Vascular death",
+              "values": [
+                "3 (0.5)",
+                "0"
+              ],
+              "effects": [
+                "P=0.09"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "All deaths",
+              "values": [
+                "8 (1.2)",
+                "6 (0.7)"
+              ],
+              "effects": [
+                "−0.5 (−1.5 to 0.5); P=0.33"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding (primary safety)",
+              "values": [
+                "13 (2.0)",
+                "11 (1.3)"
+              ],
+              "effects": [
+                "−0.7 (−2.0 to 0.7); P=0.32"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Clinically relevant nonmajor bleeding",
+              "values": [
+                "25 (3.9)",
+                "50 (6.1)"
+              ],
+              "effects": [
+                "2.3 (0.1 to 4.5); P=0.05"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Trivial bleeding",
+              "values": [
+                "16 (2.5)",
+                "22 (2.7)"
+              ],
+              "effects": [
+                "P=0.79"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major thromboembolism or major bleeding",
+              "values": [
+                "21 (3.2)",
+                "19 (2.3)"
+              ],
+              "effects": [
+                "−0.9 (−2.6 to 0.8); P=0.28"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major thromboembolism by day 30 (post hoc)",
+              "values": [
+                "8 (1.2)",
+                "3 (0.4)"
+              ],
+              "effects": [
+                "−0.9 (−1.8 to 0.1); P=0.06"
+              ],
+              "src": [
+                "E2"
+              ]
+            }
+          ],
+          "note": "Risk differences are dalteparin minus placebo as printed in Tables 3 and 4. Major thromboembolism combined ischemic stroke, TIA, symptomatic MI, peripheral embolism, valve thrombosis, VTE and vascular death. The symptomatic MI row prints 3 (0.4) for 650 placebo patients and 3 (0.5) for 820 dalteparin patients, which looks transposed, so it is left out here. The venous thromboembolism row is shown as printed, but Table 3 gives 3 placebo events in the atrial fibrillation subgroup against 2 in the whole placebo group, so the two rows cannot both be right.",
+          "noteSrc": [
+            "E1",
+            "E2"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Atrial fibrillation (496 vs 670)",
+          "value": "Major thromboembolism 8 (1.6%) vs 7 (1.0%), risk difference −0.6 (−1.9 to 0.8); major bleeding 10 (2.0%) vs 10 (1.5%).",
+          "src": [
+            "E1"
+          ]
+        },
+        {
+          "label": "Mechanical valve, with or without AF (154 vs 150)",
+          "value": "Major thromboembolism 0 vs 1 (0.7%), risk difference 0.7 (−0.6 to 2.0); major bleeding 3 (2.0%) vs 1 (0.7%).",
+          "src": [
+            "E1"
+          ]
+        }
+      ],
+      "nnt": [
+        {
+          "label": "Clinically relevant nonmajor bleeding (harm)",
+          "value": "About 44 patients given postoperative dalteparin for one extra clinically relevant nonmajor bleed (crude, Table 3; P=0.05, borderline). No NNT is given for thromboembolism or major bleeding because neither difference was significant.",
+          "src": [
+            "N1"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "Before the procedure (both groups)",
+          "text": "Warfarin was stopped five days before. Every patient received dalteparin 200 IU/kg subcutaneously 72 and 48 hours before and 100 IU/kg 24 hours before the procedure (maximum 18 000 IU).",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "After the procedure (randomized)",
+          "text": "Dalteparin or placebo started the morning after the procedure, at least 12 hours after it. High-bleeding-risk procedures: 5000 IU daily (prophylactic); low-bleeding-risk procedures: 200 IU/kg daily (maximum 18 000 IU). Both continued for at least four doses and until the INR was above 1.9. Warfarin was resumed the evening of the procedure at twice the usual daily dose for the first day.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "As given",
+          "text": "Low-bleeding-risk patients averaged 15 142 vs 15 256 IU/day and high-bleeding-risk patients 5047 vs 5024 IU/day; 96.9% vs 96.1% started on day +1.",
+          "src": [
+            "D2"
+          ]
+        },
+        {
+          "label": "Current U.S. label",
+          "text": "The FRAGMIN label lists unstable angina and non-Q-wave MI prophylaxis, DVT prophylaxis, extended VTE treatment in adults with cancer, and pediatric VTE treatment; perioperative bridging is not among its listed indications.",
+          "src": [
+            "L1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "1677 consented and 1471 were randomized after the procedure (821 dalteparin, 650 placebo) at 10 sites in Canada and India, February 2007 to March 2016. One dalteparin patient withdrew right after randomization.",
+          "src": [
+            "C1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Randomization error",
+          "value": "A programming error assigned all AF low-bleeding-risk patients at two leading sites to dalteparin; it was corrected with 80% placebo / 20% dalteparin allocation for that group. A test for interaction before vs after the correction gave P=0.67.",
+          "src": [
+            "C2",
+            "C3"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Double-blind, placebo-controlled; study drug prepared by local pharmacists not involved in care; central blinded adjudication.",
+          "src": [
+            "F1",
+            "LM1"
+          ]
+        },
+        {
+          "label": "Sample size",
+          "value": "1773 planned (1612 plus 10% for loss), assuming 3.1% major thromboembolism with placebo and a 2% minimum important difference. Stopped early for funding limits and falling enrollment as DOACs replaced warfarin in AF.",
+          "src": [
+            "C4"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Canadian Institutes of Health Research (CIHR-MCT79607); Pfizer supplied the study drug and had no role in design, conduct, analysis or the manuscript.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "Full sample size was not reached, and the observed thromboembolism rate (about 1.0%) was far below the 3.1% assumed.",
+          "src": [
+            "LM1",
+            "LM2"
+          ]
+        },
+        {
+          "text": "Mechanical-valve patients were few, with one major thromboembolic event, which occurred in the dalteparin arm.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Every patient received preoperative dalteparin, so the trial does not test omitting bridging before the procedure.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Patients with a mechanical valve plus prior stroke or TIA, or with multiple mechanical valves, were excluded.",
+          "src": [
+            "LM1"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Table 1",
+        "quote": "Age (years), mean (SD) | 69.7 (12.3) | 69.2 (12.9) | 70.1 (11.9) | 0.19 ... Male sex | 946 (64.3) | 428 (65.9) | 518 (63.1) | 0.27 ... Weight (kg), mean (SD) | 85.9 (22.9) | 84.9 (22.5) | 86.6 (23.3) | 0.15 ... Prosthetic mechanical valve | 305 (20.7) | 154 (23.7) | 151 (18.4) | 0.01 ... Atrial fibrillation only | 1166 (79.3), n=1471 | 496 (76.3) | 670 (81.6), n=821 | 0.01 ... CHADS 2 (atrial fibrillation only), mean (SD) | 2.4 (1.2), n=1166 | 2.5 (1.2), n=496 | 2.4 (1.1), n=670 | 0.01 ... Congestive heart failure | 251 (17.1) | 121 (18.6) | 130 (15.8) | 0.16 ... Hypertension | 1183 (80.4) | 507 (78.0) | 676 (82.3) | 0.04 ... Diabetes mellitus | 444 (30.9) | 189 (29.1) | 255 (31.1) | 0.41 ... Stroke or transient ischaemic attack | 330 (22.4) | 164 (25.2) | 166 (20.2) | 0.02"
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Results section (Patients)",
+        "quote": "The mean age was 69.7 years, 64.3% were men, 79.3% had atrial fibrillation, and 20.7% had mechanical valves (32.8% of patients with mechanical valves also had atrial fibrillation). One patient with a mechanical valve who was assigned to dalteparin withdrew consent immediately after randomisation before receiving the study drug. The average CHADS 2 score was 2.42 and 41.2% had a score of 3.0 or higher. Aspirin was being taken by 24.5% of patients while 1.7% of patients took other antiplatelet agents."
+      },
+      {
+        "id": "S1",
+        "doc": "supp",
+        "locus": "Supplementary appendix (BMJ open-access supplement, PMC8188228), Section S2 (Surgeries or Procedures by Category and Type, part A)",
+        "quote": "Major or high-bleeding risk Placebo Dalteparin surgery/procedure (n=359) (n=531) (n=890) ... Endoscopic Procedure 129 132"
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Table 3",
+        "quote": "No bridging (n=650) | Bridging (n=820) | P value | Risk difference (95% CI) | No bridging (n=496) | Bridging (n=670) | P value | Risk difference (95% CI) | No bridging (n=154) | Bridging (n=150) | P value | Risk difference (95% CI) Primary Major thromboembolism* | 8 (1.2) | 8 (1.0) | 0.64 | −0.3 (−1.3 to 0.8) | | 8 (1.6) | 7 (1.0) | 0.39 | −0.6 (−1.9 to 0.8) | | 0 | 1 (0.7) | 0.49 | 0.7 (−0.6 to 2.0) Secondary Ischaemic stroke | 3 (0.5) | 1 (0.1) | 0.33 | ... Transient ischaemic attack | 0 | 1 (0.1) | 1 | ... Symptomatic myocardial infarction | 3 (0.4) | 3 (0.5) | 1 | ... Venous thromboembolism | 2 (0.3) | 3 (0.4) | 1 | ... Vascular death | 3 (0.5) | 0 | 0.09 | ... All deaths | 8 (1.2) | 6 (0.7) | 0.33 | −0.5 (−1.5 to 0.5) | ... Major bleeding | 13 (2.0) | 11 (1.3) | 0.32 | −0.7 (−2.0 to 0.7) | | 10 (2.0) | 10 (1.5) | 0.49 | −0.5 (−2.1 to 1.0) | | 3 (2.0) | 1 (0.7) | 0.62 | −1.3 (−3.8 to 1.3) Clinically relevant non-major bleeding | 25 (3.9) | 50 (6.1) | 0.05 | 2.3 (0.1 to 4.5) | ... Trivial bleeding | 16 (2.5) | 22 (2.7) | 0.79 | ... Major thromboembolism or major bleeding | 21 (3.2) | 19 (2.3) | 0.28 | −0.9 (−2.6 to 0.8) ... Major thromboembolism—any one of first seven secondary outcomes: ischaemic stroke, transient ischaemic attack, symptomatic myocardial infarction, peripheral embolism, valve thrombosis, venous thromboembolism (pulmonary embolism or deep vein thrombosis), or vascular death."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Table 4",
+        "quote": "Study outcomes for whole study population at 30 days. Data are numbers (%) Outcome | No bridging (n=650) | Bridging (n=820) | P value | Risk difference (95% CI) Major thromboembolism | 8 (1.2) | 3 (0.4) | 0.06 | −0.9 (−1.8 to 0.1)"
+      },
+      {
+        "id": "N1",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 3 (Main, PMC8188228)",
+        "quote": "Clinically relevant non-major bleeding | 25 (3.9) | 50 (6.1) | 0.05 | 2.3 (0.1 to 4.5)",
+        "arithmetic": "50/820 = 6.10%; 25/650 = 3.85%; 6.10 − 3.85 = 2.25 percentage points; 100/2.25 = 44.4 (about 44). Crude 90-day proportions, not from the paper."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Methods section (Procedures)",
+        "quote": "Warfarin was discontinued five days before the procedure (day 0); that is, five doses were held ( fig 1 ). All patients were given dalteparin 200 IU/kg subcutaneously (a therapeutic dose) 72 and 48 hours before the procedure and 100 IU/kg 24 hours before the procedure. The maximum dose of dalteparin was 18 000 IU. Warfarin was resumed the evening of the procedure at twice the usual daily dose for the first day and then according to the INR result. ... Patients were randomised to receive dalteparin or placebo, which started the day after the procedure, in the morning, at least 12 hours after the procedure. ... were given dalteparin at 5000 IU (a prophylactic dose) or placebo subcutaneously every day for at least four doses and until the INR was greater than 1.9. ... received dalteparin at 200 IU/kg (maximum dose of 18 000 IU) subcutaneously or placebo for at least four days and until the INR was greater than 1.9."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Table 2",
+        "quote": "Patients who started LMWH day +1 | 630 (96.9) | 789 (96.1) | 0.70 ... Patients at low risk who received postoperative LMWH dose | 284 | 287 | — No of doses, mean (SD) | 5.5 (2.0) | 5.5 (2.2) | 0.84 Average dose per day, mean (SD) | 15 142 (3224) | 15 256 (3167) | 0.60 ... Patients at high risk who received postoperative LMWH dose | 356 | 520 | — No of doses, mean (SD) | 5.5 (2.2) | 5.3 (1.9) | 0.05 Average dose per day, mean (SD) | 5047 (685) | 5024 (568) | 0.61"
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Results section (Patients)",
+        "quote": "Figure 2 shows that 1677 patients provided informed consent between February 2007 and March 2016 at 10 sites in Canada and India. Subsequently 1471 patients were randomised after the procedure, 821 to dalteparin and 650 to placebo."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Results section (randomisation imbalance)",
+        "quote": "This imbalance was because of a programming error that led to all patients in the atrial fibrillation and low bleeding risk group being assigned to dalteparin after the procedure at the two sites that were also leading in recruitment rates. ... the randomisation programme for these two sites was amended to correct for this imbalance; for the affected group, 80% of patients were allocated to placebo and 20% to dalteparin."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Results section (analysis of randomisation error)",
+        "quote": "The model for the primary outcome was fit with an interaction between the treatment effect before and after the correction. The interaction was not statistically significant (P=0.67), meaning we found no evidence that treatment effect differed before and after the correction."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Methods section (Statistical analysis)",
+        "quote": "we expected 3.1% of patients in the control arm to have major thromboembolism (postoperative bridging). 6 The minimum clinically important difference was a 2% absolute difference ... To achieve these standards we required a sample size of 1612. ... Consequently, the sample size was increased by 10% to 1773. The study was stopped early because of funding limitations and declining enrolment due to the widespread use of direct oral anticoagulants rather than warfarin for atrial fibrillation."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Methods section (Study design)",
+        "quote": "PERIOP2 was a randomised, double blind, placebo controlled trial. ... The study was funded by the Canadian Institute of Health Research (CIHR-MCT79607) and had support from Pfizer in the form of the study drug. ... Pfizer did not have any role in the design or conduct of the study, analysis of the data, or preparation of the manuscript. The study drugs (dalteparin or placebo) were prepared in each local centre by pharmacists not involved in the patient’s care."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Discussion section (Strengths and limitations of the study)",
+        "quote": "Central blinded adjudication was performed by investigators not involved in the care of study patients. Our study also has limitations. Firstly, we did not achieve the full sample size ... Secondly, the total number of patients with mechanical heart valves was relatively low ... Also, the rate of major thromboembolism in this subgroup was very low, with only one event, and that patient was in the bridging arm. ... Thirdly, all of our patients had bridging with dalteparin before the procedure. ... Finally, because we excluded patients with mechanical heart valves and a history of stroke or transient ischaemic attack, or those with multiple mechanical valves, the results from this study should not be applied to those patients."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8188228), Discussion section",
+        "quote": "were similar for the dalteparin and placebo groups at approximately 1.0%, which was lower than the anticipated 3.1% based on our pilot study."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "FRAGMIN label (DailyMed setid 23527b8b-9b28-4e6d-9751-33b143975ac7, v29, effective 2026-12-08), Highlights (Indications and Usage, 1.1 to 1.5)",
+        "quote": "indicated for • Prophylaxis of ischemic complications of unstable angina and non-Q-wave myocardial infarction ( 1.1 ) • Prophylaxis of deep vein thrombosis (DVT) in abdominal surgery, hip replacement surgery or medical patients with severely restricted mobility during acute illness ( 1.2 ) • Extended treatment of symptomatic venous thromboembolism (VTE) to reduce the recurrence in adult patients with cancer. In these patients, the FRAGMIN therapy begins with the initial VTE treatment and continues for six months ( 1.3 ) • Treatment of symptomatic venous thromboembolism (VTE) to reduce the recurrence in pediatric patients from birth (gestational age at least 35 weeks) ( 1.4 ) • Limitations of Use FRAGMIN is not indicated for the acute treatment of VTE ( 1.5 )"
+      }
+    ]
+  },
+  "timing": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 78.4 vs 78.3 years (early vs delayed).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Women",
+          "value": "46.0% vs 46.3%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "AF history",
+          "value": "Previously known 49.6% vs 48.6%; the rest diagnosed on admission.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Prior stroke",
+          "value": "17.6% vs 17.4%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Diabetes",
+          "value": "18.0% vs 20.8%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Independent before stroke",
+          "value": "91.6% vs 93.2%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Stroke severity",
+          "value": "Admission NIHSS mean 6.2 vs 5.9, median 4 in both (overall range 0 to 26).",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Reperfusion",
+          "value": "Thrombolysis 29.3% vs 27.4%; thrombectomy 14.4% vs 12.8%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Prior anticoagulation",
+          "value": "27.0% overall were on oral anticoagulation before admission (warfarin 6.9% vs 7.8%).",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Outcomes at 90 days (intention-to-treat)",
+          "arms": [
+            "Early start (≤4 days)",
+            "Delayed start (5–10 days)"
+          ],
+          "unit": "% (no. where reported); 450 vs 438 patients",
+          "comparisons": [
+            "Risk difference (95% CI)"
+          ],
+          "rows": [
+            {
+              "label": "Ischemic stroke, symptomatic ICH or death (primary)",
+              "values": [
+                "31 (6.89)",
+                "38 (8.68)"
+              ],
+              "effects": [
+                "−1.79% (−5.31% to 1.74%); P noninferiority=0.004; superiority not shown"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Ischemic stroke",
+              "values": [
+                "3.11",
+                "4.57"
+              ],
+              "effects": [
+                "−1.46% (−3.98% to 1.07%)"
+              ],
+              "src": [
+                "E2"
+              ]
+            },
+            {
+              "label": "Symptomatic intracerebral hemorrhage",
+              "values": [
+                "None",
+                "None"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E2"
+              ]
+            },
+            {
+              "label": "All-cause death",
+              "values": [
+                "4.67",
+                "5.71"
+              ],
+              "effects": [
+                "−1.04% (−3.96% to 1.88%)"
+              ],
+              "src": [
+                "E2"
+              ]
+            },
+            {
+              "label": "Major bleeding, first 28 days",
+              "values": [
+                "7",
+                "3"
+              ],
+              "effects": [
+                "Not tested"
+              ],
+              "src": [
+                "E3"
+              ]
+            },
+            {
+              "label": "Primary outcome, per-protocol (421 vs 398)",
+              "values": [
+                "28 (6.65)",
+                "30 (7.54)"
+              ],
+              "effects": [
+                "−0.89% (−4.41% to 2.63%); P noninferiority=0.0384"
+              ],
+              "src": [
+                "E4"
+              ]
+            }
+          ],
+          "note": "Three of the 10 major bleeds were intracerebral hemorrhages that did not meet the symptomatic definition (2 early, 1 delayed). No patient was lost to 90-day follow-up.",
+          "noteSrc": [
+            "E3",
+            "C1"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Prespecified subgroups",
+          "value": "The primary outcome was consistent across all prespecified subgroups (age, sex, prior AF, diabetes, prior stroke or TIA, admission drugs, stroke severity, reperfusion). The forest plot (Figure 6) is an image without extractable numbers.",
+          "src": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "label": "Thrombectomy and NIHSS above 15",
+          "value": "The authors note signs of possible harm with early start only in these small groups and call subgroup findings hypothesis-generating.",
+          "src": [
+            "S2"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Randomized within 72 hours of onset to start at 4 days or less, or at 5 to 10 days. Drug choice and start day within the window were left to the physician. Mean start was 66.8 hours (day 3) vs 116.8 hours (day 5); 17 patients never started (4 vs 13).",
+          "src": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "label": "Drugs used",
+          "text": "Apixaban 54.9% vs 54.8%, dabigatran 27.8% vs 25.1%, edoxaban 3.3% vs 3.7%, rivaroxaban 13.1% vs 13.5%. The paper does not report doses.",
+          "src": [
+            "D2"
+          ]
+        },
+        {
+          "label": "Current U.S. label (apixaban, most used)",
+          "text": "ELIQUIS AF dosing is 5 mg twice daily, or 2.5 mg twice daily with at least two of age 80 or older, weight 60 kg or less, serum creatinine 1.5 mg/dL or higher. No start-time comparison was drawn from the labels.",
+          "src": [
+            "L1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "888 randomized (450 early, 438 delayed) at 34 of 72 Swedish stroke units, April 2, 2017 to December 30, 2020, using the Swedish Stroke Register for enrollment, randomization and follow-up.",
+          "src": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Registry-based, open-label, blinded-endpoint noninferiority trial; noninferiority margin 3% (absolute).",
+          "src": [
+            "C2",
+            "C3"
+          ]
+        },
+        {
+          "label": "Sample size",
+          "value": "Planned 1451 per group, set at 3000 total, assuming a 12% event rate. After a 1-year extension collided with COVID-19, the steering committee stopped the trial without knowledge of outcome data.",
+          "src": [
+            "C3",
+            "LM1"
+          ]
+        },
+        {
+          "label": "Representativeness",
+          "value": "Compared with 9063 nonrandomized registry patients, TIMING patients were similar in age, sex, prior stroke and severity, but more often independent, newly diagnosed and given reperfusion therapy.",
+          "src": [
+            "C4"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Swedish Research Council (reference 2015-00881); a pragmatic investigator-initiated, publicly funded study.",
+        "src": [
+          "F1",
+          "LM2"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "Enrolled 888 of a planned 3000 patients before the steering committee stopped the trial without knowledge of outcome data; the observed primary rates (6.89% and 8.68%) were lower than the 12% assumed when the 3% margin was set.",
+          "src": [
+            "C3",
+            "LM1",
+            "C1",
+            "E1"
+          ]
+        },
+        {
+          "text": "No brain imaging data (infarct size) were collected, so timing cannot be related to infarct size.",
+          "src": [
+            "LM2"
+          ]
+        },
+        {
+          "text": "Few patients had severe strokes or thrombectomy, the small groups in which the authors note signs of possible harm with early start and call subgroup findings hypothesis-generating.",
+          "src": [
+            "S2"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Table (Baseline Characteristics), p.1060 (PDF p.5)",
+        "quote": "78.4 (10.1) 78.3 (9.7) ... Female sex, n (%) 207 (46.0) 203 (46.3) ... Previously known 223 (49.6) 213 (48.6) ... Prior stroke 79 (17.6) 76 (17.4) ... Diabetes 81 (18.0) 91 (20.8) ... Activities of daily living-independent before 412 (91.6) 408 (93.2) ... Warfarin 31 (6.9) 34 (7.8) ... Mean (SD) 6.2 (5.8) 5.9 (5.9) ... Median (interquartile range) 4 (2–9) 4 (2–8) ... Thrombolysis 132 (29.3) 120 (27.4) ... Thrombectomy 65 (14.4) 56 (12.8)"
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Results section, p.1059",
+        "quote": "Before hospitalization, 240 (27.0%) had oral anticoagulation ... Median and mean admission NIHSS scores were 4 (range, 0–26) and 6.1 (SD, 5.9), respectively."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Abstract (Results)",
+        "quote": "The primary outcome occurred in 31 patients (6.89%) assigned to early initiation and in 38 patients (8.68%) assigned to delayed ... initiation (absolute risk difference, −1.79% [95% CI, −5.31% to 1.74%]; P noninferiority =0.004)."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Results section, p.1060",
+        "quote": "Ischemic stroke rates were 3.11% in the early group and 4.57% in the delayed group, with a risk difference of –1.46% (95% CI, −3.98% to 1.07%) for early versus delayed treatment start. No patient experienced a symptomatic intracerebral hemorrhage in either of the study groups during 90 days of follow-up. All-cause mortality rates were 4.67% in the early group and 5.71% in the delayed group (risk difference, −1.04% [95% CI, −3.96% to 1.88%] for early versus delayed treatment start)."
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Results section, p.1060",
+        "quote": "During the first 28 days after randomization, 10 major bleeding events occurred: 7 in the early and 3 in the delayed treatment group. Three of these events were intracerebral hemorrhages not fulfilling the symptom criteria in the outcome definition: 2 cases of hemorrhagic transformation in the early group ... and 1 case of hemorrhagic transformation in the delayed treatment group"
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Results section, p.1060",
+        "quote": "The per-protocol–treated population (Figure 1 ) consisted of 819 patients (92.2% of the intention-to-treat population). The primary outcome was observed in 28 (6.65%) of the 421 patients receiving early treatment and in 30 (7.54%) of the 398 patients receiving delayed treatment (risk difference, −0.89% [95% CI, −4.41% to 2.63%]; P noninferiority =0.0384)."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Methods section (Statistical Analyses) and Results section, p.1060",
+        "quote": "The subgroups were based on age, sex, prior atrial fibrillation, prior diabetes, prior stroke or transient ischemic attack, drugs (antihypertensive, antithrombotic) on admission, stroke severity, and reperfusion therapy. ... The primary outcome of ischemic stroke, intracranial hemorrhages, or all-cause mortality at 90 days was consistent across all prespecified subgroups (Figure 6 )."
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Discussion section",
+        "quote": "Signs of potential harm with early initiation of ... were implied only in the small groups of patients who underwent thrombectomy or had admission NIHSS scores >15, that is, patients with more severe ischemic strokes. ... which reinforces that any subgroup findings should be interpreted as hypothesis generating"
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Abstract (Methods)",
+        "quote": "Within 72 hours from stroke onset, patients were randomized to early (≤4 days) or delayed (5–10 days) ... initiation"
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Results section, p.1059–1060",
+        "quote": "initiated 66.8 hours (SD, 31.5 hours), that is, on day 3, after stroke onset in the early group and 116.8 hours (SD, 36.5 hours), that is, on day 5, after stroke onset in the delayed group. In total, 17 patients did not start ... treatment: 4 in the early and 13 in the delayed group (Figure 1 ). The choice of ... which was at the discretion of the treating physician, in the early and delayed groups was apixaban in 54.9% and 54.8%, dabigatran in 27.8% and 25.1%, edoxaban in 3.3% and 3.7%, and rivaroxaban in 13.1% and 13.5% of the patients, respectively."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Results section, p.1059",
+        "quote": "From April 2, 2017, to December 30, 2020, 888 patients were randomly assigned to early (n=450) or delayed (n=438) start of ... treatment (Figure 1 ). Patients were followed up and assessed for the primary end point at 90 days, and no patients were lost to follow-up."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Methods section",
+        "quote": "open-label, noninferiority, randomized controlled study in 34 of 72 stroke units in Sweden ( Table S1 ). We used the Swedish Stroke Register for enrollment, randomization, and follow-up."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Abstract (Methods) and Methods section (Statistical Analyses)",
+        "quote": "was a registry-based, randomized, noninferiority, open-label, blinded end-point study at 34 stroke units ... The proportion of events of the primary composite variable at 90 days was assumed to be 12% in both treatment regimens. The absolute noninferiority margin was set to 3%. ... a sample size of 1451 patients per group was considered to be sufficient ... we conservatively set the sample size to 3000 patients."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Results section, p.1059",
+        "quote": "The 9063 patients in the nonrandomized observational cohort registered in the Swedish Stroke Register ... The baseline characteristics of the randomized TIMING study patients were similar to those of these observational cohorts in terms of age, sex, prior stroke, and stroke severity, but independence in activities of daily living, newly diagnosed atrial fibrillation, and use of reperfusion therapy were more common in the randomized TIMING study patients."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Sources of Funding section, p.1064",
+        "quote": "The study was funded by the Swedish Research Council (reference 2015-00881)."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Discussion section",
+        "quote": "A limitation was the smaller-than-preplanned study population. ... To enable enrollment of more patients, the steering committee decided to prolong the recruitment period for 1 year, but unfortunately, this coincided with the coronavirus disease 2019 (COVID-19) pandemic ... Thus, the steering committee deemed it impossible to reach the originally planned sample size during the pandemic and, without knowledge of outcome data, terminated the study."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9648987; Circulation 2022;146:1056–1066), Discussion section",
+        "quote": "The lack of brain imaging data may also be considered a limitation. ... were not considered feasible in this pragmatic investigator-initiated and public-funded study."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 2.1 (Recommended Dose in Adult Patients)",
+        "quote": "The recommended dose of ELIQUIS for most patients is 5 mg taken orally twice daily. The recommended dose of ELIQUIS is 2.5 mg twice daily in patients with at least two of the following characteristics: • age greater than or equal to 80 years • body weight less than or equal to 60 kg • serum creatinine greater than or equal to 1.5 mg/dL"
+      }
+    ]
+  },
+  "axadia-afnet-8": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 74.7 vs 74.8 years (apixaban vs phenprocoumon).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Men",
+          "value": "64.6% vs 75.5%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Body-mass index",
+          "value": "Mean 28.0 vs 29.2.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Stroke risk",
+          "value": "Mean CHA2DS2-VASc 4.50 vs 4.54.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Bleeding risk",
+          "value": "Mean HAS-BLED 4.25 vs 4.15.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Time on dialysis",
+          "value": "Median 853 vs 1072 days since first dialysis.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Heart disease",
+          "value": "Heart valve disease 56.3% vs 38.8%; previous MI 18.8% vs 24.5%; NYHA class III 31.3% vs 18.4%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Prior anticoagulation",
+          "value": "Previous VKA therapy 52.1% vs 63.3%.",
+          "src": [
+            "A2"
+          ]
+        },
+        {
+          "label": "Aspirin",
+          "value": "33.3% vs 34.7%.",
+          "src": [
+            "A1"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Outcomes over a median follow-up of 429 vs 506 days",
+          "arms": [
+            "Apixaban 2.5 mg BID",
+            "Phenprocoumon"
+          ],
+          "unit": "patients with events, no. (%); 48 vs 49 patients",
+          "comparisons": [
+            "HR (95% CI) or P"
+          ],
+          "rows": [
+            {
+              "label": "Primary safety composite (all-cause death, major or clinically relevant nonmajor bleeding)",
+              "values": [
+                "22 (45.8)",
+                "25 (51.0)"
+              ],
+              "effects": [
+                "HR 0.931 (95% CI 0.525–1.651); P noninferiority 0.157"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Primary safety composite, on treatment",
+              "values": [
+                "18 (37.5)",
+                "18 (36.7)"
+              ],
+              "effects": [
+                "HR 1.046 (95% CI 0.544–2.012); P noninferiority 0.297"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Efficacy composite (MI, ischemic stroke, all-cause death, DVT or PE)",
+              "values": [
+                "10 (20.8)",
+                "15 (30.6)"
+              ],
+              "effects": [
+                "HR 0.764 (95% CI 0.343–1.700); P=0.5080"
+              ],
+              "src": [
+                "E1",
+                "E3"
+              ]
+            },
+            {
+              "label": "Major bleeding",
+              "values": [
+                "5 (10.4)",
+                "6 (12.2)"
+              ],
+              "effects": [
+                "P=1.0"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Clinically relevant nonmajor bleeding",
+              "values": [
+                "10 (20.8)",
+                "9 (18.4)"
+              ],
+              "effects": [
+                "P=0.8026"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "All-cause death",
+              "values": [
+                "9 (18.8)",
+                "12 (24.5)"
+              ],
+              "effects": [
+                "P=0.7820"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Cardiovascular death",
+              "values": [
+                "7 (14.6)",
+                "5 (10.2)"
+              ],
+              "effects": [
+                "P=0.5529"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Myocardial infarction",
+              "values": [
+                "2 (4.2)",
+                "3 (6.1)"
+              ],
+              "effects": [
+                "P=1.0"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Ischemic stroke or TIA",
+              "values": [
+                "0",
+                "1 (2.0)"
+              ],
+              "effects": [
+                "P=1.0"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Shunt thrombosis",
+              "values": [
+                "6 (12.5)",
+                "3 (6.1)"
+              ],
+              "effects": [
+                "P=0.3173"
+              ],
+              "src": [
+                "E1"
+              ]
+            }
+          ],
+          "note": "No DVT or PE occurred in either group. The Results text and Table 2 both report 26 patients (26.8%) with an efficacy event, but the group counts are 10 and 15, which sum to 25; the group counts are shown. Event rates per 100 patient-years: primary safety 36.1 vs 36.6; all-cause death 14.8 vs 17.6; efficacy 16.4 vs 22.0.",
+          "noteSrc": [
+            "E1",
+            "E3",
+            "E4",
+            "E2"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Per-protocol (1 patient excluded)",
+          "value": "Primary safety HR 0.895 (95% CI 0.501–1.599); P noninferiority 0.130.",
+          "src": [
+            "E2"
+          ]
+        },
+        {
+          "label": "Exploratory per-protocol (switches and inclusion violations excluded)",
+          "value": "HR 0.941 (95% CI 0.518–1.710); P noninferiority 0.176.",
+          "src": [
+            "E2"
+          ]
+        },
+        {
+          "label": "Prior thromboembolism and anticoagulant-naive strata",
+          "value": "Patients without prior thromboembolism looked like the main analysis; the prior-thromboembolism stratum had low power and a slight shift toward VKA (all P >0.05).",
+          "src": [
+            "E2",
+            "S1"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Apixaban 2.5 mg BID for every patient, against phenprocoumon to INR 2.0 to 3.0. The steering committee chose 2.5 mg in December 2013 after an unpublished simulation projected higher exposure with 5 mg BID.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "Current U.S. label",
+          "text": "ELIQUIS AF dosing is 5 mg BID, or 2.5 mg BID with at least two of: age 80 or older, weight 60 kg or less, serum creatinine 1.5 mg/dL or higher. For ESRD on intermittent hemodialysis, the label says the usual dose gives concentrations similar to ARISTOTLE, that clinical studies did not enroll these patients, and that it is not known whether outcomes are similar.",
+          "src": [
+            "L1",
+            "L2"
+          ]
+        },
+        {
+          "label": "Difference",
+          "text": "A dialysis patient without two dose-reduction criteria would get 5 mg BID under the label; AXADIA tested only 2.5 mg BID. The authors cite RENAL-AF pharmacokinetic data that 2.5 mg BID in dialysis gives plasma levels like 5 mg BID with normal kidney function.",
+          "src": [
+            "L1",
+            "D2"
+          ]
+        }
+      ],
+      "ttr": {
+        "text": "Median TTR in the phenprocoumon group was 50.7% (range 0 to 100%; Rosendaal method). Three of 49 never reached INR 2 to 3, and 14 of 49 had TTR above 66%. On apixaban, 44 of 48 took doses per protocol and 4 missed more than 20%.",
+        "src": [
+          "T1",
+          "T2"
+        ]
+      },
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "108 screened and 97 randomized (48 apixaban, 49 phenprocoumon) at 39 German sites, June 15, 2017 to May 31, 2022. The trial ended at its planned maximum duration on July 31, 2022.",
+          "src": [
+            "C1"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "PROBE design: open-label treatment with central, blinded event adjudication. Randomization was stratified for prior ischemic stroke and prior oral anticoagulation.",
+          "src": [
+            "C2",
+            "LM1"
+          ]
+        },
+        {
+          "label": "Sample size",
+          "value": "First planned at 222 patients for superiority; amended in 2020 to 108 for noninferiority (64 events, 80% power, margin HR 1.25). Only 48 of the 64 events accrued.",
+          "src": [
+            "C3",
+            "LM1"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Funded by Bristol Myers Squibb and Pfizer; the sponsor was AFNET (Atrial Fibrillation Network). The funders did not influence design, conduct or interpretation.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "Missed noninferiority (one-sided P 0.1567) because the trial fell short of planned patients and events; the authors estimate 177 safety events would have been needed.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Phenprocoumon TTR was low (50.7%), which the authors list as a limitation that may also reflect usual VKA care in dialysis.",
+          "src": [
+            "T1",
+            "LM2"
+          ]
+        },
+        {
+          "text": "Only the 2.5 mg BID apixaban dose was tested, not the 5 mg BID that the U.S. label allows in dialysis.",
+          "src": [
+            "D1",
+            "L2"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Table 1, p.301 (PDF p.6)",
+        "quote": "Characteristics All patients (n=97) Apixaban (n=48) Phenprocoumon (n=49) P value* Male sex, n (%) 68 (70.1) 31 (64.6) 37 (75.5) 0.2399 ... Mean (SD) 74.7 (7.9) 74.7 (8.1) 74.8 (7.9) ... Mean (SD) 28.6 (6.1) 28.0 (5.8) 29.2 (6.4) ... Heart valve disease, n (%) 46 (47.4) 27 (56.3) 19 (38.8) 0.0848 Previous MI, n (%) 21 (21.7) 9 (18.8) 12 (24.5) 0.4926 ... Class III 24 (24.7) 15 (31.3) 9 (18.4) ... CHA2DS2-VASc risk score 0.7856‡ Mean (SD) 4.52 (1.55) 4.50 (1.62) 4.54 (1.49) ... HAS-BLED risk score 0.7269‡ Mean (SD) 4.20 (1.02) 4.25 (1.02) 4.15 (1.03) ... Days since first dialysis Mean (SD) 1687 (2117) 1553 (1329) 1815 (2673) 0.4925‡ Median (Q1 and Q3) 962 (363–2147) 853 (371–2643) 1072 (301–1816) ... Aspirin 33 (34.0) 16 (33.3) 17 (34.7) 0.8875"
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Table 1 (continued), p.302 (PDF p.7)",
+        "quote": "Previous VKA therapy 56 (57.7) 25 (52.1) 31 (63.3) 0.2650"
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Table 2, p.303 (PDF p.8)",
+        "quote": "Patients with events All patients (n=97) Apixaban (n=48) Phenprocoumon (n=49) P value Follow-up time, d 0.3360* ... Median (Q1 and Q3) 462 (253–702) 429 (174–702) 506 (289–702) ... Composite primary safety outcome, n (%)† 47 (48.5) 22 (45.8) 25 (51.0) 0.1567NI ... On-treatment events 36 (37.1) 18 (37.5) 18 (36.7) 0.2970NI ... Composite primary efficacy outcome, n (%)‡ 26 (26.8) 10 (20.8) 15 (30.6) 0.5080LR ... Major bleeding 11 (11.3) 5 (10.4) 6 (12.2) 1.0Exact ... Clinically relevant nonmajor bleeding 19 (19.6) 10 (20.8) 9 (18.4) 0.8026Exact ... All-cause mortality 21 (22.7) 9 (18.8) 12 (24.5) 0.7820LR ... Cardiovascular mortality 12 (13.4) 7 (14.6) 5 (10.2) 0.5529Exact Myocardial infarction 5 (5.2) 2 (4.2) 3 (6.1) 1.0Exact Ischemic stroke/TIA 1 (1.0) 0 1 (2.0) 1.0Exact Deep vein thrombosis 0 0 0 NE Pulmonary embolism 0 0 0 NE Shunt thrombosis 9 (9.3) 6 (12.5) 3 (6.1) 0.3173Exact"
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Results section (Primary Safety Outcome)",
+        "quote": "The event rate for the composite primary safety outcome in all patients was 36.4 (apixaban 36.1 versus VKA 36.6) per 100 patient-years. ... The Cox proportional hazard model for the primary safety outcome incorporating all events estimated an HR of 0.931 (95% CI, 0.525–1.651). ... This translates into a noninferiority P value of P noninferiority =0.157. ... The predefined PP analysis (1 patient excluded because of low CHA 2 DS 2 -VASc risk [<2] at inclusion) showed a consistent result (HR, 0.895 [95% CI, 0.501–1.599]; P noninferiority = 0.130). ... The exploratory sensitivity PP analysis showed a consistent result (HR, 0.941 [95% CI, 0.518–1.710]; P noninferiority = 0.176; Table S1 ) ... The Cox proportional hazard model for the on-treatment analysis of the primary safety outcome results in an HR of 1.046 (95% CI, 0.544–2.012; P noninferiority = 0.297). The predefined stratified analyses with regard to previous thromboembolism and anticoagulation-naïve patients showed that without previous thromboembolism in the patient’s medical history, apixaban had a similar profile as in the main analysis. Interpretation of the strata with previous thromboembolism was restricted by low power but showed a slight shift of the HR toward favoring VKA (all P >0.05; see Table S1 )."
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Results section (Primary Efficacy Outcome)",
+        "quote": "Overall, 26 patients (26.8%) exhibited at least 1 efficacy event (Table 2 ). Of these, 10 events occurred on apixaban treatment and 15 events occurred on VKA treatment. ... The event rate for the composite primary efficacy outcome in all patients was 20.1 (apixaban 16.4 versus VKA 22.0) per 100 patient-years. ... The Cox proportional hazard model of all events estimated an HR of 0.764 (95% CI, 0.343–1.700; P =0.5080)."
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Results section (Primary Safety Outcome)",
+        "quote": "The event rate for all-cause mortality in all patients was 16.2 (apixaban 14.8 versus VKA 17.6) per 100 patient-years."
+      },
+      {
+        "id": "S1",
+        "doc": "supp",
+        "locus": "Supplemental Material (open access, PMC9875840), Supplemental Table S1 (primary and stratified analysis of the primary safety outcome)",
+        "quote": "Supplemental Table S1: Primary and stratified analysis of the primary safety outcome (all"
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Methods section (Research Hypothesis)",
+        "quote": "The primary goal of this study was to compare the safety of apixaban (2.5 mg BID) with VKA therapy (target range, INR of 2.0 to 3.0). ... An unpublished pharmacokinetic simulation projected that taking 5 mg BID would lead to higher apixaban exposure, and the lower dose of 2.5 mg BID would lead to a slightly lower apixaban exposure compared with individuals without kidney disease. These considerations, in conjunction with the general high rate of ischemic and bleeding events in hemodialysis, led the steering committee in December 2013 to decide to use apixaban (2.5 mg BID) in the study."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Discussion section (Comparison With Other Trials and Studies)",
+        "quote": "RENAL-AF provided pharmacokinetic data from the patients on hemodialysis receiving 2.5 mg BID and 5 mg BID, which shows that the dosage of 2.5 mg BID, as chosen in AXADIA–AFNET 8, was associated with identical plasma levels (steady-state area under the curve, 0 to 12) compared with individuals with normal kidney function receiving 5 mg BID."
+      },
+      {
+        "id": "T1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Results section (Quality of Anticoagulation)",
+        "quote": "The TTR was calculated by the Rosendaal method. ... Of 48 patients randomized to apixaban, 44 adhered to the intake of medication according to protocol; 4 patients missed >20% of the apixaban doses during the therapy. ... The median time in target range (TTR) in patients randomized to VKA was 50.7% (range, 0 to 100%; Table S3 ). Three of the 49 patients randomized to VKA never reached the INR target range (INR, 2 to 3) during the study; 14 of 49 patients achieved a TTR >66% during the study."
+      },
+      {
+        "id": "T2",
+        "doc": "supp",
+        "locus": "Supplemental Material (open access, PMC9875840), Supplemental Table S3 (Quality of oral anticoagulation), p.5",
+        "quote": "Apixaban 0/48 44/48 ... Phenprocomoun 0/49 14/49 0.507 (range: 0-1)"
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Results section",
+        "quote": "Between June 15, 2017, and May 31, 2022, a total of 108 patients were screened in 39 sites throughout Germany. Of these, 97 patients were randomized to treatment with either apixaban (n=48) or VKA (n=49; Figure 1 ). ... The trial was terminated at the planned maximum duration on July 31, 2022."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Methods section (Patients, Study Design, and Randomization)",
+        "quote": "The randomization was stratified by 2 conditions: first, patients with a previous ischemic stroke who met the above criteria were included after >3 months ... Second, randomization was stratified for previous OAC therapy at baseline (anticoagulation-naïve)."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Methods section (Statistics; Sample Size and Power Calculation)",
+        "quote": "H 0 non inferiority : hazard ration (HR) ≥1.25 versus H 1 non inferiority : HR <1.25 ... AXADIA–AFNET 8 was planned to show noninferiority of the primary safety outcome with 80% power with 64 events. ... 108 patients were planned to be recruited. At the study start in June 2017, the sample size calculation originally included 222 patients to reach a sufficient power for the superiority null hypothesis. After a blind review of recruitment and event rates in 2020, and in view of newly published data, 21 the sample size was changed by an amendment"
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Methods section (trial oversight) and Sources of Funding section",
+        "quote": "The responsible sponsor of the trial was Kompetenznetz Vorhofflimmern eV (AFNET [Atrial Fibrillation Network]; www.kompetenznetz-vorhofflimmern.de ), Muenster, Germany. ... AXADIA–AFNET8 was financed by Bristol Myers Squibb (Munich, Germany) and Pfizer (Berlin, Germany). The funders did not influence the design, conduct, or interpretation of the trial."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Discussion section (Strengths and Weaknesses)",
+        "quote": "Careful capture of events and central, blind adjudication of events in a rigorous PROBE design is another strength of the data. ... but the study was stopped after reaching the maximal defined duration, observing 48 of the planned 64 events. Because of failure to reach the calculated number of patients and events, our study missed the predefined noninferiority margin for apixaban to VKA regarding safety in the full analysis set (1-sided P noninferiority =0.1567) ... a total of 177 patients (instead of 64) with a relevant safety event would have been necessary to achieve a CI that would have been able to prove noninferiority."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (open access, PMC9875840; Circulation 2023;147:296–309), Discussion section (Strengths and Weaknesses)",
+        "quote": "The TTR in the VKA arm was lower (50.7%) than the TTR in large ... trials testing anticoagulation in patients not on hemodialysis. This low TTR is a limitation of the trial but also seems to reflect the usual quality of VKA therapy in patients with AF on hemodialysis"
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 2.1 (Recommended Dose in Adult Patients)",
+        "quote": "The recommended dose of ELIQUIS for most patients is 5 mg taken orally twice daily. The recommended dose of ELIQUIS is 2.5 mg twice daily in patients with at least two of the following characteristics: • age greater than or equal to 80 years • body weight less than or equal to 60 kg • serum creatinine greater than or equal to 1.5 mg/dL"
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 8.6 (Renal Impairment)",
+        "quote": "Patients with End-Stage Renal Disease on Dialysis Clinical efficacy and safety studies with ELIQUIS did not enroll patients with end-stage renal disease (ESRD) on dialysis. In patients with ESRD maintained on intermittent hemodialysis, administration of ELIQUIS at the usually recommended dose [see Dosage and Administration (2.1) ] will result in concentrations of apixaban and pharmacodynamic activity similar to those observed in the ARISTOTLE study [see Clinical Pharmacology (12.3) ] . It is not known whether these concentrations will lead to similar stroke reduction and bleeding risk in patients with ESRD on dialysis as was seen in ARISTOTLE."
+      }
+    ]
+  },
+  "canvas": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Median 64 vs 62 years (DOAC vs LMWH); 47% vs 36% were 65 or older.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Female",
+          "value": "55% vs 56%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Race",
+          "value": "Black 12% vs 13%; White 86% vs 85%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Index event",
+          "value": "PE with or without DVT 58% vs 56%; DVT alone 41% vs 41%; found on imaging rather than by symptoms 38% vs 44%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Cancer",
+          "value": "Metastatic disease 70% vs 68%; highly thrombogenic tumor (pancreas, lung, esophagus, ovary) 34% vs 32%; gastrointestinal primary 35% vs 35%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Central venous catheter",
+          "value": "54% vs 57%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Platelets",
+          "value": "Below 100 000/μL in 12% vs 15% (eligibility floor 50 000/μL).",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Performance status",
+          "value": "Patient-reported ECOG 2 or higher in 18% vs 17%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Albumin",
+          "value": "Below 3.5 g/dL in 33% vs 31%.",
+          "src": [
+            "A1"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Outcomes at 6 months (as-treated, cumulative incidence)",
+          "arms": [
+            "DOAC (n=330)",
+            "LMWH (n=308)"
+          ],
+          "unit": "%",
+          "comparisons": [
+            "Difference (2-sided 95% CI, post hoc)"
+          ],
+          "rows": [
+            {
+              "label": "Recurrent nonfatal VTE (primary)",
+              "values": [
+                "6.1",
+                "8.8"
+              ],
+              "effects": [
+                "−2.7 (−6.8 to 1.4); 1-sided 95% CI upper bound 0.7, below the 3% margin"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Death",
+              "values": [
+                "21.5",
+                "18.4"
+              ],
+              "effects": [
+                "3.1 (−3.1 to 9.3)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Restricted mean survival time (180-day truncation), days",
+              "values": [
+                "161",
+                "164"
+              ],
+              "effects": [
+                "−3 (−9 to 4)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding (CTCAE grade 3 or higher)",
+              "values": [
+                "5.2",
+                "5.6"
+              ],
+              "effects": [
+                "−0.4 (−3.9 to 3.1); did not meet the noninferiority criterion"
+              ],
+              "src": [
+                "E1",
+                "E3"
+              ]
+            },
+            {
+              "label": "Clinically relevant nonmajor bleeding (grade 2)",
+              "values": [
+                "5.8",
+                "2.6"
+              ],
+              "effects": [
+                "3.2 (0.1 to 6.3)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Minor bleeding (grade 1)",
+              "values": [
+                "8.0",
+                "11.4"
+              ],
+              "effects": [
+                "−3.5 (−8.1 to 1.1)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Any serious adverse event",
+              "values": [
+                "36.0",
+                "38.7"
+              ],
+              "effects": [
+                "−2.7 (−10.2 to 4.8)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Taking assigned anticoagulant at 6 months",
+              "values": [
+                "70.9",
+                "59.4"
+              ],
+              "effects": [
+                "11.5 (4.1 to 18.8)"
+              ],
+              "src": [
+                "E4"
+              ]
+            }
+          ],
+          "note": "The paper reports cumulative-incidence percentages only and states that absolute numbers of events are not presented. The prespecified intervals are 1-sided; the 2-sided CIs come from post hoc analyses. The clinically relevant nonmajor bleeding 2-sided CI excludes zero (1-sided −100 to 5.8), and the authors report no statistically significant prespecified secondary outcome. 6% (20/338) of patients assigned to LMWH switched to warfarin.",
+          "noteSrc": [
+            "E1",
+            "E4",
+            "P1"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Highly thrombogenic tumors",
+          "value": "Recurrent VTE 9.0% vs 12.2% (difference −3.3%, 95% CI −11.7% to 5.1%).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Central venous catheter",
+          "value": "6.2% vs 9.1% (−2.9%, −8.4% to 2.6%).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Platelets 150/μL or lower (as printed)",
+          "value": "6.9% vs 10.8% (−3.9%, −11.5% to 3.7%).",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Age 65 or older",
+          "value": "3.9% vs 10.9% (−7.0%, −13.6% to −0.4%).",
+          "src": [
+            "S1"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Within 14 days of randomization, physicians chose any DOAC or LMWH and decided doses and interruptions; the LMWH group could also receive fondaparinux. Patients stopping injections could switch to warfarin with INR 2 to 3.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "Drugs used",
+          "text": "DOAC group: apixaban 58.5%, rivaroxaban 37.0%, dabigatran 2.7%, edoxaban 1.8%. LMWH group: enoxaparin 89.9%, fondaparinux 7.5%, dalteparin 2.6%.",
+          "src": [
+            "C1"
+          ]
+        },
+        {
+          "label": "Current U.S. labels",
+          "text": "ELIQUIS for DVT or PE: 10 mg twice daily for 7 days, then 5 mg twice daily. XARELTO: 15 mg twice daily with food for 21 days, then 20 mg once daily with food. The paper does not report the DOAC doses used; dosing was left to treating physicians.",
+          "src": [
+            "L1",
+            "L2",
+            "D1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "811 consented at 67 U.S. Alliance centers, December 2016 to April 2020: 671 randomized (335 DOAC, 336 LMWH) and 140 in a nonrandomized preference cohort. 638 started assigned treatment (330 vs 308) and formed the primary as-treated analysis. Final follow-up November 15, 2020.",
+          "src": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Unblinded pragmatic effectiveness trial; events were reported by treating physicians and centrally reviewed using electronic health records, with recurrent VTE adjudicated without knowledge of assignment.",
+          "src": [
+            "C2",
+            "C3"
+          ]
+        },
+        {
+          "label": "Sample size",
+          "value": "750 planned (assumed 5.0% vs 7.5% recurrence), cut to 670 in May 2020. In April 2020 the DSMB stopped randomization because of COVID-19 and a published apixaban-vs-dalteparin trial. Noninferiority margin 3%, 1-sided α .05.",
+          "src": [
+            "C4"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Patient-Centered Outcomes Research Institute (PCORI) award CER-1503-29805; sponsor Alliance Foundation Trials LLC. PCORI had no role in design, conduct, analysis or the manuscript.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "Open-label; some patients got a different anticoagulant before randomization (up to 30 days after diagnosis).",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Lower adherence with LMWH could have biased results toward noninferiority, and the trial lacked power for superiority.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Asian and Hispanic patients were under-represented; VTE could not be separated from cancer as a cause of death.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The Methods say treating physicians were blinded to group assignment, but the Limitations say participants and physicians were not blinded.",
+          "src": [
+            "C5",
+            "LM1"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Table 1",
+        "quote": "Characteristics | Direct oral anticoagulants (n = 330) | Low-molecular-weight heparin (n = 308) Age, median (IQR), y | 64 (56-70) | 62 (54-68) Aged ≥65 y, No. (%) | 155 (47) | 111 (36) Sex, No. (%) | | Female | 181 (55) | 172 (56) ... Black or African American | 39 (12) | 38 (13) ... White | 277 (86) | 255 (85) ... ≥2 | 58 (18) | 53 (17) Presence of highly thrombogenic tumor, No. (%) f | 113 (34) | 99 (32) Presence of indwelling central venous catheter, No. (%) | 179 (54) | 177 (57) Platelet count, /μL, No. (%) g | | <100 000 | 41 (12) | 47 (15) ... <3.5 | 109 (33) | 96 (31) ... Gastrointestinal | 115 (35) | 107 (35) ... Evidence of any metastatic disease, No. (%) j | 231 (70) | 210 (68) ... PE with or without DVT | 190 (58) | 174 (56) DVT alone | 134 (41) | 127 (41) ... Presentation detected on imaging | 127 (38) | 137 (44) ... f Highly thrombogenic tumors: pancreas, lung, esophagus, and ovarian."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Methods section (Eligibility Criteria)",
+        "quote": "Additional eligibility criteria were a platelet count of 50 000/μL or greater and a creatinine clearance of 15 mL/min/1.75 m 2 or greater within 7 days of enrollment."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Table 2 and footnote a",
+        "quote": "Recurrent nonfatal VTE, % c | 6.1 | 8.8 | −2.7 | −100 to 0.7 | −6.8 to 1.4 Secondary outcomes Death, % | 21.5 | 18.4 | 3.1 | −100 to 8.3 | −3.1 to 9.3 Restricted mean survival time, d d | 161 | 164 | −3 | −8 to 180 | −9 to 4 Bleeding, % | | | | | Major bleeding e | 5.2 | 5.6 | −0.4 | −100 to 2.5 | −3.9 to 3.1 Clinically relevant nonmajor bleeding f | 5.8 | 2.6 | 3.2 | −100 to 5.8 | 0.1 to 6.3 Minor bleeding g | 8.0 | 11.4 | −3.5 | −100 to 0.4 | −8.1 to 1.1 Other prespecified outcomes Adverse events (safety end point), % | | | | | Any serious adverse events h | 36.0 | 38.7 | −2.7 | −100 to 3.6 | −10.2 to 4.8 ... The outcomes are not binary events but possibly censored time-to-event outcomes, and therefore, absolute numbers of events are not presented. ... d A truncation time of 180 days was used for calculation of the restricted mean survival time ... e Major bleeding was defined as grade ≥3 on the National Cancer Institute’s CTCAE version 5.0 ... f Clinically significant nonmajor bleeding was defined as grade 2 on the CTCAE version 5.0. g Minor bleeding was defined as grade 1 on the CTCAE version 5.0."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Results section (Primary Outcome: Recurrent VTE)",
+        "quote": "At the fourth interim analysis on March 25, 2020, the upper bound of the 1-sided 95% RCI was below the noninferiority threshold of 3.0% ... recurrent VTE had occurred in 6.1% of participants treated with a DOAC and 8.8% of participants treated with LMWH (difference, −2.7%; 1-sided 95% CI, −100% to 0.7%), meeting criterion for noninferiority"
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Results section (Bleeding)",
+        "quote": "Major bleeding occurred in 5.2% of the DOAC group and 5.6% of the LMWH group (difference, −0.4%; 1-sided 95% CI, −100% to 2.5%), which did not meet the prespecified criterion for noninferiority"
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Results section (Other Prespecified Outcomes) and Table 3",
+        "quote": "At 6 months, 70.9% and 59.4% of participants assigned to DOACs and LMWH, respectively, were still taking their assigned anticoagulant (difference, 11.5%; 2-sided 95% CI, 4.1%-18.8%). Of those assigned to LMWH, 6% (20/338) transitioned to warfarin therapy."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Results section (Subgroup Analyses)",
+        "quote": "Among participants with highly thrombogenic tumors, the cumulative incidence of recurrent VTE at 6 months was 9.0% for patients in the DOAC group and 12.2% in the LMWH group (difference, −3.3%; 2-sided 95% CI, −11.7% to 5.1%). Among participants with an indwelling central venous catheter, recurrent VTE occurred in 6.2% in the DOAC group and 9.1% in the LMWH group (difference, −2.9%; 2-sided 95% CI, −8.4% to 2.6%). Among patients with a baseline platelet count of 150/μL or lower, recurrent VTE occurred in 6.9% in the DOAC group and 10.8% in the LMWH group (difference, −3.9%; 2-sided 95% CI, −11.5% to 3.7%). Among participants aged 65 years or older, recurrent VTE occurred in 3.9% in the DOAC group and 10.9% in the LMWH group (difference, −7.0%; 2-sided 95% CI, −13.6% to −0.4%)"
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Methods section (Study Intervention and Trial Procedures)",
+        "quote": "Within 14 days of randomization, physicians selected and prescribed any DOACs or LMWH based on availability, formulary preference, insurance coverage, drug metabolism, or drug-drug interactions. ... The LMWH group could receive either LMWH or fondaparinux. Decisions about drug doses and temporary discontinuation of anticoagulation were made by the treating physicians ( Supplement 1 ). Participants randomized to LMWH who opted to discontinue treatment due to dissatisfaction with injections were offered warfarin therapy titrated to attain an international normalized ratio of 2 to 3."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Results section (Trial Participants)",
+        "quote": "Between December 2016 and April 2020, 811 patients provided written informed consent, including 671 for randomization and 140 for the preference cohort. All participants completed 6-month follow-up. Final follow-up occurred on November 15, 2020. Among the 671 randomized participants, 638 (95.1%) received at least 1 dose of study medication and were included in the primary analysis. Of 335 who were randomized to a DOAC, 330 (98.5%) had at least 1 dose of study drug, and of 336 randomized to LMWH, 308 (91.7%) had at least 1 dose of study drug ( Figure 1 ). Of those randomized to a DOAC, 58.5% received apixaban, 37.0% rivaroxaban, 2.7% dabigatran, and 1.8% edoxaban. Of those randomized to LMWH, 89.9% received enoxaparin, 7.5% fondaparinux, and 2.6% dalteparin."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Methods section (Trial Design; Trial Oversight)",
+        "quote": "conducted at 67 US member centers of the Alliance for Clinical Trials in Oncology research network. ... This unblinded pragmatic effectiveness study included a randomized cohort and a preference cohort. ... Treating physicians reported VTE events, bleeding, deaths, and serious adverse events prospectively. These events were centrally reviewed and adjudicated using electronic health records."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Methods section (Primary Outcome)",
+        "quote": "Data on recurrent VTE were ascertained by treating clinicians based on imaging studies revealing a new thrombus and adjudicated by investigators without knowledge of assigned treatment."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Methods section (Sample Size Calculation)",
+        "quote": "The original power calculation determined that 750 patients were needed for the primary outcome population to provide 93% power for noninferiority and 80% for superiority testing, at a 1-sided α = .05, assuming that the recurrent VTE event rates at 6 months for DOACs and LMWH were 5.0% and 7.5%, respectively. The COVID-19 pandemic impaired enrollment and the protocol was amended in May 2020 to reduce the sample size from 750 to 670 ... In April 2020, the data and safety monitoring board made the decision to stop randomization due to the COVID-19 pandemic and because a clinical trial was published demonstrating noninferiority for apixaban compared with dalteparin ... The prespecified noninferiority margin was 3% for the cumulative event rate at 6 months"
+      },
+      {
+        "id": "C5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Methods section (Randomization)",
+        "quote": "Treating physicians were blinded to group assignment."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Article Information section (Funding/Support; Role of the Funder/Sponsor)",
+        "quote": "Funding/Support: The trial was sponsored by Alliance Foundation Trials LLC and supported by a grant from the Patient-Centered Outcomes Research Institute (PCORI) (award CER-1503-29805). Role of the Funder/Sponsor: PCORI, the study funder, had no role in the design and conduct of the study; collection, management, analysis, and interpretation of the data; preparation, review, or approval of the manuscript; or decision to submit the manuscript for publication."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Discussion section (Limitations)",
+        "quote": "First, participants and physicians were not blinded to treatment assignment. Second, because participants were randomized within 30 days of a new VTE diagnosis, some were treated with different therapy before randomization. Third, in patients with advanced-stage cancer, it was not possible to distinguish VTE from cancer as the cause of death. Fourth, people of Asian race or Hispanic ethnicity were not well represented ... Sixth, lower adherence rates with LMWH could have biased results toward noninferiority of DOAC therapy. Seventh, the study lacked statistical power for superiority testing."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Highlights (Dosage and Administration, 2.1)",
+        "quote": "Treatment of DVT and PE: • The recommended dose is 10 mg taken orally twice daily for 7 days, followed by 5 mg taken orally twice daily. (2.1)"
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "XARELTO label (DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, v65, effective 2026-09-10), Highlights (Dosage and Administration, 2.1)",
+        "quote": "Treatment of DVT and/or PE : 15 mg orally twice daily with food for the first 21 days followed by 20 mg orally once daily with food for the remaining treatment ( 2.1 )"
+      },
+      {
+        "id": "P1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10265290; JAMA 2023;329(22):1924-1933), Methods section (Post Hoc Analyses)",
+        "quote": "In post hoc analyses, analyses for the primary outcome, deaths, major bleeding, and minor bleeding were repeated calculating a 2-sided 95% CI for each outcome."
+      }
+    ]
+  },
+  "alone-af": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 63 vs 65 years (discontinue vs continue).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Women",
+          "value": "23.0% vs 26.7% (24.9% overall).",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "AF type",
+          "value": "Paroxysmal 66.2% vs 69.0%; persistent 33.8% vs 31.0%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Time since ablation",
+          "value": "Median 2.5 vs 2.3 years; overall mean 3.6 years.",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Stroke risk",
+          "value": "Mean CHA2DS2-VASc 2.1 overall: below 2 in 29.4%, 2 in 40.1%, 3 in 19.8%, 4 or higher in 10.7%.",
+          "src": [
+            "A2"
+          ]
+        },
+        {
+          "label": "Bleeding risk",
+          "value": "Mean HAS-BLED 1.8.",
+          "src": [
+            "A2"
+          ]
+        },
+        {
+          "label": "Comorbidities",
+          "value": "Hypertension 70.3% vs 68.8%; diabetes 16.3% vs 21.3%; heart failure 15.8% vs 14.7%; prior stroke or TIA 5.5% vs 5.7%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Renal function",
+          "value": "Mean CrCl 85.9 vs 85.4 mL/min (Cockcroft-Gault).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Ablation",
+          "value": "Radiofrequency 87.4% vs 85.2% (otherwise cryoballoon); pulmonary vein isolation in all.",
+          "src": [
+            "A3"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Outcomes at 2 years (intention-to-treat)",
+          "arms": [
+            "Discontinue OAC (n=417)",
+            "Continue DOAC (n=423)"
+          ],
+          "unit": "no. of patients (Kaplan-Meier %)",
+          "comparisons": [
+            "Absolute difference, percentage points (95% CI)"
+          ],
+          "rows": [
+            {
+              "label": "Stroke, systemic embolism or major bleeding (primary)",
+              "values": [
+                "1 (0.3)",
+                "8 (2.2)"
+              ],
+              "effects": [
+                "−1.9 (−3.5 to −0.3); log-rank P=.02"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Stroke",
+              "values": [
+                "1 (0.3)",
+                "5 (1.4)"
+              ],
+              "effects": [
+                "−1.1 (−2.4 to 0.3)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Ischemic stroke",
+              "values": [
+                "1 (0.3)",
+                "3 (0.8)"
+              ],
+              "effects": [
+                "−0.5 (−1.6 to 0.6)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Hemorrhagic stroke",
+              "values": [
+                "0",
+                "2 (0.6)"
+              ],
+              "effects": [
+                "−0.6 (−1.3 to 0.2)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Systemic embolism",
+              "values": [
+                "0",
+                "0"
+              ],
+              "effects": [
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding",
+              "values": [
+                "0",
+                "5 (1.4)"
+              ],
+              "effects": [
+                "−1.4 (−2.6 to −0.2)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Intracranial bleeding",
+              "values": [
+                "0",
+                "2 (0.6)"
+              ],
+              "effects": [
+                "−0.6 (−1.3 to 0.2)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Transient ischemic attack",
+              "values": [
+                "2 (0.6)",
+                "0"
+              ],
+              "effects": [
+                "0.6 (−0.2 to 1.3)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Clinically relevant nonmajor bleeding",
+              "values": [
+                "5 (1.4)",
+                "7 (1.9)"
+              ],
+              "effects": [
+                "−0.5 (−2.4 to 1.4)"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Hospitalization for any cause",
+              "values": [
+                "30 (8.3)",
+                "38 (10.0)"
+              ],
+              "effects": [
+                "−1.7 (−5.8 to 2.5)"
+              ],
+              "src": [
+                "E1"
+              ]
+            }
+          ],
+          "note": "No deaths or myocardial infarctions occurred in either group. Percentages are Kaplan-Meier estimates, and secondary-outcome CIs were not adjusted for multiplicity. Per-protocol (790 patients): primary outcome 0.3% vs 2.3%, difference −2.0 (−3.7 to −0.3).",
+          "noteSrc": [
+            "E1",
+            "E3",
+            "S1"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Across prespecified subgroups",
+          "value": "The paper reports a consistent effect across all subgroups; the forest plot is in eFigure 2 of Supplement 2, which was not available for this review.",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Sensitivity analysis adjusted for age and sex",
+          "value": "The paper prints a difference of −2.2 percentage points (95% CI −25.5 to 0) and calls it significant; an interval that reaches 0, with a lower limit of −25.5, does not fit that statement and cannot be checked here. The primary analysis is −1.9 (−3.5 to −0.3).",
+          "src": [
+            "S1",
+            "E2"
+          ]
+        },
+        {
+          "label": "Higher stroke risk",
+          "value": "The authors state that among patients with CHA2DS2-VASc 4 or higher (90 patients, 10.7%), stopping anticoagulation was not associated with more stroke or more primary events; no numbers are given in the main text, and their limitations say high-risk patients may have been too few to detect harm from stopping.",
+          "src": [
+            "S2",
+            "A2",
+            "LM1"
+          ]
+        }
+      ],
+      "nnt": [
+        {
+          "label": "Primary composite (paper-reported)",
+          "value": "53 patients (95% CI 29 to 333) stopping rather than continuing OAC to prevent one primary event at 2 years, as reported by the authors.",
+          "src": [
+            "E2",
+            "N1"
+          ]
+        },
+        {
+          "label": "From Table 2, major bleeding avoided (secondary outcome)",
+          "value": "About 71 patients stopping OAC per major bleed avoided over 2 years, derived here from the Kaplan-Meier difference of 1.4 percentage points (95% CI 0.2 to 2.6, about 38 to 500); not reported by the paper. Based on 0 vs 5 events; secondary-outcome CIs were not adjusted for multiplicity.",
+          "src": [
+            "N2",
+            "E1"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial (continue group)",
+          "text": "Apixaban 5 mg twice daily (2.5 mg if at least 2 of: age 80 or older, weight 60 kg or less, creatinine 1.5 mg/dL or higher) or rivaroxaban 20 mg once daily (15 mg if CrCl 15 to 50 mL/min).",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "As prescribed",
+          "text": "Apixaban 5 mg in 330 (78.0%); rivaroxaban 15 mg in 37 (8.7%) and 20 mg in 31 (7.3%). Reduced doses in 61 (14.4%), of whom only 14 (23.0%) met reduction criteria. 12 (2.9%) of the discontinue group stayed on OAC.",
+          "src": [
+            "D2"
+          ]
+        },
+        {
+          "label": "Current U.S. labels",
+          "text": "ELIQUIS AF dosing is 5 mg twice daily, or 2.5 mg twice daily with at least two of age 80 or older, weight 60 kg or less, serum creatinine 1.5 mg/dL or higher (same as the trial). XARELTO AF dosing is 20 mg once daily with the evening meal for CrCl above 50 mL/min and 15 mg once daily for CrCl 50 or below.",
+          "src": [
+            "L1",
+            "L2"
+          ]
+        },
+        {
+          "label": "Antiplatelets",
+          "text": "Discouraged but allowed for indications such as PCI or ACS; used by 8.6% of the discontinue group vs 5.0% of the continue group.",
+          "src": [
+            "D1",
+            "D2"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Enrollment",
+          "value": "840 randomized (417 discontinue, 423 continue) at 18 South Korean hospitals, July 28, 2020 to March 9, 2023; final follow-up June 4, 2025.",
+          "src": [
+            "A2",
+            "E2"
+          ]
+        },
+        {
+          "label": "Eligibility",
+          "value": "Ages 19 to 80, CHA2DS2-VASc at least 1 (men) or 2 (women), and no atrial arrhythmia recurrence for at least 1 year after ablation, checked with at least 2 Holter sessions of 24 to 72 hours.",
+          "src": [
+            "C1"
+          ]
+        },
+        {
+          "label": "Design",
+          "value": "Investigator-initiated, open-label superiority trial; events adjudicated by a committee blinded to allocation.",
+          "src": [
+            "C2"
+          ]
+        },
+        {
+          "label": "Follow-up and recurrence",
+          "value": "2-year follow-up completed in 86.8% vs 90.5%. Atrial arrhythmia recurred in 9.6% vs 8.7%, median 12 months after randomization.",
+          "src": [
+            "D2"
+          ]
+        },
+        {
+          "label": "Sample size",
+          "value": "840 for 80% power (2-sided α .05), assuming 2-year primary rates of 9.2% with continuation and 4.2% with discontinuation.",
+          "src": [
+            "C3"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Korean Health Technology R&D Project grants HC19C0130 and RS-2023-00265440 (Ministry of Health and Welfare) and Samjin Pharmaceutical; funders had no role in design, conduct, analysis or the manuscript.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "Open-label design, with risk of reporting and ascertainment bias reduced by independent adjudication.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Far fewer events than planned (2.2% vs 9.2% assumed with continued OAC), and few high-risk patients, which limits the ability to detect harm from stopping.",
+          "src": [
+            "LM1",
+            "C3",
+            "E1"
+          ]
+        },
+        {
+          "text": "The net composite is dominated by bleeding, which the authors say may favor stopping; the ischemic stroke difference was not significant (0.3% vs 0.8%; 95% CI −1.6 to 0.6), which does not show equivalence.",
+          "src": [
+            "LM1",
+            "E1"
+          ]
+        },
+        {
+          "text": "Mostly East Asian patients and few women; Holter every 6 months may have missed some recurrences.",
+          "src": [
+            "LM1",
+            "S2"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Table 1",
+        "quote": "Discontinued (n = 417) | Continued (n = 423) Age, mean (SD), y | 63 (8) | 65 (8) ... Female | 96 (23.0) | 113 (26.7) Type of atrial fibrillation, No. (%) a | | Paroxysmal | 276 (66.2) | 292 (69.0) Persistent | 141 (33.8) | 131 (31.0) Time from catheter ablation for atrial fibrillation to randomization, median (IQR), y | 2.5 (1.4-5.2) | 2.3 (1.2-4.5) Medical history, No. (%) a | | Hypertension | 293 (70.3) | 291 (68.8) Dyslipidemia | 102 (24.5) | 125 (29.6) Diabetes | 68 (16.3) | 90 (21.3) Heart failure | 66 (15.8) | 62 (14.7) Stroke or transient ischemic attack | 23 (5.5) | 24 (5.7) ... Creatinine clearance, mean (SD), mL/min e | 85.9 (13.1) | 85.4 (14.1) ... e Assessed using the Cockcroft-Gault formula."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Results section",
+        "quote": "Between July 28, 2020, and March 9, 2023, 840 patients were randomized at 18 hospitals in South Korea ( Figure 1 ); the mean age was 64 years (SD, 8 years), 209 (24.9%) were women, and 568 (67.6%) had paroxysmal AF. The date of final follow-up was June 4, 2025. ... The mean duration between catheter alation for AF and randomization was 3.6 years (SD, 3 years). The mean CHA 2 DS 2 -VASc score was 2.1 (SD, 1.0) and the mean HAS-BLED score was 1.8 (SD, 1.1). Among the 840 patients, 247 (29.4%) had a CHA 2 DS 2 -VASc score that was less than 2, 337 (40.1%) had a score of 2, 166 (19.8%) had a score of 3, and 90 (10.7%) had a score of 4 or greater"
+      },
+      {
+        "id": "A3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Results section (after Table 1)",
+        "quote": "Radiofrequency ablation was performed in 360 of 412 patients (87.4%) in the no oral anticoagulant group vs 352 of 413 patients (85.2%) in the oral anticoagulant group ... The remaining patients underwent cryoballoon ablation (eTable 3 in Supplement 2 ). Pulmonary vein isolation was performed in all cases."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Table 2 and footnotes",
+        "quote": "Discontinued (n = 417) | Continued (n = 423) Primary outcome Composite of stroke, systemic embolism, and major bleeding | 1 (0.3) | 8 (2.2) | −1.9 (−3.5 to −0.3) b Secondary outcomes: elements of the primary outcome c Stroke | 1 (0.3) | 5 (1.4) | −1.1 (−2.4 to 0.3) Ischemic | 1 (0.3) | 3 (0.8) | −0.5 (−1.6 to 0.6) Hemorrhagic | 0 | 2 (0.6) | −0.6 (−1.3 to 0.2) Systemic embolism | 0 | 0 | Major bleeding | 0 | 5 (1.4) | −1.4 (−2.6 to −0.2) Intracranial | 0 | 2 (0.6) | −0.6 (−1.3 to 0.2) ... Transient ischemic attack | 2 (0.6) | 0 | 0.6 (−0.2 to 1.3) Myocardial infarction | 0 | 0 | Clinically relevant nonmajor bleeding | 5 (1.4) | 7 (1.9) | −0.5 (−2.4 to 1.4) All-cause mortality | 0 | 0 | Hospitalization due to any causes | 30 (8.3) | 38 (10.0) | −1.7 (−5.8 to 2.5) a The percentages were calculated with the use of a Kaplan-Meier survival analysis ... c For all of the secondary outcomes, the 95% CIs were not adjusted for multiple comparisons"
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Results section (Primary Outcome and Secondary Outcomes)",
+        "quote": "At 2 years, the primary outcome occurred in 1 of 417 patients (0.3%) in the no oral anticoagulant group vs 8 of 423 patients (2.2%) in the oral anticoagulant group (absolute difference, –1.9 percentage points [95% CI, –3.5 to –0.3]; log-rank P = .02; Table 2 and Figure 2 A). To prevent 1 primary outcome event at 2 years, the number needed to treat for discontinuing oral anticoagulant vs continuing anticoagulant therapy was 53 patients (95% CI, 29 to 333 patients)."
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Results section (Primary Outcome and Secondary Outcomes)",
+        "quote": "There were no reported cases of all-cause mortality or myocardial infarction in either group."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Results section (Sensitivity and Subgroup Analyses; Treatments and Follow-Up)",
+        "quote": "The per-protocol population analysis included 790 patients ... For the primary outcome, the estimates at 2 years were 0.3% in the no oral anticoagulant group vs 2.3% in the oral anticoagulant group (absolute difference, −2.0 percentage points [95% CI, −3.7 to −0.3]; Figure 3 ). The treatment effect of oral anticoagulant discontinuation on the primary outcome appeared consistent across all subgroups (eFigure 2 in Supplement 2 ). After adjustment for age and sex, the difference in the cumulative incidence of the primary outcome remained significant (absolute difference, –2.2 percentage points [95% CI, –25.5 to 0])."
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Discussion section",
+        "quote": "Notably, even among high-risk patients (CHA 2 DS 2 -VASc score ≥4) in the current study, discontinuing anticoagulation was not associated with an increased stroke risk or an increased risk for the primary composite outcome. ... In this study, 1- to 3-day Holter monitoring every 6 months, which was supplemented by symptom-driven assessments, identified AF recurrence in approximately 10% of participants ... Although the monitoring strategy used in this trial may have underestimated AF recurrence rates relative to continuous monitoring or longer-term ambulatory ECG monitoring"
+      },
+      {
+        "id": "N1",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 2 (Main, PMC12400166)",
+        "quote": "Composite of stroke, systemic embolism, and major bleeding | 1 (0.3) | 8 (2.2) | −1.9 (−3.5 to −0.3) b",
+        "arithmetic": "100/1.9 = 52.6 (reported as 53). Kaplan-Meier 2-year difference; a crude count-based calculation (8/423 = 1.89%, 1/417 = 0.24%, difference 1.65 points) would give 100/1.65 = 60.6."
+      },
+      {
+        "id": "N2",
+        "doc": "arithmetic",
+        "locus": "Derived from Table 2 (Main, PMC12400166)",
+        "quote": "Major bleeding | 0 | 5 (1.4) | −1.4 (−2.6 to −0.2)",
+        "arithmetic": "100/1.4 = 71.4 (about 71). Kaplan-Meier 2-year difference from Table 2; not reported by the paper. From the 95% CI −2.6 to −0.2: 100/2.6 = 38.5 and 100/0.2 = 500. A crude count-based figure (5/423 = 1.18%, 0/417 = 0%) would give 100/1.18 = 84.6."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Methods section (Randomization and Study Procedures)",
+        "quote": "they received either 5 mg of apixaban twice daily or 20 mg of rivaroxaban once daily. The dose of apixaban was reduced to 2.5 mg twice daily in patients meeting at least 2 of the following criteria: (1) age of 80 years or older, (2) body weight of 60 kg or less, and (3) serum creatinine level of 1.5 mg/dL or greater ... The dose of rivaroxaban was reduced to 15 mg once daily in patients with a creatinine clearance of 15 to 50 mL/min. ... Antiplatelet therapy was generally discouraged but allowed in both groups when clinically indicated (such as in patients with percutaneous coronary intervention or acute coronary syndrome)."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Results section (Treatments and Follow-Up)",
+        "quote": "Of the 417 patients in the no oral anticoagulant group, 12 (2.9%) continued to receive oral anticoagulant therapy vs all 423 patients (100%) in the oral anticoagulant group. Of the 423 patients in the oral anticoagulant therapy group, 330 (78.0%) were prescribed 5 mg of apixaban (most common dose), 37 (8.7%) were prescribed 15 mg of rivaroxaban, and 31 (7.3%) were prescribed 20 mg of rivaroxaban. Of the 423 patients in the oral anticoagulant group, regular doses were prescribed for 362 (85.6%) and reduced doses were prescribed for 61 (14.4%). Of these 61 patients who received reduced doses of oral anticoagulant therapy, 14 (23.0%) met the criteria for dose reduction. Antiplatelet therapy was used in 36 of 417 patients (8.6%) in the no oral anticoagulant group vs 21 of 423 patients (5.0%) in the oral anticoagulant group. At 2 years, follow-up was completed in 362 of 417 patients (86.8%) in the no oral anticoagulant group vs 383 of 423 patients (90.5%) in the oral anticoagulant group. Atrial arrhythmia recurred in 40 patients (9.6%) in the no oral anticoagulant group vs 37 patients (8.7%) in the oral anticoagulant group; the median time to recurrence after randomization was 12 months"
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Methods section (Study Population)",
+        "quote": "Patients aged 19 to 80 years with a history of AF who had undergone AF catheter ablation were eligible for inclusion. Enrollment was limited to individuals at intermediate or high risk of thromboembolism (defined as a CHA 2 DS 2 -VASc score of ≥1 for men or ≥2 for women) who remained free from atrial arrhythmia recurrence for at least 1 year after ablation. ... which was assessed after the ablation using at least 2 sessions of 24- to 72-hour Holter monitoring"
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Methods section (Study Design; Outcomes)",
+        "quote": "This investigator-initiated, open-label, multicenter, superiority randomized clinical trial was conducted across 18 centers in South Korea. ... Adjudication of the outcomes was performed by an independent clinical event adjudication committee that remained blinded to treatment allocation"
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Methods section (Sample Size Calculation)",
+        "quote": "Assuming a dropout rate of 7%, and targeting 80% power with a 2-sided α level of .05, the total sample size required was calculated to be 840 patients with 420 patients allocated to each group. The expected 2-year incidence rate for the primary outcome in the discontinue oral anticoagulant group was projected at 4.2% ... The expected 2-year incidence rate for the primary outcome in the continue oral anticoagulant therapy group was estimated at 9.2%"
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Article Information section (Funding/Support; Role of the Funder/Sponsor)",
+        "quote": "Funding/Support: This research was supported by grants HC19C0130 and RS-2023-00265440 from the Korean Health Technology Research and Development Project through the Korean Health Industry Development Institute funded by the South Korean Ministry of Health and Welfare and with funding from Samjin Pharmaceutical Co Ltd. Role of the Funder/Sponsor: The funders/sponsors had no role in the design and conduct of the study"
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12400166; JAMA 2025;334(14):1246-1254), Discussion section (Limitations)",
+        "quote": "First, the open-label design carries an inherent risk of reporting and ascertainment bias; however, we minimized this bias by having an independent adjudication committee evaluate all events. Second, although the associations between discontinuation of anticoagulant therapy and improved net clinical outcomes were consistently observed in the subgroup analyses, the overall number of events was lower than anticipated, and the proportion of patients at high stroke risk may have been relatively small to detect a potential disadvantage of stopping anticoagulation. Third, the primary outcome was a composite of stroke, systemic embolism, and major bleeding. Given the higher frequency of bleeding compared with ischemic events, the use of a net clinical outcome may have biased the results in favor of discontinuing oral anticoagulant therapy. Fourth, because the study population consisted predominantly of East Asian patients, who have been considered at higher bleeding risk, 30 and included relatively few women"
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 2.1 (Recommended Dose in Adult Patients)",
+        "quote": "The recommended dose of ELIQUIS for most patients is 5 mg taken orally twice daily. The recommended dose of ELIQUIS is 2.5 mg twice daily in patients with at least two of the following characteristics: • age greater than or equal to 80 years • body weight less than or equal to 60 kg • serum creatinine greater than or equal to 1.5 mg/dL"
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "XARELTO label (DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, v65, effective 2026-09-10), Section 2.1 (Table 1, Recommended Dosage in Adults)",
+        "quote": "Reduction in Risk of Stroke in Nonvalvular Atrial Fibrillation CrCl >50 mL/min 20 mg once daily Take with evening meal CrCl ≤50 mL/min ... 15 mg once daily Take with evening meal"
+      }
+    ]
+  },
+  "arcadia": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 67.8 vs 68.2 years (apixaban vs aspirin); overall mean 68.0 (SD 11.0) years.",
+          "src": [
+            "B1",
+            "B2"
+          ]
+        },
+        {
+          "label": "Women",
+          "value": "272 (53.7%) vs 279 (54.9%).",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Comorbidities",
+          "value": "Hypertension 78.1% vs 76.4%; diabetes 30.8% vs 31.3%; prior stroke or TIA 19.1% vs 19.7%.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "CHA2DS2-VASc",
+          "value": "Mean 4.7 (SD 1.3) in both groups.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Index stroke",
+          "value": "Median 48 vs 53 days from index stroke to randomization (overall median 50 days); median NIH Stroke Scale score 1 (IQR 0-3) in both groups.",
+          "src": [
+            "B1",
+            "C2"
+          ]
+        },
+        {
+          "label": "NT-proBNP",
+          "value": "Median 288 vs 318 pg/mL; 61.1% of patients qualified by the NT-proBNP criterion.",
+          "src": [
+            "B1",
+            "C2"
+          ]
+        },
+        {
+          "label": "P-wave terminal force (V1)",
+          "value": "Mean 4716 vs 4766 μV × ms; 53.4% of patients qualified by the ECG criterion.",
+          "src": [
+            "B1",
+            "C2"
+          ]
+        },
+        {
+          "label": "Left atrial diameter index",
+          "value": "Mean 1.9 cm/m2 in both groups; the criterion was 3 cm/m2 or greater, and few patients met it.",
+          "src": [
+            "B1",
+            "C3",
+            "LM2"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Efficacy outcomes (all randomized participants)",
+          "arms": [
+            "Apixaban (n = 507)",
+            "Aspirin (n = 508)"
+          ],
+          "unit": "events (annualized rate, %); person-years 913 vs 910 for the primary outcome",
+          "comparisons": [
+            "Difference, annualized % (95% CI)",
+            "Hazard ratio (95% CI)"
+          ],
+          "rows": [
+            {
+              "label": "Recurrent stroke of any type (primary)",
+              "values": [
+                "40 (4.4)",
+                "40 (4.4)"
+              ],
+              "effects": [
+                "0 (−1.9 to 1.9)",
+                "1.00 (0.64 to 1.55); log-rank P = .99"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Recurrent ischemic stroke or systemic embolism (secondary)",
+              "values": [
+                "37 (4.1)",
+                "40 (4.4)"
+              ],
+              "effects": [
+                "−0.4 (−2.2 to 1.5)",
+                "0.92 (0.59 to 1.44)"
+              ],
+              "src": [
+                "E1",
+                "E3"
+              ]
+            },
+            {
+              "label": "Recurrent stroke or death from any cause (secondary)",
+              "values": [
+                "67 (7.3)",
+                "62 (6.8)"
+              ],
+              "effects": [
+                "0.5 (−1.9 to 3.0)",
+                "1.08 (0.76 to 1.52)"
+              ],
+              "src": [
+                "E1",
+                "E3"
+              ]
+            }
+          ],
+          "note": "The paper says secondary analyses are to be interpreted as exploratory or hypothesis-generating. The primary result was unchanged after adjustment for regional coordinating center (HR 1.00; 95% CI 0.64-1.55) and in a prespecified competing-risk analysis (HR 0.99; 95% CI 0.64-1.54). No number needed to treat is given here because the difference in the primary outcome was not statistically significant.",
+          "noteSrc": [
+            "E3",
+            "X1"
+          ]
+        },
+        {
+          "title": "Safety outcomes (on-treatment population)",
+          "arms": [
+            "Apixaban",
+            "Aspirin"
+          ],
+          "unit": "events (annualized rate, %)",
+          "comparisons": [
+            "Difference, annualized % (95% CI)",
+            "Hazard ratio (95% CI)"
+          ],
+          "rows": [
+            {
+              "label": "Symptomatic intracranial hemorrhage (primary safety)",
+              "values": [
+                "0 (0)",
+                "7 (1.1)"
+              ],
+              "effects": [
+                "−1.1 (−1.8 to −0.3)",
+                "Not reported"
+              ],
+              "src": [
+                "S1",
+                "S2"
+              ]
+            },
+            {
+              "label": "Major hemorrhage other than intracranial hemorrhage (primary safety)",
+              "values": [
+                "5 (0.7)",
+                "5 (0.8)"
+              ],
+              "effects": [
+                "−0.0 (−0.9 to 0.9)",
+                "1.02 (0.29 to 3.52)"
+              ],
+              "src": [
+                "S1",
+                "S2"
+              ]
+            },
+            {
+              "label": "All-cause mortality (secondary safety)",
+              "values": [
+                "12 (1.8)",
+                "8 (1.2)"
+              ],
+              "effects": [
+                "0.6 (−0.7 to 1.9)",
+                "1.53 (0.63 to 3.75)"
+              ],
+              "src": [
+                "S1",
+                "S2"
+              ]
+            }
+          ],
+          "note": "Safety analyses included participants who received at least 1 dose of study drug and counted only outcomes within 30 days after permanent discontinuation. No hazard ratio is printed for intracranial hemorrhage. The Discussion calls the intracranial hemorrhage risk significantly lower with apixaban, but also notes that, given the small number of events (7 in total), the reduction may reflect a chance finding. This is a safety result, not evidence that apixaban prevents hemorrhage.",
+          "noteSrc": [
+            "S3",
+            "S4",
+            "DI1"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Prespecified subgroups",
+          "value": "No significant heterogeneity across 7 prespecified subgroup categories (age, sex, race or ethnicity, weight, and each biomarker above vs below its median). No interaction was significant at the Bonferroni-corrected threshold of .007; P values for interaction with biomarkers as continuous variables were .68 (NT-proBNP), .35 (P-wave terminal force) and .11 (left atrial diameter index). Figure 3 is an image without extractable numbers.",
+          "src": [
+            "X1",
+            "SG1"
+          ]
+        },
+        {
+          "label": "Atrial fibrillation after randomization",
+          "value": "Atrial fibrillation was diagnosed in 149 patients (14.7%), a median 30 weeks after randomization. Censoring at that diagnosis (prespecified): HR 1.05 (95% CI 0.66-1.65). In only those 149 patients (post hoc): annualized 1.8% vs 2.2%, HR 0.84 (95% CI 0.19-3.74); not statistically significant.",
+          "src": [
+            "SG2"
+          ]
+        },
+        {
+          "label": "Post hoc biomarker subgroups",
+          "value": "P-wave terminal force criterion: annualized 2.6% vs 4.2%, HR 0.61 (95% CI 0.30-1.22). NT-proBNP criterion: 5.9% vs 4.6%, HR 1.29 (95% CI 0.77-2.18). Neither difference was statistically significant. Too few patients met the left atrial diameter criterion for a comparison.",
+          "src": [
+            "SG3"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "Apixaban 5 mg twice daily unless standard criteria for reduction to 2.5 mg twice daily were met, plus aspirin placebo once daily; aspirin 81 mg once daily plus apixaban placebo twice daily. The paper does not list the dose-reduction criteria or how many received 2.5 mg. Randomization was generally allowed from poststroke day 3, but not before day 14 with NIH Stroke Scale score 11 or greater, hemorrhagic transformation, or uncontrolled hypertension.",
+          "src": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "label": "Atrial fibrillation after randomization",
+          "text": "Participants diagnosed with atrial fibrillation after randomization crossed over to open-label anticoagulant therapy at the discretion of their treating physicians, but were analyzed in their randomized groups.",
+          "src": [
+            "D1",
+            "X1"
+          ]
+        },
+        {
+          "label": "Current U.S. label (apixaban)",
+          "text": "The ELIQUIS label lists stroke-prevention use in nonvalvular atrial fibrillation: 5 mg twice daily for most patients, or 2.5 mg twice daily with at least two of age 80 years or older, weight 60 kg or less, and serum creatinine 1.5 mg/dL or higher. The label lists no indication for cryptogenic stroke without atrial fibrillation.",
+          "src": [
+            "L1",
+            "L2"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Screening",
+          "value": "3745 patients with cryptogenic stroke consented to screening; 1548 (41.3%) met at least 1 atrial cardiopathy criterion; 1015 were randomized. One patient was incorrectly randomized despite not meeting the biomarker criteria.",
+          "src": [
+            "C1",
+            "C4"
+          ]
+        },
+        {
+          "label": "Atrial cardiopathy criteria",
+          "value": "At least 1 of: P-wave terminal force in lead V1 greater than 5000 μV × ms, serum NT-proBNP greater than 250 pg/mL, or left atrial diameter index of 3 cm/m2 or greater. Thresholds were chosen from observational associations with a 2-fold higher stroke risk.",
+          "src": [
+            "C3"
+          ]
+        },
+        {
+          "label": "Futility stop",
+          "value": "At the planned interim analysis after 75 primary events, HR 1.03 (95% CI 0.65-1.61) fell within the futility boundaries (HR >0.914 and <1.095); conditional power was 19%. With 80 events the HR was 1.00 (95% CI 0.64-1.55), again within updated boundaries (>0.923 and <1.084); projected conditional power at 150 events was 17%. Enrollment stopped at 1015 of the target 1100.",
+          "src": [
+            "C5",
+            "C6"
+          ]
+        },
+        {
+          "label": "Follow-up and withdrawals",
+          "value": "Mean follow-up 1.8 years; 87.5% completed the full duration of follow-up. After randomization, 97 patients (9.6%) withdrew consent, 5 (0.5%) had participation terminated for other reasons, and 25 (2.5%) were lost to follow-up. Permanent drug discontinuation for nonprotocol reasons was 24.5% vs 25.1% per year.",
+          "src": [
+            "C7",
+            "C1",
+            "C8"
+          ]
+        },
+        {
+          "label": "Adjudication",
+          "value": "All primary and secondary end points except major hemorrhage were adjudicated by 2 neurologists blinded to assignment. Major hemorrhage was determined by sites using a standard definition.",
+          "src": [
+            "C9"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "The authors note that participants withdrew at a higher-than-expected rate during the COVID-19 pandemic; they judge that nonrandom withdrawal is unlikely to explain the null result.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The authors note that rates of atrial fibrillation diagnosis after randomization were higher than projected, but that the pooled event rate was in line with the original assumption.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Few patients met the criterion of severe left atrial enlargement, and the authors say the benefit of anticoagulation in such patients remains unknown.",
+          "src": [
+            "LM2"
+          ]
+        },
+        {
+          "text": "Other atrial cardiopathy markers, such as left atrial volume, fibrosis or strain, were not used for patient selection.",
+          "src": [
+            "DI2"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "The NIH funded the trial; the BMS-Pfizer Alliance provided in-kind study drug; Roche Diagnostics provided ancillary funding for NT-proBNP laboratory supplies. The funders had no role in design, conduct, analysis or interpretation.",
+        "src": [
+          "F1",
+          "F2"
+        ]
+      }
+    },
+    "sourceNotes": [
+      {
+        "id": "B1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Table 1 (Baseline Characteristics)",
+        "quote": "Age, mean (SD), y | 67.8 (10.8) | 68.2 (11.0) ... Female | 272 (53.7) | 279 (54.9) ... Hypertension | 396 (78.1) | 388 (76.4) ... Diabetes | 156 (30.8) | 159 (31.3) ... Prior stroke or TIA | 97 (19.1) | 100 (19.7) ... CHA 2 DS 2 -VASc score, mean (SD) d | 4.7 (1.3) | 4.7 (1.3) ... NIH Stroke Scale score, median (IQR) e | 1 (0-3) [n = 504] | 1 (0-3) [n = 506] ... NT-proBNP, median (IQR), pg/mL | 288 (87-535) [n = 502] | 318 (130-551) [n = 496] ... PTFV 1 , mean (SD), μV × ms | 4716 (2515) [n = 501] | 4766 (2920) [n = 503] ... LA diameter index, mean (SD), cm/m 2 | 1.9 (0.5) [n = 406] | 1.9 (0.5) [n = 412] ... Days from index stroke to randomization, median (IQR) | 48 (21-96) | 53 (23-100)"
+      },
+      {
+        "id": "B2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Abstract (Results)",
+        "quote": "The mean (SD) age of participants was 68.0 (11.0) years"
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Results section (Participants and Follow-Up)",
+        "quote": "3745 patients with a qualifying cryptogenic stroke consented to screening for atrial cardiopathy, of whom 1548 (41.3%) met at least 1 of the atrial cardiopathy biomarker criteria. ... Ultimately, 1015 patients with evidence of atrial cardiopathy were randomly assigned to apixaban or aspirin ... After randomization, 97 patients (9.6%) withdrew consent for participation, 5 (0.5%) had participation terminated for other reasons, and 25 (2.5%) were lost to follow-up ... Permanent study drug discontinuation for nonprotocol reasons occurred in 24.5% of patients per year in the apixaban group and 25.1% of patients per year in the aspirin group."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Results section (Participants and Follow-Up)",
+        "quote": "The median time of randomization was 50 days after stroke onset and the median NIH Stroke Scale score at the time of enrollment was 1, indicating mild stroke or significant recovery. Most patients qualified for randomization by the serum NT-proBNP level (61.1%) or ECG criteria (53.4%) for atrial cardiopathy"
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Methods section (Screening and Randomization)",
+        "quote": "defined as at least 1 of the following biomarkers: P-wave terminal force in ECG lead V 1 greater than 5000 μV × ms, serum N-terminal pro-B-type natriuretic peptide (NT-proBNP) level greater than 250 pg/mL, or left atrial diameter index of 3 cm/m 2 or greater on echocardiogram. These biomarkers and thresholds were chosen based on their associations with a 2-fold higher risk of stroke in observational studies."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Figure 1 caption",
+        "quote": "One patient was incorrectly randomized despite not meeting the atrial cardiopathy biomarker criteria."
+      },
+      {
+        "id": "C5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Results section (Early Trial Termination)",
+        "quote": "the DSMB met to review the findings of the prespecified interim analysis performed after 75 primary outcome events. ... The HR for apixaban vs aspirin (1.03 [95% CI, 0.65-1.61]) lay within the prespecified interim boundaries for futility (HR >0.914 and <1.095) ... Conditional power under the original design assumptions was 19%."
+      },
+      {
+        "id": "C6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Results section (Early Trial Termination); Abstract (Results)",
+        "quote": "which now included 80 primary outcome events. The HR for apixaban vs aspirin (1.00 [95% CI, 0.64-1.55]) again lay within futility boundaries (HR >0.923 and <1.084) ... It was estimated that conditional power under the original design assumptions would be 17% once 150 primary outcome events occurred. ... With 1015 of the target 1100 participants enrolled"
+      },
+      {
+        "id": "C7",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Abstract (Results)",
+        "quote": "mean follow-up of 1.8 years ... and 87.5% completed the full duration of follow-up."
+      },
+      {
+        "id": "C8",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Methods section (Sample Size Calculation)",
+        "quote": "the trial was estimated to require 1100 participants with 150 primary outcome events to have 80% power"
+      },
+      {
+        "id": "C9",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Methods section (Outcomes)",
+        "quote": "All primary and secondary end points, except for major hemorrhage, were adjudicated by 2 neurologists blinded to treatment assignment. Major hemorrhage was determined by sites using a standard definition"
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Table 2 (Efficacy and Safety Outcomes)",
+        "quote": "Recurrent stroke of any type | 40 | 913 | 4.4 (3.2 to 6.0) | 40 | 910 | 4.4 (3.2 to 6.0) | 0 (−1.9 to 1.9) | 1.00 (0.64 to 1.55) ... Recurrent ischemic stroke or systemic embolism | 37 | 913 | 4.1 (2.9 to 5.6) | 40 | 909 | 4.4 (3.2 to 6.0) | −0.4 (−2.2 to 1.5) | 0.92 (0.59 to 1.44) ... Recurrent stroke of any type or death from any cause | 67 | 913 | 7.3 (5.8 to 9.3) | 62 | 910 | 6.8 (5.3 to 8.7) | 0.5 (−1.9 to 3.0) | 1.08 (0.76 to 1.52)"
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Results section (Efficacy Outcomes)",
+        "quote": "(HR, 1.00 [95% CI, 0.64-1.55]; P value for log-rank test = .99)"
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Results section (Efficacy Outcomes); Methods section (Statistical Analysis)",
+        "quote": "This finding was unchanged in a secondary analysis adjusting for the regional coordinating center as a random effect (HR, 1.00 [95% CI, 0.64-1.55]) and in a prespecified sensitivity analysis accounting for the competing risk of death (HR, 0.99 [95% CI, 0.64-1.54]). ... Secondary analyses should be interpreted as exploratory or hypothesis-generating."
+      },
+      {
+        "id": "X1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Methods section (Statistical Analysis); Methods section (Intervention)",
+        "quote": "Efficacy outcomes among all randomized participants, including those who terminated trial participation early or who crossed over to open-label anticoagulant therapy because of detection of atrial fibrillation after randomization, were analyzed according to the groups to which they were randomized. Safety analyses included only participants who received at least 1 dose of study drug and included only trial outcomes within 30 days after permanent discontinuation of study drug. ... Tests of interaction with Bonferroni-corrected significance thresholds were used to examine the consistency of treatment effect on the primary efficacy outcome across 7 prespecified subgroup categories"
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Table 2 (Efficacy and Safety Outcomes)",
+        "quote": "Symptomatic intracranial hemorrhage a | 0 | 668 | 0 | 7 | 660 | 1.1 (0.5 to 2.2) | −1.1 (−1.8 to −0.3) ... Major hemorrhage b | 5 | 668 | 0.7 (0.3 to 1.8) | 5 | 664 | 0.8 (0.3 to 1.8) | −0.0 (−0.9 to 0.9) | 1.02 (0.29 to 3.52) ... All-cause mortality | 12 | 668 | 1.8 (1.0 to 3.2) | 8 | 666 | 1.2 (0.6 to 2.4) | 0.6 (−0.7 to 1.9) | 1.53 (0.63 to 3.75) ... b Excludes intracranial hemorrhage."
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Results section (Safety Outcomes)",
+        "quote": "symptomatic intracranial hemorrhage occurred in no patients receiving apixaban (annualized rate, 0%) and 7 patients receiving aspirin (annualized rate, 1.1%)"
+      },
+      {
+        "id": "S3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Methods section (Statistical Analysis)",
+        "quote": "Safety analyses included only participants who received at least 1 dose of study drug and included only trial outcomes within 30 days after permanent discontinuation of study drug."
+      },
+      {
+        "id": "S4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Discussion section",
+        "quote": "Given the small overall number of such events in this trial, the reduction in intracranial hemorrhage with apixaban vs aspirin may reflect a chance finding."
+      },
+      {
+        "id": "DI1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Discussion section",
+        "quote": "A significantly lower risk of symptomatic intracranial hemorrhage was found in trial participants taking apixaban compared with those taking aspirin."
+      },
+      {
+        "id": "DI2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Discussion section",
+        "quote": "Other biomarkers of atrial cardiopathy, such as midregional proatrial natriuretic peptide, premature atrial contractions, left atrial fibrosis, left atrial volume, or functional measures including left atrial strain, were not used for patient selection in this trial."
+      },
+      {
+        "id": "SG1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Figure 3 caption",
+        "quote": "No statistically significant interactions were found at a Bonferroni-corrected P value threshold of .007, including when modeling the atrial cardiopathy biomarkers as continuous variables ( P values for interaction: .68 [NT-proBNP], .35 [PTFV 1 ], and .11 [left atrial diameter index] for treatment)."
+      },
+      {
+        "id": "SG2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Results section (after Figure 2)",
+        "quote": "Atrial fibrillation was diagnosed in 149 patients (14.7%) at a median 30 weeks (IQR, 8-59) after randomization. In a prespecified sensitivity analysis, apixaban did not significantly reduce the rate of recurrent stroke when censoring follow-up at the time of atrial fibrillation diagnosis (HR, 1.05 [95% CI, 0.66-1.65]). ... When the primary analysis was repeated in only the 149 patients documented to have atrial fibrillation after randomization, no significant difference was found in the rate of recurrent stroke between the apixaban group (annualized rate, 1.8%) and the aspirin group (annualized rate, 2.2%) (HR, 0.84 [95% CI, 0.19-3.74])."
+      },
+      {
+        "id": "SG3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Results section (after Figure 2); Methods section (Statistical Analysis)",
+        "quote": "In a post hoc analysis of patients who met criteria for atrial cardiopathy by having P-wave terminal force in ECG lead V 1 greater than 5000 μV × ms, no significant difference was found in the rate of recurrent stroke between the apixaban group (annualized rate, 2.6%) and the aspirin group (annualized rate, 4.2%) (HR, 0.61 [95% CI, 0.30-1.22]). Similarly, among those with serum NT-proBNP level greater than 250 pg/mL, no significant difference was found in the rate of recurrent stroke between the apixaban group (annualized rate, 5.9%) and the aspirin group (annualized rate, 4.6%) (HR, 1.29 [95% CI, 0.77-2.18]). Too few patients met the criterion of left atrial diameter index of 3 cm/m 2 or greater on echocardiogram to allow a comparison of treatments in this subgroup. ... Fourth, in a post hoc analysis, we performed our primary analysis within subgroups defined by each of the 3 atrial cardiopathy biomarker criteria."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Methods section (Intervention)",
+        "quote": "Participants assigned to apixaban received a standard oral dose of apixaban, 5 mg, twice daily, unless standard criteria were met for dose reduction to 2.5 mg twice daily, and an aspirin placebo once daily. Those assigned to aspirin received an oral dose of 81 mg once daily and an apixaban placebo twice daily. ... Participants diagnosed with atrial fibrillation after randomization crossed over to open-label anticoagulant therapy at the discretion of their treating physicians but were followed up until the end of the trial and were analyzed according to the groups to which they were randomized."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Methods section (Screening and Randomization)",
+        "quote": "Randomization was generally allowed as early as poststroke day 3 but delayed until at least poststroke day 14 for patients with an initial NIH Stroke Scale score of 11 or greater, hemorrhagic transformation of the index stroke, or uncontrolled hypertension."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Discussion section (Limitations)",
+        "quote": "First, amid the COVID-19 pandemic, participants withdrew from the trial at a higher-than-expected rate. ... Thus, nonrandom withdrawal seems unlikely to explain the lack of benefit with apixaban vs aspirin. ... Rates of atrial fibrillation diagnosis after randomization were also higher than projected ... the pooled event rate was found to be in line with the original assumption, alleviating any concerns that the study may have been underpowered based on incorrect assumptions about the event rate."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Discussion section (Limitations)",
+        "quote": "Second, few patients met the atrial cardiopathy criterion of severe left atrial enlargement ... Given the small number of patients with severe left atrial enlargement in this trial, the benefit of anticoagulation in such patients remains unknown."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Article Information Section, Funding/Support",
+        "quote": "The NIH funded the trial, the BMS-Pfizer Alliance provided in-kind study drug to the StrokeNet Central Pharmacy for distribution, and Roche Diagnostics provided ancillary funding for laboratory supplies for N-terminal pro-B-type natriuretic peptide assays."
+      },
+      {
+        "id": "F2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC10851142; JAMA 2024;331(7):573-581), Article Information Section, Role of the Funder/Sponsor",
+        "quote": "The funders had no role in the design and conduct of the study or the collection, management, analysis, and interpretation of the data."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 1.1 (Indications and Usage)",
+        "quote": "ELIQUIS is indicated to reduce the risk of stroke and systemic embolism in adult patients with nonvalvular atrial fibrillation."
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 2.1 (Recommended Dose in Adult Patients)",
+        "quote": "The recommended dose of ELIQUIS for most patients is 5 mg taken orally twice daily. The recommended dose of ELIQUIS is 2.5 mg twice daily in patients with at least two of the following characteristics: • age greater than or equal to 80 years • body weight less than or equal to 60 kg • serum creatinine greater than or equal to 1.5 mg/dL"
+      }
+    ]
+  },
+  "cristal": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Median 67.0 vs 68.0 years (aspirin vs enoxaparin).",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Women",
+          "value": "3208 (56.5%) vs 2303 (57.1%).",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Body mass index",
+          "value": "Median 30.5 vs 30.6.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Previous DVT or PE",
+          "value": "276 (5.2%) vs 240 (6.3%).",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Preoperative aspirin",
+          "value": "817 (15.4%) vs 584 (15.2%) were taking aspirin before surgery.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Procedure",
+          "value": "Unilateral knee 52.4% vs 52.4%; unilateral hip 36.4% vs 37.0%; bilateral knee 9.6% vs 9.5%; bilateral hip 1.6% vs 1.1%.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "ASA class III or IV",
+          "value": "Class III 36.7% vs 39.2%; class IV 0.8% vs 0.7%.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Analyzed population",
+          "value": "9711 eligible patients (5675 aspirin, 4036 enoxaparin); 9203 (94.7%) in the final analysis, 5416 from 27 hospitals vs 3787 from 20 hospitals.",
+          "src": [
+            "C3"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Primary outcome and its components within 90 days (randomization group)",
+          "arms": [
+            "Aspirin",
+            "Enoxaparin"
+          ],
+          "unit": "No./total (%), as printed in Table 2",
+          "comparisons": [
+            "Estimated difference, % (95% CI)",
+            "P value (superiority)"
+          ],
+          "rows": [
+            {
+              "label": "Any symptomatic VTE (primary)",
+              "values": [
+                "187/5416 (3.5)",
+                "69/3787 (1.8)"
+              ],
+              "effects": [
+                "1.97 (0.54 to 3.41)",
+                "P = .007"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Pulmonary embolism (component)",
+              "values": [
+                "58/5416 (1.1)",
+                "21/3787 (0.6)"
+              ],
+              "effects": [
+                "0.44 (−0.19 to 1.08)",
+                "P = .17"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Any DVT (component)",
+              "values": [
+                "140/5416 (2.6)",
+                "50/3787 (1.3)"
+              ],
+              "effects": [
+                "1.61 (0.54 to 2.68)",
+                "P = .003"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Above-knee DVT (component)",
+              "values": [
+                "12/5415 (0.2)",
+                "6/3787 (0.2)"
+              ],
+              "effects": [
+                "0.06 (−0.11 to 0.23)",
+                "P = .49"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Below-knee DVT (component)",
+              "values": [
+                "129/5415 (2.4)",
+                "45/3787 (1.2)"
+              ],
+              "effects": [
+                "1.49 (0.48 to 2.50)",
+                "P = .004"
+              ],
+              "src": [
+                "E1"
+              ]
+            }
+          ],
+          "note": "Noninferiority margin 1%. The upper limit of the 95% CI (3.41%) was above 1%, so aspirin did not meet noninferiority, and the whole interval lay above zero, which the paper reports as significantly superior for enoxaparin. Differences come from unadjusted cluster (hospital-level) summaries, so they differ from simple subtraction of the rates (3.45% vs 1.82% in the text; Table 2 rounds these to 3.5 and 1.8). Component rows are descriptive breakdowns of the primary outcome. Table 2 prints the interval for patients with both PE and DVT as 0.10 (−0.10 to −0.30), with the upper limit below the lower limit, so that row is left out. The authors note that most of the difference was due to below-knee DVT.",
+          "noteSrc": [
+            "E1",
+            "E2",
+            "E3",
+            "C4",
+            "DI1"
+          ]
+        },
+        {
+          "title": "Secondary outcomes (exploratory; differences from cluster summaries)",
+          "arms": [
+            "Aspirin",
+            "Enoxaparin"
+          ],
+          "unit": "No./total (%), as printed in Table 2",
+          "comparisons": [
+            "Estimated difference, % (95% CI)",
+            "P value (superiority)"
+          ],
+          "rows": [
+            {
+              "label": "Death within 90 days",
+              "values": [
+                "4/5675 (0.1)",
+                "2/4036 (0.1)"
+              ],
+              "effects": [
+                "0.05 (−0.05 to 0.15)",
+                "P = .36"
+              ],
+              "src": [
+                "E1",
+                "E4"
+              ]
+            },
+            {
+              "label": "Major bleeding within 90 days",
+              "values": [
+                "17/5401 (0.3)",
+                "15/3779 (0.4)"
+              ],
+              "effects": [
+                "Table 2: −0.05 (−0.35 to 0.25); text: −0.05 (−0.25 to 0.04)",
+                "P = .75"
+              ],
+              "src": [
+                "E1",
+                "E4"
+              ]
+            },
+            {
+              "label": "Joint-related readmission within 90 days",
+              "values": [
+                "130/5403 (2.4)",
+                "85/3782 (2.3)"
+              ],
+              "effects": [
+                "0.6 (−0.19 to 1.39)",
+                "P = .13"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Joint-related reoperation within 90 days",
+              "values": [
+                "116/5412 (2.1)",
+                "73/3787 (1.9)"
+              ],
+              "effects": [
+                "0.67 (−0.12 to 1.46)",
+                "P = .10"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Joint-related reoperation within 6 months",
+              "values": [
+                "175/5086 (3.4)",
+                "120/3535 (3.4)"
+              ],
+              "effects": [
+                "0.16 (−0.82 to 1.14)",
+                "P = .75"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Drug adherence",
+              "values": [
+                "521/614 (85)",
+                "491/569 (86)"
+              ],
+              "effects": [
+                "−0.99 (−0.91 to 1.08), as printed",
+                "P = .85"
+              ],
+              "src": [
+                "E1"
+              ]
+            }
+          ],
+          "note": "The paper says secondary outcome findings are to be interpreted as exploratory because of multiple comparisons; all P values are for superiority. The Abstract reports that none of 6 secondary outcomes was significantly better with enoxaparin. The paper prints the major bleeding interval as −0.35 to 0.25 in Table 2 and −0.25% to 0.04% in the Results text; both include zero, and the existing card uses the text interval. The adherence interval (−0.91 to 1.08) does not contain its point estimate (−0.99), as printed. Death denominators are all eligible patients (5675 and 4036); the table footnote says mortality data for those lost to follow-up or who opted out were determined through the National Death Index.",
+          "noteSrc": [
+            "E1",
+            "E4",
+            "C5",
+            "AB1"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Joint and VTE history",
+          "value": "Estimated differences (aspirin minus enoxaparin): total hip arthroplasty 1.9% (95% CI 0.0%-3.9%), which touches zero; total knee arthroplasty 2.1% (0.6%-3.5%); history of VTE 6.0% (0.4%-11.5%); no history of VTE 1.7% (0.4%-3.0%). Subgroup CIs were examined for superiority. Results for bilateral vs unilateral procedures and preoperative single antiplatelet use are shown only in the Figure 2 forest plot, an image without extractable numbers.",
+          "src": [
+            "SG1",
+            "C5"
+          ]
+        },
+        {
+          "label": "Sensitivity analyses",
+          "value": "Lower symptomatic VTE rates with enoxaparin persisted across site surgical volume, enrollment rate and adherence audits; reported differences were 1.61% (95% CI 0.23%-2.99%) for higher-volume sites, 2.39% (0.54%-4.23%) for sites with higher enrollment, and 2.11% (0.07%-4.15%) for sites not needing multiple audits. Full results are in a supplement not available here.",
+          "src": [
+            "SG2"
+          ]
+        },
+        {
+          "label": "Time to VTE (post hoc)",
+          "value": "Median time to symptomatic VTE was 7.5 days (IQR 5-19 days) with aspirin and 12 days (IQR 7-25 days) with enoxaparin. The Figure 3 caption prints the aspirin IQR as 5-9 days, which conflicts with the text.",
+          "src": [
+            "PH1",
+            "PH2"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial (aspirin)",
+          "text": "Aspirin 100 mg daily by mouth for 35 days after hip arthroplasty and 14 days after knee arthroplasty, beginning within 24 hours after surgery. Patients already taking aspirin received aspirin at the study dosage, not a double dose.",
+          "src": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "label": "In the trial (enoxaparin)",
+          "text": "Enoxaparin 40 mg daily subcutaneously for the same periods, reduced to 20 mg for weight under 50 kg or estimated glomerular filtration rate under 30 mL/min/1.73 m2. Patients already taking aspirin continued it alongside enoxaparin.",
+          "src": [
+            "D1",
+            "D2",
+            "LM2"
+          ]
+        },
+        {
+          "label": "Other prophylaxis",
+          "text": "All patients received intermittent pneumatic compression until mobile and compression stockings, and were offered mobilization on day 0 or day 1.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "Current U.S. label (enoxaparin)",
+          "text": "For hip or knee replacement surgery, the LOVENOX label lists 30 mg every 12 hours, with a usual duration of 7 to 10 days, and says 40 mg once daily may be considered for hip replacement surgery for up to 3 weeks, with the initial dose 12 (±3) hours before surgery. For severe renal impairment it lists 30 mg once daily for this indication. The trial's 40 mg once daily after surgery for 35 or 14 days therefore differs from the label's main regimen. No label comparison is made for aspirin.",
+          "src": [
+            "L1",
+            "L2",
+            "D1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Design",
+          "value": "Cluster-randomized, crossover, registry-nested noninferiority trial in 31 Australian hospitals (clusters), each performing more than 250 hip or knee arthroplasties in the prior year. Each hospital was allocated to consecutive periods of enoxaparin or aspirin, with treatment order randomized; crossover came once the first-group sample size was met. All 31 hospitals were initially randomized (16 aspirin, 15 enoxaparin); 16 of 31 crossed over before the trial stopped (11 to aspirin, 5 to enoxaparin).",
+          "src": [
+            "C1",
+            "C2",
+            "C6"
+          ]
+        },
+        {
+          "label": "Masking and analysis",
+          "value": "Hospitals and patients were not masked; investigators and the DSMB were masked, and a masked manuscript was agreed before unmasking. Patients were analyzed by randomization group; the hospital was the unit of analysis, with outcomes reported at the individual level.",
+          "src": [
+            "C7",
+            "C5"
+          ]
+        },
+        {
+          "label": "Early stop",
+          "value": "No interim analysis was planned. After an ethics committee concern, a DSMB was assembled and applied a Haybittle-Peto rule (2-sided .001). After a second interim analysis in December 2020, enrollment stopped at 9711 of the planned 15,562 patients.",
+          "src": [
+            "C8",
+            "AB2"
+          ]
+        },
+        {
+          "label": "Sample size and margin",
+          "value": "The calculation used a 2% event rate, a 1% noninferiority margin, 90% power and 11,160 patients; the aim was 15,562 to allow for 27% loss to follow-up.",
+          "src": [
+            "C4"
+          ]
+        },
+        {
+          "label": "Outcome verification",
+          "value": "No screening for VTE was done in asymptomatic patients. Reported VTE, bleeding, reoperation and readmission outcomes were verified with written documentation and by a trial outcome verification committee.",
+          "src": [
+            "C9",
+            "C10"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "The authors note loss to follow-up of 5.2%, so outcomes may have been missed, and low enrollment at some hospitals, which raises the possibility of selective enrollment.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Hospitals were not blinded, which the authors say may have prompted more diagnostic testing after crossover to aspirin; rates of diagnostic testing were not recorded.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The authors note that the study may have lacked power to detect a difference in pulmonary embolism, and that early cessation led to less precise results.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "Patients already taking aspirin who were assigned to enoxaparin also continued aspirin; the authors say this may have influenced the superiority finding, though only about 15% were taking aspirin at the start.",
+          "src": [
+            "LM2"
+          ]
+        },
+        {
+          "text": "The trial was limited to arthroplasty for osteoarthritis, and data on race and ethnicity were not collected.",
+          "src": [
+            "LM1"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Funded by a 4-year Medical Research Futures Fund grant from the Australian federal government (grant 1152285); the funder had no role in design, conduct, analysis, or the manuscript.",
+        "src": [
+          "F1",
+          "F2"
+        ]
+      }
+    },
+    "sourceNotes": [
+      {
+        "id": "B1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Table 1 (Baseline Patient Characteristics)",
+        "quote": "Age, median (IQR), y | 67.0 (61.0-74.0) | 68.0 (61.0-74.0) ... Body mass index, median (IQR) a | 30.5 (26.9-35.1) | 30.6 (26.9-34.9) ... Female | 3208 (56.5) | 2303 (57.1) ... III | 2074 (36.7) | 1582 (39.2) ... IV | 47 (0.8) | 29 (0.7) ... Previous deep venous thrombosis or pulmonary embolism, No. (%) | 276 (5.2) | 240 (6.3) ... Aspirin | 817 (15.4) | 584 (15.2) ... Unilateral total knee arthroplasty | 2973 (52.4) | 2113 (52.4) ... Unilateral total hip arthroplasty | 2066 (36.4) | 1494 (37.0) ... Bilateral total knee arthroplasty | 547 (9.6) | 385 (9.5) ... Bilateral total hip arthroplasty | 89 (1.6) | 44 (1.1)"
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Methods section (Trial Design)",
+        "quote": "This cluster-randomized, crossover, noninferiority trial was performed across 31 hospitals in Australia. It was nested within the Australian Orthopaedic Association National Joint Replacement Registry ... The clusters were defined as the participating hospitals, which were eligible if they had performed more than 250 hip or knee arthroplasty procedures in the year prior to recruitment"
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Methods section (Randomization and Blinding)",
+        "quote": "Each hospital was allocated to consecutive periods of a standard protocol of enoxaparin or aspirin, with the treatment order being randomized. ... Hospitals were advised to cross over once the sample size for the first treatment group was met"
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Results section; Abstract (Design, Setting, and Participants)",
+        "quote": "A total of 13 717 patients were enrolled. Of these, 9711 patients underwent total hip or knee arthroplasty for osteoarthritis and were eligible to receive the study drug. ... There were 9203 patients (94.7%) included in the final analysis, 5416 in the aspirin group (from 27 hospitals) and 3787 in the enoxaparin group (from 20 hospitals). ... A total of 9711 eligible patients were enrolled (5675 in the aspirin group and 4036 in the enoxaparin group)"
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Methods section (Sample Size Calculation) (sample size 11,160, aimed 15,562)",
+        "quote": "The sample size used an event rate of 2% and a noninferiority margin of 1% ... a statistical power of 90% ... this yielded 11 160 patients ... yielding a sample size of 15 562. This allowed for a 27% loss to follow-up."
+      },
+      {
+        "id": "C5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Methods section (Statistical Analyses)",
+        "quote": "Patients were analyzed according to their randomization group ... Between-group differences were estimated for the primary and secondary outcomes using cluster summary methods. ... The unit of analysis was considered to be the hospital, with outcomes reported at the individual level. ... Because of the potential for type I error due to multiple comparisons, findings for analyses of secondary outcomes should be interpreted as exploratory. ... Confidence intervals were examined for superiority for secondary outcomes and subgroup analyses."
+      },
+      {
+        "id": "C6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Results section",
+        "quote": "All 31 hospitals were initially randomized, 16 to administer aspirin and 15 to administer enoxaparin. ... 16 of 31 hospitals completed enrollment for their initially assigned therapy and crossed over prior to trial cessation (11 crossed over to aspirin and 5 to enoxaparin), and the remaining 15 hospitals did not cross over."
+      },
+      {
+        "id": "C7",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Methods section (Randomization and Blinding)",
+        "quote": "Participating hospitals and patients were not masked to treatment allocation. Study investigators and the data and safety monitoring board (DSMB) were masked to treatment assignment during the trial and all analyses. A final manuscript with masked treatment assignment (labeled A and B) was completed and agreed to by all investigators prior to unmasking"
+      },
+      {
+        "id": "C8",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Methods section (Interim Analysis)",
+        "quote": "No interim analysis was planned. However, due to concerns raised from 1 ethics committee regarding a serious adverse event, an independent DSMB was assembled and an interim analysis was performed. The DSMB applied the Haybittle-Peto stopping rule of a 2-sided significance level of .001 ... After the second interim analysis (December 2020), the DSMB recommended stopping patient enrollment, as the stopping rule had been met"
+      },
+      {
+        "id": "C9",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Methods section (Outcome Measures)",
+        "quote": "Screening tests for VTE were not performed in asymptomatic patients."
+      },
+      {
+        "id": "C10",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Methods section (Interventions and Assessments)",
+        "quote": "all patients who responded “yes” to having had a VTE, a secondary operation within 90 days or 6 months, a major bleeding event within 90 days, or a joint-related readmission within 90 days had this outcome verified through written documentation from treating physicians. These results were verified by the trial outcome verification committee. ... Mortality data were collected through linkage between the registry and the National Death Index."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Table 2 (Primary and Secondary Outcomes)",
+        "quote": "Any symptomatic venous thromboembolism within 90 d | 187/5416 (3.5) | 69/3787 (1.8) | 1.97 (0.54 to 3.41) c | .007 ... Pulmonary embolism within 90 d | 58/5416 (1.1) | 21/3787 (0.6) | 0.44 (−0.19 to 1.08) | .17 ... Any deep venous thrombosis within 90 d | 140/5416 (2.6) | 50/3787 (1.3) | 1.61 (0.54 to 2.68) | .003 ... Both pulmonary embolism and deep venous thrombosis within 90 d | 11/5416 (0.2) | 2/3787 (0.1) | 0.10 (−0.10 to −0.30) | .32 ... Above-knee deep venous thrombosis within 90 d e | 12/5415 (0.2) | 6/3787 (0.2) | 0.06 (−0.11 to 0.23) | .49 ... Below-knee deep venous thrombosis within 90 d | 129/5415 (2.4) | 45/3787 (1.2) | 1.49 (0.48 to 2.50) | .004 ... Death within 90 d f | 4/5675 (0.1) | 2/4036 (0.1) | 0.05 (−0.05 to 0.15) | .36 ... Major bleeding within 90 d | 17/5401 (0.3) | 15/3779 (0.4) | −0.05 (−0.35 to 0.25) | .75 ... Readmission within 90 d | 130/5403 (2.4) | 85/3782 (2.3) | 0.6 (−0.19 to 1.39) | .13 ... Reoperation within 90 d | 116/5412 (2.1) | 73/3787 (1.9) | 0.67 (−0.12 to 1.46) | .10 ... Reoperation within 6 mo | 175/5086 (3.4) | 120/3535 (3.4) | 0.16 (−0.82 to 1.14) | .75 ... Drug adherence | 521/614 (85) | 491/569 (86) | −0.99 (−0.91 to 1.08) | .85 ... a Risk differences were calculated based on unadjusted cluster summaries. ... b All P values are for superiority. ... c The upper limit of the 95% CI (3.41%) was above the noninferiority margin of 1%; therefore, noninferiority of aspirin was not achieved. ... f Mortality data for those lost to follow-up or who opted out were determined through the National Death Index."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Results section (Primary Outcome)",
+        "quote": "Symptomatic VTE within 90 days occurred in 187 of 5416 patients (3.45%) in the aspirin group and in 69 of 3787 patients (1.82%) in the enoxaparin group (estimated difference, 1.97%; 95% CI, 0.54%-3.41%) ... This failed to meet the criterion for noninferiority for aspirin and was significantly superior for enoxaparin ( P = .007)"
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Table 2 footnotes",
+        "quote": "d Below-knee deep venous thrombosis was any thrombus distal to the popliteal vein. Above-knee deep venous thrombosis was any thrombus proximal to the popliteal vein."
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Results section (Secondary Outcomes)",
+        "quote": "Death within 90 days occurred in 4 of 5675 patients (0.07%) in the aspirin group and 2 of 4036 patients (0.05%) in the enoxaparin group (estimated difference, 0.05%; 95% CI, −0.05% to 0.15%) ... Major bleeding events occurred in 17 of 5401 patients (0.31%) in the aspirin group and in 15 of 3779 patients (0.40%) in the enoxaparin group (estimated difference, −0.05%; 95% CI, −0.25% to 0.04%)."
+      },
+      {
+        "id": "AB1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Abstract (Results)",
+        "quote": "Of 6 secondary outcomes, none were significantly better in the enoxaparin group compared with the aspirin group."
+      },
+      {
+        "id": "AB2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Abstract (Results) (planned 15,562)",
+        "quote": "Enrollment was stopped after an interim analysis determined the stopping rule was met, with 9711 patients ... of the prespecified 15 562 enrolled (62%)."
+      },
+      {
+        "id": "DI1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Discussion section",
+        "quote": "most of the difference in rates of VTE events between the enoxaparin and aspirin groups was due to differences in rates of below-knee DVT."
+      },
+      {
+        "id": "SG1",
+        "doc": "main",
+        "locus": "Results section (Subgroup and Sensitivity Analyses); Figure 2",
+        "quote": "patients undergoing total hip arthroplasty (estimated difference, 1.9%; 95% CI, 0.0%-3.9%), undergoing total knee arthroplasty (estimated difference, 2.1%; 95% CI, 0.6%-3.5%), with a history of VTE (estimated difference, 6.0%; 95% CI, 0.4%-11.5%), and without a history of VTE (estimated difference, 1.7%; 95% CI, 0.4%-3.0%)."
+      },
+      {
+        "id": "SG2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Results section (Subgroup and Sensitivity Analyses)",
+        "quote": "These differences were significant for higher-volume sites (1.61%; 95% CI, 0.23%-2.99%), sites with higher enrollment rates (2.39%; 95% CI, 0.54%-4.23%), and sites that did not require multiple adherence audits (2.11%; 95% CI, 0.07%-4.15%)."
+      },
+      {
+        "id": "PH1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Results section (Post Hoc Outcomes)",
+        "quote": "The median time to diagnosis of symptomatic VTE was 7.5 days (IQR, 5-19 days) in the aspirin group and 12 days (IQR, 7-25 days) in the enoxaparin group"
+      },
+      {
+        "id": "PH2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Figure 3 caption",
+        "quote": "Median time to venous thromboembolism in the aspirin group was 7.5 days (IQR, 5-9 days); median time to venous thromboembolism in the enoxaparin group was 12 days (IQR, 7-25 days)."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Methods section (Interventions and Assessments)",
+        "quote": "Patients in the aspirin group received aspirin, 100 mg/d, orally for 35 days after hip arthroplasty and for 14 days after knee arthroplasty, beginning within 24 hours postoperatively. Patients in the enoxaparin group received enoxaparin, 40 mg/d, subcutaneously for the same time periods, with the dose reduced to 20 mg for patients weighing less than 50 kg and for patients with an estimated glomerular filtration rate less than 30 mL/min/1.73 m 2 . All patients received intraoperative and postoperative intermittent pneumatic compression calf devices until mobile, received compression stockings, and were offered mobilization on day 0 or day 1 postoperatively."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Methods section (Trial Participants)",
+        "quote": "If patients were randomized to the aspirin VTE prophylaxis group and were already taking aspirin, they did not receive a double dose of aspirin; they received aspirin according to the study dosage. If patients were randomized to enoxaparin, they received their usual aspirin dose along with enoxaparin."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Discussion section (Limitations)",
+        "quote": "First, the loss to follow-up was 5.2%, and outcomes may have been missed. Second, a low patient enrollment rate was noted for some participating hospitals, raising the possibility that some hospitals enrolled patients in a selective manner ... Third, hospitals were not blinded to treatment allocation, which may have prompted an increased rate of diagnostic testing after crossover to aspirin. However, rates of diagnostic testing were not recorded. Fourth, despite a higher rate of pulmonary embolism in the aspirin group, the study may not have had adequate statistical power to detect a significant between-group difference for this outcome. Fifth, the early cessation of the trial led to less precise results and confidence intervals ... Sixth, data on race and ethnicity were not collected. Seventh, the trial was limited to patients who were undergoing knee or hip arthroplasty for osteoarthritis."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Discussion section (Limitations)",
+        "quote": "Eighth, among patients already taking aspirin at the start of the trial, those randomized to aspirin did not take additional aspirin, while those randomized to enoxaparin continued aspirin in addition to enoxaparin. This characteristic of the trial may have influenced the finding of superiority for enoxaparin. However, only approximately 15% of participants were taking aspirin at the start of the trial."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Article Information Section, Funding/Support",
+        "quote": "The study was funded by a 4-year Medical Research Futures Fund grant by the Australian federal government (grant 1152285)."
+      },
+      {
+        "id": "F2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC9399863; JAMA 2022;328(8):719-727), Article Information Section, Role of the Funder/Sponsor",
+        "quote": "The funder had no role in the design and conduct of the study; collection, management, analysis, and interpretation of the data; preparation, review, or approval of the manuscript; or decision to submit the manuscript for publication."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "LOVENOX label (DailyMed setid 5017a927-2a24-4f27-89f9-27c805bf7d59, v33, effective 2026-05-28), Section 2.2 (Adult Dosage, Hip or Knee Replacement Surgery)",
+        "quote": "The recommended dose of Lovenox is 30 mg every 12 hours administered by subcutaneous injection in patients undergoing hip or knee replacement surgery. ... The usual duration of administration is 7 to 10 days ... A dose of Lovenox of 40 mg once a day subcutaneously may be considered for hip replacement surgery for up to 3 weeks. Administer the initial dose 12 (±3) hours prior to surgery."
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "LOVENOX label (DailyMed setid 5017a927-2a24-4f27-89f9-27c805bf7d59, v33, effective 2026-05-28), Section 2.3 (Dose Reduction for Patients with Severe Renal Impairment), Table 1",
+        "quote": "Prophylaxis in hip or knee replacement surgery 30 mg administered subcutaneously once daily"
+      }
+    ]
+  },
+  "annexa-4": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Mean 77.4 years (SD 10.8) in the safety population (77.1 in the efficacy population).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Sex and race",
+          "value": "Men 187 (53%); White race 307 (87%).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Renal function",
+          "value": "Estimated creatinine clearance below 30 mL/min in 33 (9%), 30 to below 60 in 137 (39%), 60 or above in 167 (47%); missing in 15 (4%).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Indication for anticoagulation",
+          "value": "Atrial fibrillation 280 (80%); venous thromboembolism 61 (17%); other 11 (3%).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Factor Xa inhibitor",
+          "value": "Apixaban 194 (55%), rivaroxaban 128 (36%), enoxaparin 20 (6%), edoxaban 10 (3%).",
+          "src": [
+            "A1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Site of bleeding",
+          "value": "Intracranial 227 (64%), gastrointestinal 90 (26%), other 35 (10%).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Medical history",
+          "value": "Atrial fibrillation 286 (81%); diabetes 107 (30%); stroke 69 (20%); heart failure 71 (20%); deep-vein thrombosis 67 (19%); myocardial infarction 48 (14%).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Analysis populations",
+          "value": "352 treated and followed for safety; 254 (72%) met the efficacy-population criteria, and 249 of those could be evaluated for hemostatic efficacy.",
+          "src": [
+            "A2",
+            "E3"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Coprimary efficacy outcomes (efficacy population)",
+          "arms": [
+            "Andexanet alfa (single group)"
+          ],
+          "unit": "median percent reduction, or no. of patients (%)",
+          "comparisons": [],
+          "rows": [
+            {
+              "label": "Anti-factor Xa activity reduction at end of bolus, apixaban (n=134)",
+              "values": [
+                "92% (95% CI, 91 to 93); median 149.7 to 11.1 ng/mL"
+              ],
+              "effects": [],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Anti-factor Xa activity reduction at end of bolus, rivaroxaban (n=100)",
+              "values": [
+                "92% (95% CI, 88 to 94); median 211.8 to 14.2 ng/mL"
+              ],
+              "effects": [],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Anti-factor Xa activity reduction at end of bolus, enoxaparin (n=16)",
+              "values": [
+                "75% (95% CI, 66 to 79); median 0.48 to 0.15 IU/mL"
+              ],
+              "effects": [],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Excellent or good hemostatic efficacy at 12 hours (n=249 evaluable)",
+              "values": [
+                "204 (82%) (95% CI, 77 to 87)"
+              ],
+              "effects": [],
+              "src": [
+                "E3",
+                "E4"
+              ]
+            }
+          ],
+          "note": "Single-group study, so there is no comparator and no between-group effect. The anti-factor Xa result is a laboratory (biomarker) outcome; hemostatic efficacy was adjudicated from clinical and imaging criteria. At 4, 8 and 12 hours after the infusion, the median reduction from baseline had fallen to 32%, 34% and 38% for apixaban and 42%, 48% and 62% for rivaroxaban. Of the 204 with excellent or good hemostasis, 171 were rated excellent and 33 good.",
+          "noteSrc": [
+            "C2",
+            "E1",
+            "E3"
+          ]
+        },
+        {
+          "title": "Safety outcomes within 30 days (safety population, N=352)",
+          "arms": [
+            "Andexanet alfa (single group)"
+          ],
+          "unit": "no. of patients (%)",
+          "comparisons": [],
+          "rows": [
+            {
+              "label": "At least 1 thrombotic event within 30 days",
+              "values": [
+                "34 (10)"
+              ],
+              "effects": [],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "Death within 30 days",
+              "values": [
+                "49 (14)"
+              ],
+              "effects": [],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "Death from cardiovascular cause",
+              "values": [
+                "35"
+              ],
+              "effects": [],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "Restart of any anticoagulation within 30 days",
+              "values": [
+                "220 (62)"
+              ],
+              "effects": [],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "Restart of oral anticoagulation within 30 days",
+              "values": [
+                "100 (28)"
+              ],
+              "effects": [],
+              "src": [
+                "E5"
+              ]
+            }
+          ],
+          "note": "Thrombotic events: 11 within 5 days after andexanet, 11 between 6 and 14 days, 12 between 15 and 30 days; myocardial infarction in 7, ischemic stroke in 14, deep-vein thrombosis in 13, pulmonary embolus in 5. Of 49 deaths, 35 were cardiovascular, 12 noncardiovascular and 2 of uncertain cause. Thrombotic events occurred in 8 (2%) after restart of any anticoagulation and in 0 after restart of oral anticoagulation; events before restart include patients who never restarted. Table 2 heads the first timing column \"<6 Days after Bolus\" and labels the stroke row \"ischemic stroke or stroke of uncertain classification\"; the text's wording is used here.",
+          "noteSrc": [
+            "E5",
+            "E6",
+            "E7"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Hemostasis by bleeding site",
+          "value": "Excellent or good hemostatic efficacy in 85% (95% CI, 76 to 94) of patients with gastrointestinal bleeding and 80% (95% CI, 74 to 86) with intracranial bleeding. The authors describe consistent effects across all subgroups; other subgroup values are in Figure 2.",
+          "src": [
+            "E3",
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "label": "Biomarker and hemostasis link",
+          "value": "Overall, there was no significant relationship between hemostatic efficacy and reduction in anti-factor Xa activity. In intracranial hemorrhage, the reduction from baseline to nadir predicted hemostatic efficacy with an area under the ROC curve of 0.64 (95% CI, 0.53 to 0.74); the authors call this relationship not robust.",
+          "src": [
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "label": "Edoxaban",
+          "value": "Only 4 patients in the efficacy population received edoxaban, and they are not shown in Figures 1 and 2.",
+          "src": [
+            "S5"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial (initial protocol)",
+          "text": "Bolus over 15 to 30 minutes, then a 2-hour infusion. Low dose (400 mg bolus, 480 mg infusion) for all patients on apixaban and for rivaroxaban taken more than 7 hours before the bolus. High dose (800 mg bolus, 960 mg infusion) for enoxaparin, edoxaban, or rivaroxaban taken 7 hours or less before the bolus or at an unknown time. Protocol amendment 4 made a minor modification.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "U.S. label (v7, 2025, before withdrawal): regimens",
+          "text": "The ANDEXXA U.S. label (DailyMed v7, effective 2025-05-23, before the U.S. license revocation effective Dec 23, 2025) lists a low dose (400 mg bolus at a target rate of 30 mg/min, then 4 mg/min for 120 minutes, 480 mg) and a high dose (800 mg bolus, then 8 mg/min for 120 minutes, 960 mg). Choice depends on the inhibitor, its dose and the time since the last dose, with an 8-hour cutoff for rivaroxaban and apixaban; this differs from the trial's 7-hour rivaroxaban rule.",
+          "src": [
+            "L1",
+            "D1",
+            "R1"
+          ]
+        },
+        {
+          "label": "U.S. label (v7, 2025, before withdrawal): indication and boxed warning",
+          "text": "The U.S. label (v7, 2025, before withdrawal) indication covered patients treated with rivaroxaban or apixaban when reversal is needed due to life-threatening or uncontrolled bleeding, approved under accelerated approval based on the change in anti-FXa activity in healthy volunteers; the label states that an improvement in hemostasis has not been established. The boxed warning lists arterial and venous thromboembolic events, ischemic events including myocardial infarction and ischemic stroke, cardiac arrest and sudden deaths.",
+          "src": [
+            "L2",
+            "L3",
+            "R1"
+          ]
+        },
+        {
+          "label": "Restarting anticoagulation",
+          "text": "Factor Xa inhibitor therapy was stopped in all patients at enrollment. Within 30 days, 220 (62%) received at least one dose of parenteral or oral anticoagulant, and 100 (28%) restarted oral anticoagulation. The U.S. label (v7, 2025, before withdrawal) states that anticoagulant therapy is resumed as soon as medically appropriate following treatment with ANDEXXA to reduce the risk of thrombosis.",
+          "src": [
+            "E6",
+            "E5",
+            "L4",
+            "R1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Design",
+          "value": "Multicenter, prospective, open-label, single-group study at 63 centers in North America and Europe; 352 enrolled from April 2015 through May 2018.",
+          "src": [
+            "C1",
+            "A2"
+          ]
+        },
+        {
+          "label": "Enrollment changes",
+          "value": "From July 2016 through August 2017, only patients with intracranial hemorrhage were enrolled; after August 2017, all bleeding types except visible, musculoskeletal or intraarticular bleeding.",
+          "src": [
+            "C3"
+          ]
+        },
+        {
+          "label": "Efficacy population",
+          "value": "Patients who retrospectively met both criteria: baseline anti-factor Xa activity of at least 75 ng/mL (at least 0.25 IU/mL for enoxaparin) and confirmed major bleeding, as determined by the adjudication committee.",
+          "src": [
+            "C4"
+          ]
+        },
+        {
+          "label": "Sample size",
+          "value": "Initially 250 patients, for 80% power to show excellent or good hemostatic efficacy above 50%; adjusted to 350 in protocol amendment 4 (January 2017).",
+          "src": [
+            "C4",
+            "S2"
+          ]
+        },
+        {
+          "label": "Adjudication and follow-up",
+          "value": "An end-point adjudication committee assessed major bleeding, hemostatic efficacy, thrombotic events and cause of death; a core laboratory reviewed head imaging. All analyses were censored at 30 days.",
+          "src": [
+            "C5",
+            "C6"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Supported by Portola Pharmaceuticals, the industry sponsor, which jointly designed the study with the Population Health Research Institute and selected sites and supervised monitoring.",
+        "src": [
+          "F1",
+          "C1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "The authors call the most important limitation the lack of a randomized comparison with a control group, so the study cannot show whether andexanet improves outcomes compared with usual care.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The reduction in anti-factor Xa activity is a laboratory measure; it did not predict hemostatic efficacy overall, and the authors state that in clinical practice it is not likely to be useful for predicting clinical response.",
+          "src": [
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "text": "Enrollment rules changed during the trial, including a period limited to intracranial hemorrhage, so the case mix reflects those amendments.",
+          "src": [
+            "C3"
+          ]
+        },
+        {
+          "text": "Only 254 of 352 patients entered the efficacy population, and 249 could be evaluated for hemostasis, so the 82% applies to a selected subset.",
+          "src": [
+            "A2",
+            "E3"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Table 1",
+        "quote": "Safety Population (N = 352) | Efficacy Population(N = 254) Age — yr | 77.4±10.8 | 77.1±11.1 Male sex — no. (%) | 187 (53) | 129 (51) White race — no. (%)† | 307 (87) | 222 (87) ... <30 ml/min | 33 (9) | 27 (11) 30 to <60 ml/min | 137 (39) | 104 (41) ≥60 ml/min | 167 (47) | 113 (44) Missing data | 15 (4) | 10 (4) ... Atrial fibrillation | 280 (80) | 201 (79) Venous thromboembolism║ | 61 (17) | 46 (18) Other | 11 (3) | 7 (3) ... Myocardial infarction | 48 (14) | 36 (14) Stroke | 69 (20) | 57 (22) Deep-vein thrombosis | 67 (19) | 53 (21) Pulmonary embolism | 41 (12) | 28 (11) Atrial fibrillation | 286 (81) | 204 (80) Heart failure | 71 (20) | 56 (22) Diabetes mellitus | 107 (30) | 80 (31) ... Rivaroxaban | 128 (36) | 100 (39) Apixaban†† | 194 (55) | 134 (53) Enoxaparin | 20 (6) | 16 (6) Edoxaban | 10 (3) | 4 (2) ... Gastrointestinal | 90 (26) | 62 (24) Intracranial | 227 (64) | 171 (67) Other | 35 (10) | 21 (8) ... *Plus-minus values are means ±SD."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Results section (Patients)",
+        "quote": "We enrolled 352 patients from April 2015 through May 2018, including the 67 patients reported previously ... All the patients received andexanet and were followed for at least 30 days or until death. ... There were 128 patients (36%) receiving rivaroxaban (median daily dose, 20 mg), 194 (55%) receiving apixaban (median daily dose, 10 mg), 10 (3%) receiving edoxaban (daily dose, 30 mg [5 patients] or 60 mg [5 patients]), and 20 (6%) receiving enoxaparin ... There were 254 patients (72%) who met the criteria for the efficacy population"
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Results section (Anti-Factor Xa Activity)",
+        "quote": "among the 134 patients who were receiving apixaban, the median value for anti-factor Xa activity was reduced from 149.7 ng per milliliter at baseline to 11.1 ng per milliliter at the end of the bolus administration, a 92% reduction (95% confidence interval [CI], 91 to 93) ... Among the 100 patients who were receiving rivaroxaban, the median value for anti-factor Xa activity fell from 211.8 ng per milliliter at baseline to 14.2 ng per milliliter at the end of the bolus administration, a 92% reduction (95% CI, 88 to 94). Among the 16 patients who were receiving enoxaparin, the median value for anti-factor Xa activity decreased from 0.48 IU per milliliter at baseline to 0.15 IU per milliliter at the end of the bolus administration, a 75% reduction (95% CI, 66 to 79). At 4, 8, and 12 hours after andexanet infusion, the median value for anti-factor Xa activity was reduced from baseline by 32%, 34%, and 38%, respectively, for apixaban and by 42%, 48%, and 62%, respectively, for rivaroxaban."
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Results section (Hemostatic Efficacy)",
+        "quote": "Of the 254 patients in the efficacy analysis, 249 could be evaluated for hemostatic efficacy, and 204 (82%) were adjudicated as having excellent or good hemostatic efficacy at 12 hours (95% CI, 77 to 87) ... Of these, 171 were adjudicated as having excellent hemostatic efficacy and 33 as having good hemostatic efficacy. The percentages of patients with excellent or good efficacy were 85% (95% CI, 76 to 94) for gastrointestinal bleeding and 80% (95% CI, 74 to 86) for intracranial bleeding."
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Methods section (Study Outcomes)",
+        "quote": "The study had two coprimary efficacy outcomes: the percent change from baseline in anti-factor Xa activity after andexanet treatment and the percentage of patients with excellent or good hemostatic efficacy 12 hours after the andexanet infusion, with hemostatic efficacy assessed by an independent adjudication committee on the basis of prespecified criteria."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Methods section (Abstract)",
+        "quote": "The coprimary outcomes were the percent change in anti-factor Xa activity after andexanet treatment and the percentage of patients with excellent or good hemostatic efficacy at 12 hours after the end of the infusion, with hemostatic efficacy adjudicated on the basis of prespecified criteria. ... The Andexanet Alfa, a Novel Antidote to the Anticoagulation Effects of Factor Xa Inhibitors (ANNEXA-4) study is a single-group cohort study"
+      },
+      {
+        "id": "E5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Table 2",
+        "quote": "Safety Population (N = 352) ... ≥1 Thrombotic event within 30 days† | 34 (10) | 11 | 11 | 12 ... Death within 30 days‡ | 49 (14) | 8 | 21 | 20 Cardiovascular cause | 35 | 7 | 15 | 13 Noncardiovascular cause | 12 | 1 | 5 | 6 Uncertain cause | 2 | 0 | 1 | 1 Restart of any anticoagulation§ | 220 (62) | 145 (41) | 46 (13) | 29 (8) ... Thrombotic event after restart | 8 (2) ... Restart of oral anticoagulation║ | 100 (28) | 31 (9) | 37 (11) | 32 (9) ... Thrombotic event after restart | 0"
+      },
+      {
+        "id": "E6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Results section (Safety Outcomes; Reinitiation of Anticoagulation and Thrombotic Events)",
+        "quote": "There were 34 patients (10%) with a thrombotic event during the 30-day follow-up period (Table 2). Of these patients, 11 had an event within 5 days after andexanet therapy, 11 had an event between 6 and 14 days, and 12 had an event between 15 and 30 days. Myocardial infarction occurred in 7 patients, ischemic stroke in 14, deep-vein thrombosis in 13, and pulmonary embolus in 5. ... There were 49 patients (14%) who died within 30 days after enrollment, 35 of cardiovascular causes, 12 of non-cardiovascular causes, and 2 of unknown causes. ... Factor Xa inhibitor therapy was immediately stopped in all patients at the time of enrollment. In the 30 days after andexanet treatment, 220 patients (62%) received at least one dose of either parenteral or oral anticoagulant therapy; of these patients, 8 (2%) had a thrombotic event after restarting anticoagulation. Of the 220 patients, 100 (28%) were restarted on oral anticoagulation during follow-up. No thrombotic events occurred after oral anticoagulation had been restarted (Table 2)."
+      },
+      {
+        "id": "E7",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Table 2 footnotes",
+        "quote": "*Thrombotic events that occurred on the day of restarting anticoagulation were considered to have occurred before the restart. ... ¶Included are thrombotic events that occurred in patients who never restarted anticoagulation."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Discussion section",
+        "quote": "The percentage of patients with excellent or good hemostatic efficacy at 12 hours, adjudicated according to prespecified criteria, was 82%, with consistent effects across all subgroups."
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Figure 2 caption",
+        "quote": "The study hypothesis was that the rate of excellent or good hemostatic efficacy would exceed 50% (indicated by the vertical dashed line). ... The four patients in the efficacy population who received edoxaban are not shown for the subgroup according to drug."
+      },
+      {
+        "id": "S3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Results section (Biomarker-Efficacy Correlation)",
+        "quote": "Overall, there was no significant relationship between hemostatic efficacy and a reduction in anti-factor Xa activity during andexanet treatment (Fig. 3). For patients with intracranial hemorrhage, the magnitude of the reduction in anti-factor Xa activity from baseline to nadir during treatment was a predictor of hemostatic efficacy, with an area under the ROC curve of 0.64 (95% CI, 0.53 to 0.74)."
+      },
+      {
+        "id": "S4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Discussion section",
+        "quote": "However, this relationship was not robust; in clinical practice, measurement of a change in anti-factor Xa activity is not likely to be useful for prediction of clinical response."
+      },
+      {
+        "id": "S5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Figure 1 and Figure 2 captions",
+        "quote": "(The 4 patients in the efficacy analysis who received edoxaban are not shown.) ... The four patients in the efficacy population who received edoxaban are not shown for the subgroup according to drug."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Methods section (Study Procedures and Data Collection)",
+        "quote": "Eligible, consenting patients received an andexanet bolus over a period of 15 to 30 minutes, followed by a 2-hour infusion of the drug. The following doses were used in the initial protocol: for all patients who had received apixaban and those who had received rivaroxaban more than 7 hours before bolus administration, the bolus dose was 400 mg over a period of 15 minutes and the infusion dose was 480 mg. For patients who had received enoxaparin, edoxaban, or a dose of rivaroxaban 7 hours or less before bolus administration or at an unknown time, the bolus dose was 800 mg over a period of 30 minutes and the infusion dose was 960 mg. With protocol amendment 4, there was a minor modification to this administration plan (see the Supplementary Appendix)."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "ANDEXXA label (DailyMed setid 2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c, v7, effective 2025-05-23), Section 2.1 (Dose; Table 1 and Table 2)",
+        "quote": "There are two dosing regimens (see Table 1 ). ... Low Dose 400 mg at a target rate of 30 mg/min 4 mg/min for 120 minutes (480 mg) ... High Dose 800 mg at a target rate of 30 mg/min 8 mg/min for 120 minutes (960 mg) ... Table 2: ANDEXXA Dose Based on Rivaroxaban or Apixaban Dose (Timing of Last Dose of FXa Inhibitor before ANDEXXA Initiation) FXa Inhibitor FXa Inhibitor Last Dose < 8 Hours or Unknown ≥ 8 Hours Rivaroxaban ≤ 10 mg Low Dose Low Dose > 10 mg or Unknown High Dose Apixaban ≤ 5 mg Low Dose > 5 mg or Unknown High Dose"
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "ANDEXXA label (DailyMed setid 2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c, v7, effective 2025-05-23), Section 1 (Indications and Usage)",
+        "quote": "ANDEXXA is indicated for patients treated with rivaroxaban or apixaban, when reversal of anticoagulation is needed due to life-threatening or uncontrolled bleeding. This indication is approved under accelerated approval based on the change from baseline in anti-FXa activity in healthy volunteers ... An improvement in hemostasis has not been established."
+      },
+      {
+        "id": "L3",
+        "doc": "label",
+        "locus": "ANDEXXA label (DailyMed setid 2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c, v7, effective 2025-05-23), Boxed Warning (Warning: Thromboembolic Risks, Ischemic Risks, Cardiac Arrest, and Sudden Deaths)",
+        "quote": "Treatment with ANDEXXA has been associated with serious and life-threatening adverse events, including: ( 5.1 ) • Arterial and venous thromboembolic events • Ischemic events, including myocardial infarction and ischemic stroke • Cardiac arrest • Sudden deaths"
+      },
+      {
+        "id": "L4",
+        "doc": "label",
+        "locus": "ANDEXXA label (DailyMed setid 2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c, v7, effective 2025-05-23), Section 2.4 (Restarting Anticoagulant Therapy)",
+        "quote": "To reduce the risk of thrombosis, resume anticoagulant therapy as soon as medically appropriate following treatment with ANDEXXA."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Methods section (Study Design and Oversight; Study Population)",
+        "quote": "This was a multicenter, prospective, open-label, single-group study. The Population Health Research Institute (PHRI) at McMaster University and the industry sponsor, Portola Pharmaceuticals, jointly designed the study, and both selected sites and supervised monitoring. ... Patients were enrolled at 63 centers in North America and Europe."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Methods section (Study Population)",
+        "quote": "Patients were enrolled from April 2015 through May 2018. From July 2016 through August 2017, only patients with intracranial hemorrhage were enrolled to enrich the study with these patients. After August 2017, patients with all types of bleeding except visible, musculoskeletal, or intraarticular bleeding were enrolled. Substantive amendments to the enrollment criteria during the trial are presented in the Supplementary Appendix."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Methods section (Statistical Analysis)",
+        "quote": "The efficacy analysis population included only patients who retrospectively met both of two criteria: baseline anti-factor Xa activity of at least 75 ng per milliliter (or ≥0.25 IU per milliliter for patients receiving enoxaparin) and confirmed major bleeding at presentation, as determined by the adjudication committee. Initially, a sample of 250 patients was planned, which would provide 80% power to show that the percentage of patients with excellent or good hemostatic efficacy was more than 50%. The sample was adjusted to 350 patients in protocol amendment 4 (January 2017)"
+      },
+      {
+        "id": "C5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Methods section (Study Design and Oversight)",
+        "quote": "An end-point adjudication committee assessed whether patients met criteria for major bleeding and adjudicated hemostatic efficacy as well as thrombotic events and cause of death (cardiovascular or not). A central core laboratory reviewed all computed tomography (CT) and magnetic resonance imaging (MRI) of the head."
+      },
+      {
+        "id": "C6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Methods section (Study Outcomes)",
+        "quote": "The primary safety outcomes were death, thrombotic events, and the development of antibodies to andexanet or to native factor X and factor Xa. Although some patients had their final safety visit completed up to 45 days after andexanet treatment, all analyses were censored at 30 days."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Supplementary Material section (funding statement)",
+        "quote": "Supported by Portola Pharmaceuticals."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC6699827; N Engl J Med 2019;380(14):1326-1335), Discussion section",
+        "quote": "The most important limitation of this trial is that it did not include a randomized comparison with a control group."
+      },
+      {
+        "id": "R1",
+        "doc": "letter",
+        "locus": "U.S. Food and Drug Administration, Federal Register notice, \"AstraZeneca AB: Determination That the License for ANDEXXA (Coagulation Factor Xa (Recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency\", 91 FR 79711, Doc. 2026-24603, published December 4, 2026, SUMMARY and DATES (page 79711)",
+        "quote": "FDA has determined that the biologics license for ANDEXXA was revoked for reasons of safety, purity or potency. ... DATES: Revoked as of December 23, 2025."
+      }
+    ]
+  },
+  "attract": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Median 52 years (IQR 41-62) vs 53 (43-62); 53 (42-62) overall.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Men",
+          "value": "205 (61) vs 221 (62).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Baseline Villalta score",
+          "value": "0-4 in 17% vs 19%; 5-9 in 34% vs 35%; 10-14 in 29% vs 26%; 15 or higher in 20% vs 19%.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Iliofemoral DVT",
+          "value": "DVT extending into the common femoral vein, iliac vein, or both in 195 (58) vs 196 (55); 391 (57) overall.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Previous VTE",
+          "value": "Previous deep-vein thrombosis or pulmonary embolism in 83 (25) vs 87 (25).",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Symptom duration",
+          "value": "Median 6 days (IQR 4-10) from start of symptoms to randomization.",
+          "src": [
+            "A1"
+          ]
+        },
+        {
+          "label": "Prerandomization anticoagulation",
+          "value": "Given in 314 (93) vs 331 (93): low-molecular-weight heparin 57% vs 62%, unfractionated heparin 32% vs 30%, rivaroxaban 5% vs 4%, warfarin 49% vs 57%.",
+          "src": [
+            "A1"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Post-thrombotic syndrome and other binary outcomes (modified intention-to-treat)",
+          "arms": [
+            "PCDT + anticoagulation (n=336)",
+            "Anticoagulation alone (n=355)"
+          ],
+          "unit": "no. of patients (%)",
+          "comparisons": [
+            "Risk ratio (95% CI)",
+            "P value"
+          ],
+          "rows": [
+            {
+              "label": "Post-thrombotic syndrome between 6 and 24 months (primary)",
+              "values": [
+                "157 (47)",
+                "171 (48)"
+              ],
+              "effects": [
+                "0.96 (0.82-1.11)",
+                "0.56"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Any post-thrombotic syndrome at 6 months (visit)",
+              "values": [
+                "78/291 (27)",
+                "113/285 (40)"
+              ],
+              "effects": [
+                "0.68 (0.53-0.86)",
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Any post-thrombotic syndrome at 24 months (visit)",
+              "values": [
+                "79/258 (31)",
+                "86/239 (36)"
+              ],
+              "effects": [
+                "0.85 (0.66-1.09)",
+                "—"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Moderate-to-severe post-thrombotic syndrome (secondary, prespecified)",
+              "values": [
+                "60 (18)",
+                "84 (24)"
+              ],
+              "effects": [
+                "0.73 (0.54-0.98)",
+                "0.04"
+              ],
+              "src": [
+                "E1",
+                "E3"
+              ]
+            },
+            {
+              "label": "Any treatment failure (secondary)",
+              "values": [
+                "158 (47)",
+                "176 (50)"
+              ],
+              "effects": [
+                "0.94 (0.80-1.09)",
+                "0.39"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Major bleeding, first 10 days",
+              "values": [
+                "6 (1.7)",
+                "1 (0.3)"
+              ],
+              "effects": [
+                "6.18 (0.78-49.2)",
+                "0.049"
+              ],
+              "src": [
+                "E1",
+                "E4"
+              ]
+            },
+            {
+              "label": "Major bleeding, total over 24 months",
+              "values": [
+                "19 (5.7)",
+                "13 (3.7)"
+              ],
+              "effects": [
+                "1.52 (0.76-3.01)",
+                "0.23"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Recurrent VTE, total over 24 months",
+              "values": [
+                "42 (12)",
+                "30 (8)"
+              ],
+              "effects": [
+                "1.47 (0.94-2.29)",
+                "0.09"
+              ],
+              "src": [
+                "E1",
+                "E4"
+              ]
+            },
+            {
+              "label": "Death, total over 24 months",
+              "values": [
+                "7 (2)",
+                "8 (2)"
+              ],
+              "effects": [
+                "0.89 (0.33-2.44)",
+                "0.83"
+              ],
+              "src": [
+                "E1"
+              ]
+            }
+          ],
+          "note": "Primary outcome: Villalta score of 5 or higher or an ulcer in the index leg at any time between 6 and 24 months. Risk ratios are stratum-adjusted. For secondary efficacy analyses, P of 0.01 or lower was the significance threshold, so the moderate-to-severe result (P=0.04) did not meet it; its CI is not adjusted for multiplicity. Primary result in the per-protocol analysis: risk ratio 0.94 (95% CI, 0.81 to 1.10); multiple-imputation sensitivity analysis: 0.89 (0.78 to 1.02). The 6-month visit showed less post-thrombotic syndrome with thrombolysis; the 12-, 18- and 24-month visits did not. Recurrent VTE over 24 months included 1 fatal pulmonary embolism at 6 months.",
+          "noteSrc": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "C4"
+          ]
+        },
+        {
+          "title": "Severity scores and quality of life",
+          "arms": [
+            "PCDT + anticoagulation",
+            "Anticoagulation alone"
+          ],
+          "unit": "mean ± SE",
+          "comparisons": [
+            "Between-group difference ± SE",
+            "P value"
+          ],
+          "rows": [
+            {
+              "label": "Villalta score at 6 months",
+              "values": [
+                "3.11±0.24",
+                "4.33±0.24"
+              ],
+              "effects": [
+                "−1.22±0.31",
+                "<0.001"
+              ],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "Villalta score at 24 months",
+              "values": [
+                "3.43±0.28",
+                "4.50±0.29"
+              ],
+              "effects": [
+                "−1.06±0.38",
+                "0.005"
+              ],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "VCSS at 6 months",
+              "values": [
+                "1.73±0.15",
+                "2.68±0.15"
+              ],
+              "effects": [
+                "−0.95±0.21",
+                "<0.001"
+              ],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "VCSS at 24 months",
+              "values": [
+                "1.87±0.18",
+                "2.42±0.19"
+              ],
+              "effects": [
+                "−0.55±0.26",
+                "0.03"
+              ],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "VEINES-QOL overall, change baseline to 24 months",
+              "values": [
+                "27.67±1.71",
+                "23.47±1.83"
+              ],
+              "effects": [
+                "4.20±2.39",
+                "0.08"
+              ],
+              "src": [
+                "E5"
+              ]
+            }
+          ],
+          "note": "Villalta scores range from 0 to 33 and VCSS from 0 to 27, higher meaning more severe. Mean Villalta scores were lower with thrombolysis at all visits between 6 and 24 months. The VCSS difference at 24 months (P=0.03) did not meet the 0.01 threshold for secondary efficacy analyses. Change in the general quality-of-life physical component score: difference 1.13±1.26, P=0.37.",
+          "noteSrc": [
+            "E5",
+            "E6",
+            "C4",
+            "E7"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Iliofemoral vs femoropopliteal DVT",
+          "value": "Thrombus extent (iliofemoral vs femoropopliteal) was a randomization stratification factor. Results by extent are in Figure S1 of the supplement, which was not available for this review, so no subgroup numbers are given here.",
+          "src": [
+            "C2",
+            "S1"
+          ]
+        },
+        {
+          "label": "Prespecified subgroups overall",
+          "value": "The results were similar in prespecified subgroups, except for a suggestion that patients 65 years of age or older were less likely to benefit from pharmacomechanical thrombolysis than younger patients (P=0.04 for the interaction). The authors note limited power to examine treatment effects within subgroups.",
+          "src": [
+            "S1",
+            "LM2"
+          ]
+        },
+        {
+          "label": "Discussion statement",
+          "value": "The Discussion says the primary finding was consistent across all prespecified subgroups, whereas the Results section notes the age interaction; the subgroup figure is not in the main text.",
+          "src": [
+            "S2",
+            "S1"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "Thrombolysis in the trial",
+          "text": "Alteplase (total amount under 35 mg) was delivered into the thrombus by infusion-first therapy (194, 58%), the AngioJet system (75, 22%), the Trellis system (50, 15%) or other methods (17, 5%). Infusion-first median total amount 21 mg (IQR 18-26). Stent placement in 82 of 297 patients who had additional endovascular methods.",
+          "src": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "label": "Anticoagulation and stockings",
+          "text": "Both groups received initial and long-term anticoagulant therapy consistent with published guidelines, including rivaroxaban when it became available, and knee-high compression stockings of 30 to 40 mm Hg. Any anticoagulant therapy at 30 days: 98% vs 98%; at 24 months: 48% vs 50%.",
+          "src": [
+            "D3",
+            "D2"
+          ]
+        },
+        {
+          "label": "Heparin during the procedure",
+          "text": "During the procedure, patients received twice-daily therapeutic low-molecular-weight heparin or unfractionated heparin infusions, reduced to 6 to 12 units per kilogram per hour (maximum 1000 units per hour) during alteplase infusions.",
+          "src": [
+            "D4"
+          ]
+        },
+        {
+          "label": "Label comparison",
+          "text": "No U.S. drug label comparison applies: the intervention is a catheter-based procedure, and anticoagulation was background therapy given under published guidelines rather than a tested drug regimen. The label comparison is therefore omitted.",
+          "src": [
+            "D3"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Design",
+          "value": "Phase 3, multicenter, randomized, open-label, assessor-blinded trial at 56 U.S. centers; 692 randomized from December 2009 through December 2014 (337 thrombolysis, 355 control). One thrombolysis-group patient without qualifying DVT was excluded from all analyses.",
+          "src": [
+            "C1",
+            "C3",
+            "C5"
+          ]
+        },
+        {
+          "label": "Eligibility",
+          "value": "Symptomatic proximal DVT involving the femoral, common femoral or iliac vein. Excluded: younger than 16 or older than 75 years, symptoms for more than 14 days, high bleeding risk, active cancer, established post-thrombotic syndrome.",
+          "src": [
+            "C5"
+          ]
+        },
+        {
+          "label": "Outcome assessment",
+          "value": "Assessed at 10 and 30 days and 6, 12, 18 and 24 months; clinical personnel assessing efficacy and adjudicators of safety and efficacy outcomes were unaware of treatment assignment.",
+          "src": [
+            "C6"
+          ]
+        },
+        {
+          "label": "Sample size",
+          "value": "692 for 80% power at a two-sided alpha of 0.05, assuming post-thrombotic syndrome in 30% of controls, a reduction to 20% or lower, and 10% loss to follow-up.",
+          "src": [
+            "C7"
+          ]
+        },
+        {
+          "label": "Thrombus removal",
+          "value": "Mean degree of thrombus removal 76% (mean Marder score 11.4 before and 2.7 after the procedure). Procedure performed at a median of 1 day after randomization.",
+          "src": [
+            "C8"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "National Heart, Lung, and Blood Institute grants U01-HL088476 and U01-HL088118, with supplemental funding from Boston Scientific and Covidien (now Medtronic); trial drug and additional funding from Genentech; companies had no role in design, conduct, analysis or reporting.",
+        "src": [
+          "F1",
+          "F2"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "The authors note a substantial number of missing post-thrombotic syndrome assessments; among 80 patients with none, two thirds were in the control group, which they say is likely to have underestimated the treatment effect. The imputation analysis gave similar findings.",
+          "src": [
+            "LM1",
+            "E2"
+          ]
+        },
+        {
+          "text": "Many patients had to be screened to reach the target sample, largely because patients who would not receive thrombolysis in practice were excluded, which could reduce generalizability.",
+          "src": [
+            "LM2"
+          ]
+        },
+        {
+          "text": "The procedure varied across patients and physicians, and patients were not randomized to specific methods, so methods cannot be compared directly.",
+          "src": [
+            "LM2"
+          ]
+        },
+        {
+          "text": "Most patients received warfarin, whereas DOACs are now frequently used; the authors state this change should not have affected post-thrombotic syndrome rates.",
+          "src": [
+            "LM2",
+            "LM3"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Table 1",
+        "quote": "Pharmacomechanical-Thrombolysis Group(N = 336) | Control Group(N = 355) | Total(N = 691) Median age (IQR) — yr | 52 (41–62) | 53 (43–62) | 53 (42–62) Male sex — no. (%) | 205 (61) | 221 (62) | 426 (62) ... 0–4 | 57 (17) | 69 (19) | 126 (18) 5–9 | 115 (34) | 124 (35) | 239 (35) 10–14 | 98 (29) | 94 (26) | 192 (28) ≥15 | 66 (20) | 66 (19) | 132 (19) ... Deep-vein thrombosis extends into common femoral vein, iliac vein, or both — no. (%) | 195 (58) | 196 (55) | 391 (57) Previous deep-vein thrombosis or pulmonary embolism — no. (%) | 83 (25) | 87 (25) | 170 (25) ... Median interval from start of symptoms of deep-vein thrombosis to randomization (IQR) — days | 6 (4–10) | 6 (4–9) | 6 (4–10) ... Prerandomization anticoagulant therapy — no. (%)¶‖ | 314 (93) | 331 (93) | 645 (93) Low-molecular-weight heparin | 180 (57) | 205 (62) | 385 (60) Unfractionated heparin | 99 (32) | 99 (30) | 198 (31) Rivaroxaban | 16 (5) | 11 (4) | 27 (4) ... Warfarin | 154 (49) | 179 (57) | 333 (52)"
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Randomization)",
+        "quote": "Randomization was stratified according to clinical center and thrombus extent (i.e., whether thrombosis involved the common femoral or iliac vein [iliofemoral deep-vein thrombosis] or not [femoropopliteal deep-vein thrombosis])."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Trial Organization)",
+        "quote": "We conducted a phase 3, multicenter, randomized, open-label, assessor-blinded, controlled clinical trial sponsored by the National Heart, Lung, and Blood Institute of the National Institutes of Health."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Results section (Characteristics of the Patients at Baseline)",
+        "quote": "From December 2009 through December 2014, a total of 692 patients underwent randomization (337 to the pharmacomechanical-thrombolysis group and 355 to the control group) (Fig. 1). One patient who was assigned to the pharmacomechanical-thrombolysis group was excluded from all analyses ... this patient was found not to have a qualifying deep-vein thrombosis."
+      },
+      {
+        "id": "C5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Patient Population)",
+        "quote": "Patients with symptomatic proximal deep-vein thrombosis involving the femoral, common femoral, or iliac vein (with or without other involved ipsilateral veins) were enrolled at 56 clinical centers in the United States. Patients were excluded if they were younger than 16 or older than 75 years of age, were pregnant, had had symptoms for more than 14 days, were at high bleeding risk, had active cancer, had established post-thrombotic syndrome"
+      },
+      {
+        "id": "C6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Treatment and Outcome Assessments)",
+        "quote": "Trial outcomes were assessed at 10 and 30 days and 6, 12, 18, and 24 months after randomization. The clinical personnel who performed assessments of efficacy outcomes and the adjudicators of safety and efficacy outcomes were unaware of the treatment assignments."
+      },
+      {
+        "id": "C7",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Statistical Analysis)",
+        "quote": "We estimated that the post-thrombotic syndrome would develop in 30% of the patients in the control group between 6 and 24 months1,27–29 and hypothesized that pharmacomechanical thrombolysis would reduce this percentage to 20% or lower.30–33 Assuming a 10% loss to follow-up, we calculated that 692 patients would be required in order for the trial to have 80% power to detect the hypothesized treatment effect at a two-sided α of 0.05."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Statistical Analysis)",
+        "quote": "The primary analysis was a modified intention-to-treat analysis that compared the cumulative proportion of patients who had development of the post-thrombotic syndrome within 24 months ... The treatment effects are summarized with the use of stratum-adjusted risk ratios and their corresponding 95% confidence intervals. ... To account for multiple testing, a two-sided P value of 0.01 or lower was considered to indicate statistical significance for the secondary efficacy analyses."
+      },
+      {
+        "id": "C8",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Results section (Protocol and Treatment Adherence)",
+        "quote": "Pharmacomechanical thrombolysis was performed at a median of 1 day after randomization. The mean degree of thrombus removal was 76% (mean pre-procedure Marder score, 11.4; mean postprocedure Marder score, 2.7; change, −8.7; 95% confidence interval [CI], −8.1 to −9.4; P<0.001)."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Table 3 and footnotes",
+        "quote": "Pharmacomechanical-Thrombolysis Group(N = 336) | Control Group(N = 355) | Risk Ratio (95% CI) | P Value ... Post-thrombotic syndrome between 6 and 24 mo* ... Total | 157 (47) | 171 (48) | 0.96 (0.82–1.11)† | 0.56 ... At 6 mo | 78/291 (27) | 113/285 (40) | 0.68 (0.53–0.86) ... At 24 mo | 79/258 (31) | 86/239 (36) | 0.85 (0.66–1.09) ... Any treatment failure‖ | 158 (47) | 176 (50) | 0.94 (0.80–1.09)† | 0.39¶ Moderate-to-severe post-thrombotic syndrome** | 60 (18) | 84 (24) | 0.73 (0.54–0.98)† | 0.04¶ ... First 10 days | 6 (1.7) | 1 (0.3) | 6.18 (0.78–49.2)§ | 0.049 Total over 24 mo | 19 (5.7) | 13 (3.7) | 1.52 (0.76–3.01)§ | 0.23 ... Recurrent venous thromboembolism ... Total over 24 mo | 42 (12) | 30 (8) | 1.47 (0.94–2.29)§ | 0.09 ... Death ... Total over 24 mo | 7 (2) | 8 (2) | 0.89 (0.33–2.44) | 0.83 ... *Data are the cumulative percentage of patients in whom the post-thrombotic syndrome (ulcer, Villalta score ≥5, or late endovascular procedure) developed at any time from 6 through 24 months. TABLE FOOTNOTE: †The estimate is from a Cochran–Mantel–Haenszel test with adjustment for the extent of deep-vein thrombosis and clinical center. ... ¶For the secondary efficacy analyses, a P value of 0.01 or lower was considered to indicate statistical significance. ... **Data are the cumulative percentage of patients with moderate or severe post-thrombotic syndrome (prespecified analysis), defined as a Villalta score of 10 or higher."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Results section (Post-Thrombotic Syndrome)",
+        "quote": "In the primary analysis, the post-thrombotic syndrome developed over the 24-month period in 157 of 336 patients (47%) assigned to the pharmacomechanical-thrombolysis group and in 171 of 355 patients (48%) assigned to the control group (risk ratio, 0.96; 95% CI, 0.82 to 1.11; P = 0.56) (Table 3). The findings were similar in a per-protocol analysis (151 of 325 patients who underwent pharmacomechanical thrombolysis and 169 of 350 who did not undergo pharmacomechanical thrombolysis; risk ratio, 0.94; 95% CI, 0.81 to 1.10) and in a sensitivity analysis with multiple imputation (risk ratio, 0.89; 95% CI, 0.78 to 1.02)"
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Secondary Efficacy and Safety Outcomes)",
+        "quote": "The proportion of patients with moderate-to-severe post-thrombotic syndrome (Villalta score, ≥10) was also assessed."
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Results section (Safety Outcomes)",
+        "quote": "Major bleeding within 10 days occurred in 6 patients (1.7%) assigned to the pharmacomechanical-thrombolysis group, as compared with 1 patient (0.3%) assigned to the control group (P = 0.049) (Table 3). ... Recurrent venous thromboembolism within 24 months occurred in 42 patients (12%) assigned to the pharmacomechanical-thrombolysis group (including 1 fatal pulmonary embolism at 6 months) and in 30 patients (8%) assigned to the control group (P = 0.09)."
+      },
+      {
+        "id": "E5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Table 4 and footnotes",
+        "quote": "Pharmacomechanical-Thrombolysis Group(N = 336) | Control Group(N = 355) | Between-Group Difference ... Villalta score† ... At 6 mo | 291 | 3.11±0.24 | 285 | 4.33±0.24 | −1.22±0.31 | <0.001 ... At 24 mo | 258 | 3.43±0.28 | 239 | 4.50±0.29 | −1.06±0.38 | 0.005 VCSS score†‡ ... At 6 mo | 289 | 1.73±0.15 | 279 | 2.68±0.15 | −0.95±0.21 | <0.001 ... At 24 mo | 235 | 1.87±0.18 | 214 | 2.42±0.19 | −0.55±0.26 | 0.03 ... PCS, baseline to 24 mo | 245 | 11.18±0.91 | 222 | 10.06±0.97 | 1.13±1.26 | 0.37 ... Overall, baseline to 24 mo | 249 | 27.67±1.71 | 226 | 23.47±1.83 | 4.20±2.39 | 0.08 ... *For the secondary efficacy analyses, a P value of 0.01 or lower was considered to indicate statistical significance. ... ‡The Venous Clinical Severity Score (VCSS) ranges from 0 to 27, with higher scores indicating more severe post-thrombotic syndrome."
+      },
+      {
+        "id": "E6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Results section (Secondary Efficacy Outcomes)",
+        "quote": "The severity of the post-thrombotic syndrome, as assessed by the mean Villalta score and mean Venous Clinical Severity Score, was significantly lower in the pharmacomechanical-thrombolysis group than in the control group at all visits between 6 and 24 months (P≤0.01 for the between-group comparison at each time point, with the exception of the comparison of the Venous Clinical Severity Score at 24 months, for which P=0.03) (Table 4)."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Results section (Post-Thrombotic Syndrome)",
+        "quote": "The results were similar in prespecified subgroups (Fig. S1 in the Supplementary Appendix), except for a suggestion that patients 65 years of age or older were less likely to benefit from pharmacomechanical thrombolysis than younger patients (P = 0.04 for the interaction)."
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Discussion section",
+        "quote": "this finding persisted in per-protocol analyses and was consistent across all prespecified subgroups."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Treatment and Outcome Assessments)",
+        "quote": "Recombinant tissue plasminogen activator (rt-PA) (alteplase [Activase, Genentech] at a dose of <35 mg) was delivered into the thrombus by one of three methods."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Table 2",
+        "quote": "Therapy at 30 days — no./total no. (%)‡ ... Any anticoagulant therapy | 314/321 (98) | 316/322 (98) ... Therapy at 24 mo — no./total no. (%)‡ ... Any anticoagulant therapy | 120/251 (48) | 117/236 (50) ... Infusion-first — no. (%) | 194 (58) | — Median rt-PA total dose (IQR) — mg | 21 (18–26) | — ... AngioJet — no. (%) | 75 (22) | — ... Trellis — no. (%) | 50 (15) | — ... Other — no. (%)¶ | 17 (5) | — ... 1 or more | 297 (88) | — ... Stent placement | 82/297 (28) | —"
+      },
+      {
+        "id": "D3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Treatment and Outcome Assessments)",
+        "quote": "Patients in each treatment group received initial and long-term anticoagulant therapy consistent with published guidelines, including the option of rivaroxaban when it became available, and were provided sized-to-fit, knee-high, elastic compression stockings providing 30 to 40 mm Hg of pressure (BSN Medical) at the 10-day follow-up visit and every 6 months."
+      },
+      {
+        "id": "D4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Treatment and Outcome Assessments)",
+        "quote": "During the procedure, patients received twice-daily subcutaneous injections of low-molecular-weight heparin in therapeutic doses or unfractionated heparin infusions (with the dose reduced to 6 to 12 units per kilogram of body weight per hour [maximum, 1000 units per hour] during rt-PA infusions)."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Supplementary Material section (funding statement)",
+        "quote": "Supported by grants from the National Heart, Lung, and Blood Institute (NHLBI) for the clinical coordinating center (U01-HL088476 to Washington University in St. Louis) and data coordinating center (U01-HL088118 to McMaster University, Hamilton, ON)"
+      },
+      {
+        "id": "F2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Trial Organization)",
+        "quote": "Boston Scientific and Covidien (now Medtronic) provided supplemental funding. The trial drug and additional funding were provided by Genentech. ... These companies played no role in the design or conduct of the trial or in the analysis or reporting of the data."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Discussion section (limitations)",
+        "quote": "There was a substantial number of missing assessments of the post-thrombotic syndrome. ... However, among the 80 patients with no post-thrombotic syndrome assessments, two thirds were in the control group, which is likely to have resulted in an underestimate of the treatment effect. Although the sensitivity analysis conducted with the use of methods to impute assessments of the post-thrombotic syndrome in these patients yielded findings similar to those in the primary analysis, the extent of incomplete follow-up is still a limitation of the trial."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Discussion section (limitations)",
+        "quote": "A large number of patients had to be screened in order to enroll our target sample; this largely reflects the exclusion of patients who would not receive pharmacomechanical thrombolysis in clinical practice (e.g., patients with a high bleeding risk), but it could reduce the generalizability of the trial. ... However, the trial had limited power to examine treatment effects within subgroups. Although many elements of pharmacomechanical thrombolysis were standardized, there was variation in how the procedure was performed, in order to accommodate patient-specific differences and physician preferences. We did not randomly assign patients to specific treatment methods, which precluded a direct comparison of outcomes among the methods. Finally, most patients received warfarin"
+      },
+      {
+        "id": "E7",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Methods section (Primary Efficacy Outcome)",
+        "quote": "The Villalta scale ranges from 0 to 33, with higher scores indicating more severe post-thrombotic syndrome"
+      },
+      {
+        "id": "LM3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC5763501; N Engl J Med 2017;377(23):2240-2252), Discussion section (limitations)",
+        "quote": "Finally, most patients received warfarin; although direct oral anticoagulants are now frequently used, this change should not have affected the rates of the post-thrombotic syndrome, since both types of anticoagulation are similarly effective at preventing recurrent deep-vein thrombosis."
+      }
+    ]
+  },
+  "home-pe": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Age",
+          "value": "Median 63.5 vs 62.3 years (Hestia vs sPESI); older than 80 years 18.8% vs 16.3%.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Women",
+          "value": "48.3% vs 48.0%.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Cancer and prior VTE",
+          "value": "Active cancer or remission under 1 year 15.1% vs 10.3%; history of cancer or active cancer 22.2% vs 18.7%; previous VTE 25.9% vs 26.3%.",
+          "src": [
+            "B2"
+          ]
+        },
+        {
+          "label": "Vital signs at baseline",
+          "value": "Systolic blood pressure under 100 mmHg 2.4% vs 1.0%; heart rate 110 b.p.m. or higher 18.2% vs 16.0%; oxygen saturation under 90% 5.9% vs 8.9%.",
+          "src": [
+            "B3"
+          ]
+        },
+        {
+          "label": "Right ventricle and biomarkers",
+          "value": "Right ventricular dilatation 22.4% vs 22.8% (assessed in 83% and 84%); high troponin 29.9% vs 27.2%; high BNP or NT-proBNP 19.3% vs 18.8%.",
+          "src": [
+            "B3"
+          ]
+        },
+        {
+          "label": "Anticoagulant (main treatment within 30 days)",
+          "value": "DOAC 72.6% vs 74.1%; vitamin K antagonist 5.1% vs 5.3%; low molecular weight or unfractionated heparin 18.3% vs 15.6%.",
+          "src": [
+            "B4",
+            "B7"
+          ]
+        },
+        {
+          "label": "Patients treated at home",
+          "value": "Mean age 57.9 vs 55.4 years; older than 80 years 6.9% vs 2.5%; active cancer or remission under 1 year 9.1% vs 4.8%; heart rate 110 b.p.m. or higher 11.3% vs 6.7%; DOAC 84.9% vs 87.3%; LMWH 9.8% vs 6.6%.",
+          "src": [
+            "B5",
+            "B6"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "30-day primary composite and home-treatment outcomes",
+          "arms": [
+            "Hestia strategy",
+            "sPESI strategy"
+          ],
+          "unit": "events/patients (%)",
+          "comparisons": [
+            "Adjusted absolute difference, % (CI)"
+          ],
+          "rows": [
+            {
+              "label": "Primary composite at day 30, per-protocol (main analysis)",
+              "values": [
+                "34/891 (3.82)",
+                "32/896 (3.57)"
+              ],
+              "effects": [
+                "+0.20 (90% CI −1.03 to 1.43); P=0.004 for noninferiority"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Primary composite at day 30, intention-to-treat",
+              "values": [
+                "38/966 (3.93)",
+                "33/978 (3.37)"
+              ],
+              "effects": [
+                "+0.49 (90% CI −0.71 to 1.68); P=0.008 in Table 4, P=0.0076 in text"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Actually treated at home (first secondary outcome, ITT)",
+              "values": [
+                "378/984 (38.4)",
+                "361/986 (36.6)"
+              ],
+              "effects": [
+                "+1.78 (95% CI −2.40 to 5.96); P=0.41"
+              ],
+              "src": [
+                "E4"
+              ]
+            },
+            {
+              "label": "Qualified for home treatment by the rule (second secondary outcome)",
+              "values": [
+                "388/984 (39.4)",
+                "477/986 (48.4)"
+              ],
+              "effects": [
+                "−8.91 (95% CI −13.3 to −4.56); no P value printed"
+              ],
+              "src": [
+                "E4"
+              ]
+            },
+            {
+              "label": "Treated at home among those qualified by the rule (applicability)",
+              "values": [
+                "343/388 (88.4)",
+                "309/477 (64.8)"
+              ],
+              "effects": [
+                "+25.3 (95% CI 19.5 to 31.1)"
+              ],
+              "src": [
+                "E4"
+              ]
+            }
+          ],
+          "note": "The primary composite was recurrent VTE, major bleeding or all-cause death at 30 days. Noninferiority was tested one-sided against a 2.5% absolute margin; the 90% CI upper limit is the one-sided 95% upper limit (1.43% per-protocol, 1.68% intention-to-treat), both below 2.5%, so noninferiority was met in both populations. The hypothesis that Hestia would send more patients home was not supported: the difference in patients actually treated at home was not significant (P=0.41). Hestia qualified fewer patients for home treatment, but more of those it qualified went home within 24 h. The paper prints P=0.0076 for the intention-to-treat noninferiority test in the Results text and P=0.008 in Table 4.",
+          "noteSrc": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "S5"
+          ]
+        },
+        {
+          "title": "Clinical events in the intention-to-treat population at days 30 and 90",
+          "arms": [
+            "Hestia strategy",
+            "sPESI strategy"
+          ],
+          "unit": "events/patients (%)",
+          "comparisons": [
+            "Adjusted absolute difference, % (95% CI)"
+          ],
+          "rows": [
+            {
+              "label": "Composite at day 30",
+              "values": [
+                "38/966 (3.93)",
+                "33/978 (3.37)"
+              ],
+              "effects": [
+                "+0.49 (−0.94 to 1.92)"
+              ],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "Recurrent VTE at day 30",
+              "values": [
+                "4/946 (0.42)",
+                "5/959 (0.52)"
+              ],
+              "effects": [
+                "+0.07 (−0.50 to 0.36)"
+              ],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "Major bleeding at day 30",
+              "values": [
+                "15/947 (1.58)",
+                "10/960 (1.04)"
+              ],
+              "effects": [
+                "+0.54 (−0.48 to 1.56)"
+              ],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "All-cause death at day 30",
+              "values": [
+                "22/966 (2.28)",
+                "19/978 (1.94)"
+              ],
+              "effects": [
+                "+0.28 (−0.78 to 1.35)"
+              ],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "Composite at day 90",
+              "values": [
+                "74/959 (7.72)",
+                "61/972 (6.28)"
+              ],
+              "effects": [
+                "+1.34 (−0.77 to 3.45)"
+              ],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "All-cause death at day 90",
+              "values": [
+                "51/959 (5.32)",
+                "38/972 (3.91)"
+              ],
+              "effects": [
+                "+1.24 (−0.40 to 2.90)"
+              ],
+              "src": [
+                "E5"
+              ]
+            },
+            {
+              "label": "Composite at day 14",
+              "values": [
+                "18/974 (1.85)",
+                "24/981 (2.45)"
+              ],
+              "effects": [
+                "−0.47 (−1.50 to 0.55)"
+              ],
+              "src": [
+                "E5"
+              ]
+            }
+          ],
+          "note": "Secondary outcomes; the paper prints no P values for these rows and does not say whether the CIs were adjusted for multiplicity. Every interval includes zero, so none of these differences was statistically significant; this is not a test of equivalence. Denominators exclude patients who withdrew consent or were lost to follow-up.",
+          "noteSrc": [
+            "E5",
+            "E6"
+          ]
+        },
+        {
+          "title": "Outcomes in patients treated at home",
+          "arms": [
+            "Hestia strategy (378 treated at home)",
+            "sPESI strategy (361 treated at home)"
+          ],
+          "unit": "events/patients (%)",
+          "comparisons": [
+            "Adjusted absolute difference, % (95% CI)"
+          ],
+          "rows": [
+            {
+              "label": "Composite at day 30",
+              "values": [
+                "5/375 (1.33)",
+                "4/359 (1.11)"
+              ],
+              "effects": [
+                "+0.19 (−1.15 to 1.52)"
+              ],
+              "src": [
+                "E7",
+                "E8"
+              ]
+            },
+            {
+              "label": "Recurrent VTE at day 30",
+              "values": [
+                "0/374 (–)",
+                "2/358 (0.56)"
+              ],
+              "effects": [
+                "−0.26 (−0.63 to 0.10)"
+              ],
+              "src": [
+                "E7"
+              ]
+            },
+            {
+              "label": "Major bleeding at day 30",
+              "values": [
+                "5/375 (1.33)",
+                "1/358 (0.28)"
+              ],
+              "effects": [
+                "+1.07 (−0.38 to 2.53)"
+              ],
+              "src": [
+                "E7"
+              ]
+            },
+            {
+              "label": "All-cause death at day 30",
+              "values": [
+                "1/375 (0.27)",
+                "1/359 (0.28)"
+              ],
+              "effects": [
+                "−0.01 (−0.36 to 0.35)"
+              ],
+              "src": [
+                "E7"
+              ]
+            },
+            {
+              "label": "Composite at day 90",
+              "values": [
+                "11/371 (2.96)",
+                "5/357 (1.40)"
+              ],
+              "effects": [
+                "+1.07 (−0.43 to 2.57)"
+              ],
+              "src": [
+                "E7"
+              ]
+            }
+          ],
+          "note": "Further assessment, not a primary or first secondary outcome; the trial was not formally powered for adverse events in home-treated patients. No fatal PE, recurrent non-fatal PE or haemodynamic collapse occurred in either home-treated arm. Four of the five non-fatal major bleedings were metro- or menorrhagia, all in women on a DOAC. All intervals include zero, so the differences were not statistically significant; this does not show equivalence.",
+          "noteSrc": [
+            "E7",
+            "E8",
+            "LM1"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "How each arm was operationalized",
+          "value": "Hestia: home qualification if all 11 criteria were negative (a positive criterion with a 24-h time window that improved within 24 h also qualified). sPESI: home qualification if the score was 0. In both arms the physician in charge could overrule the result for a major reason, with the patient's preference considered, and had to record a justification.",
+          "src": [
+            "S4",
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "label": "Physician override of the rule",
+          "value": "A negative Hestia rule was overruled in 3.4% (13/388): 10 patients refused home treatment and 3 had a contraindication to LMWH and DOAC. An sPESI of 0 was overruled in 28.5% (136/477), mostly for concomitant illness needing admission (96), social reasons (13) or specific PE treatment (13). A positive Hestia rule (0.5%, 3/596) and an sPESI of 1 or more (3.3%, 17/509) were overruled only because patients refused hospitalization.",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Designated for home treatment by the physician",
+          "value": "After override, 38.4% (378/984) in the Hestia arm and 36.3% (358/986) in the sPESI arm were designated for home treatment. Actually treated at home (discharged within 24 h) was 38.4% (378/984) and 36.6% (361/986).",
+          "src": [
+            "S1",
+            "E4",
+            "S5"
+          ]
+        },
+        {
+          "label": "Who went home",
+          "value": "Among home-treated patients, the Hestia arm had more patients older than 80 years (+4.72 points, 95% CI 1.31 to 8.14), with active cancer (+4.77), history of cancer (+8.55), chronic lung disease (+3.55) and heart rate 110 b.p.m. or higher (+4.63), because sPESI scores such patients above 0. The paper gives these differences in its Results text, citing a supplement table.",
+          "src": [
+            "S7",
+            "S6"
+          ]
+        },
+        {
+          "label": "Right ventricular dilatation",
+          "value": "The authors report that none of the 90 home-treated patients with right ventricular dilatation at presentation returned with haemodynamic deterioration or had PE recurrence or PE-related death; RV assessment was not compulsory and the trial was not designed to answer this question.",
+          "src": [
+            "S8"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "Anticoagulation in the trial",
+          "text": "Patients received therapeutic anticoagulation according to international guidelines, with the choice left to the physician in charge. The paper names no drug or dose.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "Drug classes used",
+          "text": "Main treatment within 30 days: DOAC 72.6% vs 74.1%; among home-treated patients, DOAC 84.9% vs 87.3% and LMWH 9.8% vs 6.6%.",
+          "src": [
+            "B4",
+            "B6"
+          ]
+        },
+        {
+          "label": "Current U.S. labels",
+          "text": "No label comparison is given: HOME-PE compares triage strategies, not anticoagulants, and reports no drug names or doses, so the XARELTO, ELIQUIS and LOVENOX labels are not applied here.",
+          "src": [
+            "D1",
+            "B4"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Design and sites",
+          "value": "International, randomized, open-label noninferiority trial in 26 hospitals (France 15, Belgium 5, the Netherlands 5, Switzerland 1); 18 (69%) university and 8 (31%) general hospitals. Before the study, 9 (35%) centres had very-low and 8 (31%) low experience with home treatment of PE.",
+          "src": [
+            "C1"
+          ]
+        },
+        {
+          "label": "Eligibility",
+          "value": "Age 18 or older with objectively confirmed acute symptomatic PE, presenting to the emergency department or just admitted to an observation unit. Excluded: PE diagnosed more than 24 h before enrolment, admission over 48 h, shock or hypotension (systolic blood pressure under 90 mmHg or a drop of 40 mmHg or more for over 15 min), or conditions precluding 30-day follow-up.",
+          "src": [
+            "C2",
+            "S5"
+          ]
+        },
+        {
+          "label": "Randomization and follow-up",
+          "value": "Central 1:1 randomization, stratified by hospital. Home-designated patients were to be discharged within 24 h of randomization. Each hospital set up a home-treatment pathway with a dedicated team and telephone service. Follow-up lasted 90 days, with contact within 3 days and at 14, 30 and 90 days. Events were adjudicated by a committee unaware of allocation.",
+          "src": [
+            "C3",
+            "C4",
+            "C9"
+          ]
+        },
+        {
+          "label": "Enrollment and analysis sets",
+          "value": "The paper prints 1975 patients included in the Abstract and 1974 randomized in the Results (2 January 2017 to 7 July 2019); four withdrew consent, leaving 984 and 986. The per-protocol main analysis had 891 and 896 patients after protocol deviations, opt-outs and losses to follow-up. Planned sample size: 1975.",
+          "src": [
+            "C5",
+            "C6",
+            "C7",
+            "C8"
+          ]
+        },
+        {
+          "label": "Testing plan",
+          "value": "Hierarchical: first, noninferiority of the primary composite (per-protocol, logistic regression adjusted for hospital organization regarding PE); then two-sided superiority tests of the two main secondary outcomes in the intention-to-treat population.",
+          "src": [
+            "E6",
+            "E3"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Grant from the French Health Ministry (PHRC-N-15-0480) and an unrestricted grant from the participating hospitals in the Netherlands; the sponsors had no role in design, analysis or manuscript preparation.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "The authors note that they chose a pragmatic design over an explanatory one, so the result reflects the rules as used with physician override, not the rules alone.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The authors note that the trial was not formally powered to compare adverse events among patients treated at home.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The authors note that every hospital set up a specific home-treatment pathway, which may be hard to organize without local experts, especially in community hospitals, and may have contributed to the low complication rate.",
+          "src": [
+            "LM1",
+            "LM2"
+          ]
+        },
+        {
+          "text": "The authors note that blinding was not feasible, so physicians may have used criteria from one rule when assessing patients in the other arm; they also note that some Hestia criteria leave room for interpretation.",
+          "src": [
+            "LM1",
+            "LM3"
+          ]
+        },
+        {
+          "text": "Derived here from the reported counts: the per-protocol population was 1787 patients (891 + 896), so 183 of the 1970 randomized patients who had not withdrawn consent were not in the main analysis. The Results text accounts for these 183: a protocol deviation in 162 patients, 9 patients who opted out and 12 lost to follow-up at day 30 (162 + 9 + 12 = 183). The Figure 1 caption lists 77 exclusions in the Hestia arm and 85 in the sPESI arm (77 + 85 = 162), all for protocol deviations, so the caption matches the 162 protocol deviations rather than all 183 patients not in the per-protocol analysis.",
+          "src": [
+            "X1",
+            "C8"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "B1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 3",
+        "quote": "Hestia strategy (N = 984) | sPESI strategy (N = 986) ... Age, years, median ± IQ | 63.5 ± 17.7 | 62.3 ± 17.5 >80 years, n (%) | 185 (18.8) | 161 (16.3) Female sex, n (%) | 475 (48.3) | 473 (48.0)"
+      },
+      {
+        "id": "B2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 3",
+        "quote": "Previous venous thrombo-embolism | 253 (25.9) | 257 (26.3) ... Active cancer or remission <1 year | 148 (15.1) | 101 (10.3) History of cancer or active cancer | 217 (22.2) | 183 (18.7) ... Chronic lung disease | 101 (10.3) | 92 (9.4) PE diagnosed during anticoagulation | 44 (4.5) | 40 (4.1)"
+      },
+      {
+        "id": "B3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 3 and footnotes",
+        "quote": "Systolic blood pressure <100 mmHg | 23 (2.4) | 10 (1.0) Heart rate ≥110 b.p.m. | 178 (18.2) | 157 (16.0) Oxygen saturation <90% | 57 (5.9) | 87 (8.9) Right ventricular dilatationa | 221 (22.4) | 225 (22.8) High level of troponin b | 294 (29.9) | 268 (27.2) High level of BNP or NT-proBNPc | 190 (19.3) | 187 (18.8) ... aRight ventricle/left ventricle >1 on computed tomography pulmonary angiography or on transthoracic echocardiography; assessed in 819 (83%) patients in the Hestia group and (84%) patients in the sPESI group."
+      },
+      {
+        "id": "B4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 3 and footnote d",
+        "quote": "Direct oral anticoagulant | 714 (72.6) | 731 (74.1) Vitamin K antagonist | 50 (5.1) | 52 (5.3) Low molecular weight or unfractionated heparin | 180 (18.3) | 154 (15.6) ... dMain anticoagulant treatment, i.e. drug prescribed ≥90% of the time, within 30 days following inclusion."
+      },
+      {
+        "id": "B5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 5",
+        "quote": "Age, years, mean ± SD | 57.9 ± 16.7 | 55.4 ± 15.5 >80 years, n (%) | 26 (6.9) | 9 (2.5) ... Active cancer or remission <1 year | 34 (9.1) | 17 (4.8) History of cancer or active cancer | 59 (15.9) | 28 (7.9) ... Heart rate ≥110 b.p.m. | 42 (11.3) | 24 (6.7)"
+      },
+      {
+        "id": "B6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 5 and footnote d",
+        "quote": "Direct oral anticoagulant treatment | 321 (84.9) | 315 (87.3) Vitamin K antagonist | 7 (1.9) | 12 (3.3) Low molecular weight heparin | 37 (9.8) | 24 (6.6) ... dMain anticoagulant treatment, i.e. drug prescribed ≥90% of the time, within 30 days following inclusion."
+      },
+      {
+        "id": "B7",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Results section (Patients)",
+        "quote": "A total of 72.6% of patients in the Hestia arm and 74.1% in the sPESI arm were treated with a direct oral anticoagulant."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 4 and footnotes",
+        "quote": "Main outcome In the per-protocol population | n° of patients with event/total n° of patients (%) | Adjusted absolute differencea (90% CI) | Composite of recurrent VTE, major bleeding and all-cause death at Day 30 | 34/891 (3.82) | 32/896 (3.57) | +0.20% (−1.03 to 1.43) | P = 0.004b In the intention-to-treat population |  |  |  | \nComposite of recurrent VTE, major bleeding and all-cause death at Day 30 | 38/966 (3.93) | 33/978 (3.37) | +0.49% (−0.71 to 1.68) | P = 0.008b ... aDifferences are expressed as absolute rate differences adjusted for hospital organization regarding PE. ... b P-value of one-sided non-inferiority analysis with a non-inferiority limit fixed to 2.5% in absolute risk difference."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Results section (Primary outcome and clinical events)",
+        "quote": "The 30-day primary composite outcome occurred in 3.82% (34/891) in the Hestia arm and in 3.57% (32/896) in the sPESI arm, for an adjusted absolute difference of 0.20% (upper limit of the one-sided 95% CI 1.43%; P = 0.004 for non-inferiority; Table 4). Similar results were observed in the overall intention-to-treat population: 3.93% (38/966) in the Hestia arm and 3.37% (33/978) in the sPESI arm, for an adjusted absolute difference of 0.49% (upper limit of the one-sided 95% CI 1.68%; P = 0.0076 for non-inferiority) (Table 4)."
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Statistical analysis)",
+        "quote": "The absolute risk difference of the primary outcome was calculated and the upper limit of the one-sided 95% confidence interval (CI), i.e. two-sided 90% CI, was compared with the pre-specified non-inferiority margin of 2.5%."
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 4 and footnotes",
+        "quote": "Rate of patients actually treated at home | 378/984 (38.4) | 361/986 (36.6) | +1.78% (−2.40 to 5.96) | P = 0.41c Rate of patients qualified for home treatment according to the rule | 388/984 (39.4) | 477/986 (48.4) | −8.91% (−13.3 to −4.56) | – ... Patients treated at home among qualified patients according to the rule | 343/388 (88.4) | 309/477 (64.8) | +25.3 % (19.5 to 31.1) ... c P-value of two-sided superiority analysis."
+      },
+      {
+        "id": "E5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 4",
+        "quote": "Clinical events at Day 14 |  |  |  | \nComposite of recurrent VTE, major bleeding and all-cause death | 18/974 (1.85) | 24/981 (2.45) | −0.47% (−1.50 to 0.55) ... Clinical events at Day 30 |  |  | \nComposite of recurrent VTE, major bleeding and all-cause death | 38/966 (3.93) | 33/978 (3.37) | +0.49% (−0.94 to 1.92) Recurrent VTE | 4/946 (0.42) | 5/959 (0.52) | +0.07% (−0.50 to 0.36) Major bleeding | 15/947 (1.58) | 10/960 (1.04) | +0.54% (−0.48 to 1.56) All-cause death | 22/966 (2.28) | 19/978 (1.94) | +0.28% (−0.78 to 1.35) Clinical events at Day 90 |  |  | \nComposite of recurrent VTE, major bleeding and all-cause death | 74/959 (7.72) | 61/972 (6.28) | +1.34% (−0.77 to 3.45) Recurrent VTE | 8/910 (0.88) | 13/934 (1.39) | −0.49% (−1.43 to 0.44) Major bleeding | 24/912 (2.63) | 15/937 (1.60) | +1.05% (−0.30 to 2.40) All-cause death | 51/959 (5.32) | 38/972 (3.91) | +1.24% (−0.40 to 2.90)"
+      },
+      {
+        "id": "E6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Statistical analysis)",
+        "quote": "Missing data were not imputed and no adjustment for competing risk of death was performed for the secondary outcomes, recurrent VTE, and major bleeding, when assessed as binary variables at 14, 30, or 90 days of follow-up. ... The analyses for the primary outcome and the two main secondary outcomes followed a hierarchical approach in three steps."
+      },
+      {
+        "id": "E7",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 6 and footnotes",
+        "quote": "Clinical events at Day 30 |  |  | \nComposite of recurrent VTE, major bleeding, and all-cause death | 5/375 (1.33) | 4/359 (1.11) | +0.19% (−1.15 to 1.52) Recurrent VTE | 0/374 (–) | 2/358 (0.56) | −0.26% (−0.63 to 0.10) Major bleeding | 5/375 (1.33) | 1/358 (0.28) | +1.07% (−0.38 to 2.53) All-cause death | 1/375 (0.27) | 1/359 (0.28) | −0.01% (−0.36 to 0.35) Clinical events at Day 90 |  |  | \nComposite of recurrent VTE, major bleeding, and all-cause death | 11/371 (2.96) | 5/357 (1.40) | +1.07% (−0.43 to 2.57) ... aDifferences are expressed as absolute rate differences adjusted for hospital organization regarding PE."
+      },
+      {
+        "id": "E8",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Results section (Patients treated at home)",
+        "quote": "Among patients treated at home, the 30-day primary composite outcome occurred in 1.33% (5/375) of patients assigned to the Hestia arm and in 1.11% (4/359) in patients assigned to the sPESI arm (adjusted absolute difference 0.19%, 95% CI −1.15 to 1.52; Table 6). No patient suffered from fatal PE, recurrent non-fatal PE, or haemodynamic collapse in either study arm. Four out of five non-fatal major bleedings were metro- or menorrhagia, all in women receiving direct oral anticoagulant treatment."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Results section (Second secondary outcome and selection for home treatment)",
+        "quote": "The negative Hestia rule was overruled in 3.4% of patients (13/388): 10 patients refused home treatment and 3 had a contra-indication to a low molecular weight heparin and a direct oral anticoagulant. A positive Hestia rule was overruled in 0.5% of patients (3/596): all those patients refused to be hospitalized. The sPESI of 0 points was overruled in 28.5% of patients (136/477): 96 patients had a concomitant illness necessitating hospitalization and 13 patients a social reason for hospitalization; 13 patients required specific PE treatment, including reperfusion therapy or vena cava filter insertion according to the physician-in-charge; 11 patients refused home treatment; and 3 patients had a contra-indication to low molecular weight heparin or direct oral anticoagulant. An sPESI of 1 point or more was overruled in 3.3% of patients (17/509): all 17 patients refused to be hospitalized. Therefore, 38.4% (378/984) of the patients in the Hestia arm and 36.3% (358/986) in the sPESI arm were designated by the physician-in-charge for home treatment (Figure 2)."
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 2 footnote",
+        "quote": "If the answer to all the questions is no, i.e. the Hestia rule is negative, patient qualification is home treatment. If the answer to one of the questions is yes, i.e. the Hestia rule is positive, patient qualification is in-hospital treatment."
+      },
+      {
+        "id": "S3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Table 1 footnote",
+        "quote": "If the sPESI score is 0 points, i.e. the patient classified as low 30-day risk of death, patient qualification is home treatment. If the sPESI score is >0, i.e. the patient classified as high 30-day risk of death, patient qualification is in-hospital treatment."
+      },
+      {
+        "id": "S4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Procedures)",
+        "quote": "In patients randomized to the Hestia group, the physician assessed the 11 criteria of the rule (Table 2) and patients qualified for home treatment if all criteria were negative. Patients in whom a positive criterion with a 24-h time window improved within 24 h, also qualified for home treatment. ... As per-protocol, the physician-in-charge could overrule the Hestia qualification. They assessed if there was a major reason requiring an overruling of the result of the Hestia rule and took into account the patient’s preference in a shared decision-making. ... In the patients randomized to the sPESI group, the physician assessed the six criteria of the index and patients qualified for home treatment if the sPESI was 0 points. ... As per-protocol, the physician-in-charge could overrule the sPESI qualification in the same way as performed in the Hestia arm."
+      },
+      {
+        "id": "S5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Outcomes)",
+        "quote": "The first secondary outcome was home treatment, strictly defined as patients discharged home within 24 h following randomization. ... The second secondary outcome was qualification for home treatment according to the allocated rule, i.e. patients meeting no criteria of the Hestia rule, or patients with an sPESI of 0 points. We further assessed and compared the rate of the 30-day composite outcome in patients treated at home. Lastly, we determined and compared the applicability of both triaging tools defined as the proportion of patients who left the hospital in the first 24 h after randomization among those who qualified for home treatment."
+      },
+      {
+        "id": "S6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Discussion section (Meaning of the study and comparison with other studies)",
+        "quote": "This overruling occurred in 28.5% of patients with an sPESI of 0 points, vs. in 3.4% of patients with a negative Hestia rule. As a result, the applicability of the Hestia rule was higher than that of the sPESI. ... The sPESI cannot be applied as a standalone rule to decide on the feasibility of home treatment. It requires an implicit assessment of medical or social conditions precluding home treatment."
+      },
+      {
+        "id": "S7",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Results section (Patients treated at home)",
+        "quote": "In the Hestia arm, the proportion of patients older than 80 years (absolute difference +4.72%, 95% CI 1.31 to 8.14), with active cancer (+4.77%, 95% CI 0.66 to 8.87), history of cancer (+8.55%, 95% CI 3.46 to 13.63), chronic lung disease (+3.55%, 95% CI 0.31 to 6.80), and heart rate ≥110 b.p.m. (+4.63%, 95% CI 0.38 to 8.89) was higher than in the sPESI arm (Supplementary material online, eTable S3)."
+      },
+      {
+        "id": "S8",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Discussion section (Meaning of the study and comparison with other studies)",
+        "quote": "However, none of the 90 patients, who had right ventricular dilatation at presentation and were treated at home, returned to the hospital because of haemodynamic deterioration or experienced a PE recurrence or PE-related death."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Procedures)",
+        "quote": "The patients received therapeutic anticoagulation according to international guidelines, the choice of which was left to the discretion of the physician-in-charge."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Trial design)",
+        "quote": "HOME-PE study was an international randomized open-label non-inferiority trial, to compare a triaging strategy based on the Hestia rule with a strategy based on the sPESI for home treatment of patients with acute PE. ... The trial was conducted in 26 hospitals from France (n = 15), Belgium (n = 5), the Netherlands (n = 5), and Switzerland (n = 1). Among them, 18 (69%) were university hospitals and 8 (31%) general hospitals. Prior to study initiation, 9 (35%) centres had a very-low level, 8 (31%) a low level, 5 (19%) an intermediate level and 4 (15%) a high level of experience in home treatment"
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Patients)",
+        "quote": "Patients presenting to the emergency department or just admitted in a clinical observation unit were eligible if they were 18 years or older, had objectively confirmed acute symptomatic PE ... Patients were excluded if PE had been diagnosed more than 24 h prior to enrolment, if they had been admitted for more than 48 h, had shock or hypotension (defined as a systolic blood pressure <90 mmHg or a systolic blood pressure drop by ≥40 mmHg for more than 15 min"
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Randomization)",
+        "quote": "Included patients were centrally randomized via a secure interactive web response system in a 1:1 ratio to one of the two triaging arms, with variable-size block stratification according to the hospital."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Procedures)",
+        "quote": "In both groups, patients designated for home treatment were to be discharged home within 24 h following randomization. In all participating hospitals, a specific patient pathway was set up prior to study initiation to organize home treatment. ... All patients were followed for 90 days. They were contacted within 3 days following randomization and at 14 ± 3, 30 ± 5, and 90 ± 15 days."
+      },
+      {
+        "id": "C5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Statistical analysis)",
+        "quote": "Considering this non-inferiority margin, a 5% rate of the primary outcome in each study arm,16 , 17 and a dropout rate of 5%, 1975 patients were needed to achieve an 80% power using a one-sided alpha level at 5%."
+      },
+      {
+        "id": "C6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Results section (Patients)",
+        "quote": "Between 2 January 2017 and 7 July 2019, 1974 patients were randomized. Four patients withdrew their consent after randomization, leaving 984 patients in the Hestia arm and 986 in the sPESI arm (Figure 1)."
+      },
+      {
+        "id": "C7",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Abstract (Methods and results)",
+        "quote": "From January 2017 through July 2019, 1975 patients were included."
+      },
+      {
+        "id": "C8",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Results section (Primary outcome and clinical events)",
+        "quote": "In the overall randomized population, a protocol deviation occurred in 162 patients, 9 patients opted out of the study and 12 patients were lost to follow-up at Day 30, leaving 891 patients in the Hestia arm and 896 in the sPESI arm for the per-protocol main analysis (Figure 1)."
+      },
+      {
+        "id": "C9",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Methods section (Outcomes)",
+        "quote": "All clinical events were adjudicated by an independent event adjudication committee, whose members were unaware of group assignments."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Funding section",
+        "quote": "This work was supported by a grant from the French Health Ministry (PHRC-N-15-0480) and by an unrestricted grant of the participating hospitals in the Netherlands. ... The sponsors had no role in the study design, analysis of the data or in the preparation of the manuscript."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Discussion section (Strengths and limitations of this study)",
+        "quote": "Our study also has limitations. First, we chose a pragmatic trial design over an explanatory design ... Second, HOME-PE was not formally powered to compare the rate of adverse events in the subgroups of patients treated at home, but the very low rate of complications reinforces the validity of using either triage tool. Third, participating hospitals had to set up a specific patient pathway for home treatment that may be difficult to organize in lack of local expert availability, especially in community hospitals. Finally, as a double-blind study design was not feasible, physicians may have incorporated some criteria of one rule when assessing patients randomized to the other one."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Discussion section (Implications for policy and practice)",
+        "quote": "One important feature is that all participating hospitals had set up a specific patient pathway based on local experts, to organize home treatment, with timely follow-up and clear instructions for discharged patients. This may have contributed to the low rate of complications."
+      },
+      {
+        "id": "LM3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Discussion section (Meaning of the study and comparison with other studies)",
+        "quote": "Moreover, some criteria of the Hestia rule, such as ‘high risk for bleeding’ and ‘medical or social reason for admission’, leave some room for the physician’s interpretation."
+      },
+      {
+        "id": "X1",
+        "doc": "arithmetic",
+        "locus": "Main (PMC full text, PMC8408662; Eur Heart J 2021;42(33):3146-3157), Derived from Table 4, the Results section and the Figure 1 caption (arithmetic note)",
+        "quote": "Between 2 January 2017 and 7 July 2019, 1974 patients were randomized. Four patients withdrew their consent after randomization, leaving 984 patients in the Hestia arm and 986 in the sPESI arm (Figure 1). ... In the overall randomized population, a protocol deviation occurred in 162 patients, 9 patients opted out of the study and 12 patients were lost to follow-up at Day 30, leaving 891 patients in the Hestia arm and 896 in the sPESI arm for the per-protocol main analysis (Figure 1). ... 77 patients were excluded from the per-protocol population in the Hestia arm ... 85 patients were excluded from the per-protocol population in the sPESI arm",
+        "arithmetic": "Per-protocol size 891 + 896 = 1787; randomized and not withdrawn 984 + 986 = 1970; not in the per-protocol analysis 1970 - 1787 = 183 (derived here, not reported by the paper). Figure 1 caption: 77 + 85 = 162 excluded, all for protocol deviations. Text: 162 protocol deviations, plus 9 opt-outs and 12 lost to follow-up; 162 + 9 + 12 = 183."
+      }
+    ]
+  },
+  "atis-nvaf": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Enrollment",
+          "value": "316 randomized (combination therapy 159, OAC monotherapy 157) at 41 sites in Japan; mean age 77.2 years, 28.5% women overall.",
+          "src": [
+            "A4",
+            "C1",
+            "C3"
+          ]
+        },
+        {
+          "label": "Index event",
+          "value": "Ischemic stroke or TIA 8 to 360 days before randomization (initially 15 to 180 days; widened from November 27, 2017). Median 21 days (IQR 13-46) from onset to randomization.",
+          "src": [
+            "A1",
+            "A2",
+            "A4"
+          ]
+        },
+        {
+          "label": "Age and sex by arm",
+          "value": "Mean 76.8 vs 77.7 years; women 29% vs 28% (combination vs monotherapy).",
+          "src": [
+            "A5"
+          ]
+        },
+        {
+          "label": "AF type",
+          "value": "Persistent 46% vs 50%; paroxysmal 54% vs 49%.",
+          "src": [
+            "A5"
+          ]
+        },
+        {
+          "label": "Atherosclerosis definition",
+          "value": "At least 1 of: carotid or intracranial artery stenosis of 50% or more in diameter (symptomatic or asymptomatic), prior carotid stenting or endarterectomy, prior symptomatic atherothrombotic or lacunar stroke, ischemic heart disease, or peripheral artery disease.",
+          "src": [
+            "A2"
+          ]
+        },
+        {
+          "label": "Atherosclerotic disease present",
+          "value": "Atherothrombotic or lacunar stroke 54% vs 57% (55% overall); intracranial artery stenosis 27% vs 38% (33% overall); carotid artery stenosis 23% vs 21% (22% overall); ischemic heart disease 15% vs 15%; peripheral artery disease 1% vs 3%. Two coexisting diseases: 17% vs 23%; 3 or more: 1% vs 6%.",
+          "src": [
+            "A5",
+            "A6"
+          ]
+        },
+        {
+          "label": "Index stroke subtype",
+          "value": "Cardioembolic 27% vs 32%; atherothrombotic 26% vs 26%; lacunar 26% vs 29%; TIA 7% vs 6%.",
+          "src": [
+            "A5"
+          ]
+        },
+        {
+          "label": "Stroke risk score",
+          "value": "CHADS2 score 4 in 53% vs 50%; score 5 in 16% vs 22%.",
+          "src": [
+            "A5"
+          ]
+        },
+        {
+          "label": "Key exclusions",
+          "value": "Recent myocardial infarction or acute coronary syndrome (within 12 months), recent coronary or vascular stent placement, and symptomatic intracranial or gastrointestinal bleeding within 6 months.",
+          "src": [
+            "A3"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Efficacy outcomes within 2 years (intention-to-treat)",
+          "arms": [
+            "Combination therapy (n=159)",
+            "OAC monotherapy (n=157)"
+          ],
+          "unit": "No. of patients; cumulative incidence, % (95% CI)",
+          "comparisons": [
+            "HR (95% CI); P (monotherapy as reference)"
+          ],
+          "rows": [
+            {
+              "label": "Ischemic cardiovascular events or major bleeding (primary)",
+              "values": [
+                "25; 17.8 (11.0-24.0)",
+                "28; 19.6 (12.7-26.0)"
+              ],
+              "effects": [
+                "0.91 (0.53-1.55); P=.64"
+              ],
+              "src": [
+                "E1",
+                "E2"
+              ]
+            },
+            {
+              "label": "Ischemic cardiovascular events (secondary)",
+              "values": [
+                "15; 11.1 (5.4-16.4)",
+                "20; 14.2 (8.1-19.9)"
+              ],
+              "effects": [
+                "0.76 (0.39-1.48); P=.41"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "All ischemic cardiovascular events (secondary)",
+              "values": [
+                "16; 11.8 (6.0-17.3)",
+                "20; 14.2 (8.1-19.9)"
+              ],
+              "effects": [
+                "0.81 (0.42-1.56); P=.53"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Ischemic stroke (secondary)",
+              "values": [
+                "12; 9.2 (3.9-14.2)",
+                "18; 13.0 (7.1-18.5)"
+              ],
+              "effects": [
+                "0.67 (0.32-1.39); P=.28"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "All-cause mortality (secondary)",
+              "values": [
+                "8; 5.6 (1.7-9.3)",
+                "10; 7.3 (2.8-11.7)"
+              ],
+              "effects": [
+                "0.81 (0.32-2.04); P=.65"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Myocardial infarction or cardiovascular death (secondary)",
+              "values": [
+                "2; 1.3 (0.0-3.1)",
+                "2; 1.8 (0.0-4.3)"
+              ],
+              "effects": [
+                "0.98 (0.14-6.97); P=.99"
+              ],
+              "src": [
+                "E1"
+              ]
+            },
+            {
+              "label": "Primary outcome, per-protocol set (151 vs 147)",
+              "values": [
+                "24; 17.6 (10.8-23.9)",
+                "24; 17.9 (11.0-24.2)"
+              ],
+              "effects": [
+                "1.00 (0.57-1.77); P=.50"
+              ],
+              "src": [
+                "E2"
+              ]
+            }
+          ],
+          "note": "This was a superiority comparison, not a noninferiority trial: no noninferiority margin is stated, and the sample size aimed to detect a risk reduction. The primary HR of 0.91 has a 95% CI from 0.53 to 1.55, which includes 1, so no difference was shown; a non-significant result is not evidence of equivalence. The primary test was 1-sided; the paper states that all other tests were 2-sided and unadjusted. The authors write that ischemic events tended to be lower with combination therapy, but each ischemic outcome CI includes 1. The primary outcome counted ISTH major bleeding together with cardiovascular death, ischemic stroke, myocardial infarction, systemic embolism, and ischemic events requiring urgent revascularization.",
+          "noteSrc": [
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6"
+          ]
+        },
+        {
+          "title": "Safety outcomes (treated set)",
+          "arms": [
+            "Combination therapy (n=159)",
+            "OAC monotherapy (n=156)"
+          ],
+          "unit": "No. of patients; cumulative incidence, % (95% CI)",
+          "comparisons": [
+            "HR (95% CI); P"
+          ],
+          "rows": [
+            {
+              "label": "ISTH major or clinically relevant nonmajor bleeding",
+              "values": [
+                "28; 19.5 (12.6-25.9)",
+                "12; 8.6 (3.8-13.2)"
+              ],
+              "effects": [
+                "2.42 (1.23-4.76); P=.008"
+              ],
+              "src": [
+                "S1"
+              ]
+            },
+            {
+              "label": "ISTH major bleeding",
+              "values": [
+                "13; 9.4 (4.3-14.2)",
+                "8; 5.6 (1.8-9.4)"
+              ],
+              "effects": [
+                "1.63 (0.68-3.94); P=.27"
+              ],
+              "src": [
+                "S1"
+              ]
+            },
+            {
+              "label": "Intracranial hemorrhage",
+              "values": [
+                "7; 5.2 (1.2-8.9)",
+                "5; 3.8 (0.4-6.9)"
+              ],
+              "effects": [
+                "1.39 (0.44-4.39); P=.57"
+              ],
+              "src": [
+                "S1"
+              ]
+            }
+          ],
+          "note": "Safety analysis used the treated set: one monotherapy patient withdrew consent before treatment, and one patient in each arm was analyzed by the treatment received. The major or clinically relevant nonmajor bleeding difference was statistically significant; the major bleeding and intracranial hemorrhage differences were not. Safety P values were 2-sided and unadjusted. The Adverse Events section prints intracranial hemorrhage as 7 of 159 (4%) and 5 of 156 (3%), while Table 3 prints cumulative incidences of 5.2% and 3.8% for the same counts.",
+          "noteSrc": [
+            "S1",
+            "S2",
+            "S3",
+            "E5"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Prespecified subgroups",
+          "value": "The authors report that the primary outcome did not differ significantly across predefined subgroups (age, sex, prior stroke or major bleeding, stenosis, risk factors, CHADS2 score, anticoagulant type, body weight, creatinine clearance). This was an exploratory analysis. The forest plot is in the supplement, which was not available, so subgroup numbers are not shown.",
+          "src": [
+            "G1"
+          ]
+        },
+        {
+          "label": "Sensitivity analyses",
+          "value": "Analyses excluding asymptomatic carotid or intracranial stenosis, or excluding lacunar stroke, gave results the authors describe as consistent with the main findings; details are in the supplement.",
+          "src": [
+            "G2"
+          ]
+        },
+        {
+          "label": "Per-protocol set",
+          "value": "Primary outcome 17.6% vs 17.9% (HR 1.00; 95% CI 0.57-1.77), similar to the intention-to-treat result.",
+          "src": [
+            "E2"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "In the trial",
+          "text": "The physician chose the anticoagulant and antiplatelet from a predefined list, at doses approved in Japan. Treatment began within 3 days after randomization and was planned for 2 years. Drug changes were allowed within the predefined list.",
+          "src": [
+            "D2"
+          ]
+        },
+        {
+          "label": "Anticoagulants used",
+          "text": "Warfarin 6% vs 6%; dabigatran 6% vs 9%; rivaroxaban 15% vs 17%; apixaban 38% vs 46%; edoxaban 35% vs 22%. DOAC dose category: standard 60% vs 62%, on-label reduced 31% vs 29%, off-label reduced 2% vs 3% (Japanese approved labeling). Specific milligram doses are not reported in the main text.",
+          "src": [
+            "D1"
+          ]
+        },
+        {
+          "label": "Antiplatelets in the combination arm",
+          "text": "Aspirin 52%, clopidogrel 31%, cilostazol 17%; 1 patient (1%) received none.",
+          "src": [
+            "D1",
+            "A6"
+          ]
+        },
+        {
+          "label": "Current U.S. label (apixaban, most used)",
+          "text": "For nonvalvular AF, the ELIQUIS label lists 5 mg twice daily for most patients, or 2.5 mg twice daily with at least two of age 80 or older, weight 60 kg or less, and serum creatinine 1.5 mg/dL or higher. The label notes that aspirin and other antiplatelet agents increase bleeding risk. The label comparison covers only the anticoagulant; antiplatelet labels were not compared.",
+          "src": [
+            "L1",
+            "L3",
+            "A6"
+          ]
+        },
+        {
+          "label": "Current U.S. label (rivaroxaban)",
+          "text": "For nonvalvular AF, the XARELTO label lists 20 mg once daily with the evening meal when CrCl is above 50 mL/min, and 15 mg once daily when CrCl is 50 mL/min or lower. The trial used doses approved in Japan, which the main text does not give in milligrams.",
+          "src": [
+            "L2",
+            "D2"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Design",
+          "value": "Investigator-initiated, multicenter, open-label, parallel-group phase IV randomized trial; 1:1 by minimization (sex, history of ischemic heart disease, history of acute ischemic stroke). No placebo, owing to funding constraints. Blinded independent central adjudication of events.",
+          "src": [
+            "C1",
+            "C2"
+          ]
+        },
+        {
+          "label": "Enrollment",
+          "value": "321 enrolled from April 6, 2017 to April 30, 2022; five ineligible patients excluded, leaving 316 randomized. The Abstract gives the study period as November 2016 to March 2025.",
+          "src": [
+            "C3"
+          ]
+        },
+        {
+          "label": "Sample size",
+          "value": "Planned maximum of 400 patients, with the maximum number of events set at 74, assuming 2-year event rates of 27% and 13%, 90% power and a 1-sided 2.5% significance level. The planning data came from a retrospective analysis (33% vs 19% over 2 years).",
+          "src": [
+            "C4",
+            "E6"
+          ]
+        },
+        {
+          "label": "Early termination",
+          "value": "An interim analysis for efficacy and futility was planned at 50% of the required events. The trial was terminated for futility at that interim analysis on July 18, 2023, with 316 patients randomized. Median follow-up was 707 days.",
+          "src": [
+            "C3",
+            "E6",
+            "A4"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Partially supported by the Japan Thrombosis Investigator-Initiated Research Program, funded by Bristol Myers Squibb and Pfizer. The funders had no role in design, conduct, analysis, manuscript preparation or the decision to publish.",
+        "src": [
+          "F1"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "The authors note that the open-label design may have influenced adherence, outcome reporting and physicians' decisions, although blinded adjudication attenuated this risk.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The authors note that physician choice of drug and dose among predefined options, and no screening for clopidogrel resistance, created heterogeneous interventions that might have affected internal validity.",
+          "src": [
+            "LM2"
+          ]
+        },
+        {
+          "text": "The authors note that stroke subtypes did not strictly follow TOAST criteria, and that data were not collected on whether AF was known before the index stroke or whether stroke occurred despite therapeutic anticoagulation.",
+          "src": [
+            "LM3"
+          ]
+        },
+        {
+          "text": "The authors note that only Japanese patients were enrolled, limiting generalizability, and that patients at particularly high bleeding risk may have been excluded because of earlier bleeding.",
+          "src": [
+            "LM4",
+            "LM5"
+          ]
+        },
+        {
+          "text": "The trial stopped for futility at the planned interim analysis with 316 of a planned maximum of 400 patients, and the primary outcome CI (0.53 to 1.55) is wide.",
+          "src": [
+            "C3",
+            "C4",
+            "E2"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "A1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Abstract (Design, Setting, and Participants)",
+        "quote": "Eligible patients had an ischemic stroke or transient ischemic attack within 8 to 360 days of onset, nonvalvular atrial fibrillation, and at least 1 manifestation of atherosclerotic cardiovascular disease (carotid or intracranial artery stenosis, noncardioembolic stroke, ischemic heart disease, or peripheral artery disease)."
+      },
+      {
+        "id": "A2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Methods section (Participants)",
+        "quote": "had at least 1 of the following atherosclerotic conditions: symptomatic or asymptomatic carotid artery stenosis (≥50% in diameter), symptomatic or asymptomatic intracranial artery stenosis (≥50% in diameter), a history of carotid artery stenting or carotid endarterectomy, a history of symptomatic atherothrombotic or lacunar stroke ... a history of ischemic heart disease, or a history of peripheral artery disease. Patients initially enrolled had stroke or TIA 15 to 180 days before randomization. From November 27, 2017, the range was expanded to 8 to 360 days"
+      },
+      {
+        "id": "A3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Methods section (Participants, key exclusion criteria)",
+        "quote": "Key exclusion criteria included myocardial infarction or acute coronary syndrome within the past 12 months; percutaneous coronary intervention with drug-eluting stents within the past 12 months or with bare-metal stents within the past 3 months; carotid, intracranial, or lower extremity stent placement within the past 3 months; symptomatic intracranial hemorrhage or gastrointestinal bleeding within the past 6 months"
+      },
+      {
+        "id": "A4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Results section (Trial Population)",
+        "quote": "90 female patients [28.5%]; mean [SD] age, 77.2 [7.4] years) were randomized into the combination therapy group (159 patients) or the OAC monotherapy group (157 patients) ... The median (IQR) duration from stroke onset to randomization was 21 days (13-46). The median (IQR) follow-up duration was 707 days (588-735)."
+      },
+      {
+        "id": "A5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Table 1 (baseline characteristics)",
+        "quote": "Age, mean (SD), y | 76.8 (7.5) | 77.7 (7.3) ... Female | 46 (29) | 44 (28) ... Persistent | 73 (46) | 79 (50) ... Paroxysmal | 86 (54) | 77 (49) ... Ischemic heart disease | 23 (15) | 24 (15) ... Peripheral artery disease | 2 (1) | 5 (3) ... Carotid artery stenosis | 36 (23) | 33 (21) ... Intracranial artery stenosis | 43 (27) | 60 (38) ... Atherothrombotic or lacunar stroke | 85 (54) | 89 (57) ... 2 | 27 (17) | 36 (23) ... ≥3 | 2 (1) | 9 (6) ... 4 | 84 (53) | 78 (50) ... 5 | 26 (16) | 34 (22) ... Cardioembolic | 43 (27) | 50 (32) ... Atherothrombotic | 42 (26) | 40 (26) ... Lacunar | 42 (26) | 45 (29) ... Transient ischemic attack | 11 (7) | 10 (6)"
+      },
+      {
+        "id": "A6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Results section (Trial Population)",
+        "quote": "The most common comorbid atherosclerotic disease was atherothrombotic or lacunar stroke (174 patients of 316 [55%]), followed by intracranial artery stenosis (103 [33%]), carotid artery stenosis (69 [22%]), and ischemic heart disease (47 [15%]). ... Warfarin was used in 6% of patients in each group, with the remaining 94% receiving direct OACs. Apixaban was the most prescribed anticoagulant (133 patients [42%]). Among patients in the combination therapy group, aspirin was used in 82 patients (52%), clopidogrel in 49 (31%), and cilostazol in 27 (17%)."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Table 1 (antithrombotic treatment)",
+        "quote": "Warfarin | 10 (6) | 9 (6) ... Dabigatran | 9 (6) | 14 (9) ... Rivaroxaban | 23 (15) | 27 (17) ... Apixaban | 61 (38) | 72 (46) ... Edoxaban | 56 (35) | 34 (22) ... Standard dose | 95 (60) | 97 (62) ... On-label reduced dose ... | 50 (31) | 46 (29) ... Off-label reduced dose ... | 3 (2) | 4 (3) ... Aspirin | 82 (52) | NA ... Clopidogrel | 49 (31) | NA ... Cilostazol | 27 (17) | NA ... None | 1 (1) | NA ... c Dosing categories were classified according to approved prescription information in Japan (eTable 1 in Supplement 2 )."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Methods section (Procedures)",
+        "quote": "The choice of specific anticoagulant and antiplatelet agents was at the discretion of the treating physician in accordance with a predefined protocol (eTable 1 in Supplement 2 ). The dose of each drug followed the standards approved in Japan. Treatment was initiated within 3 days after randomization and continued for 2 years. Changes in OACs or antiplatelet agents during the study were permitted if clinically indicated; however, such changes were limited to predefined drugs for each treatment group"
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Table 2 (primary and secondary efficacy outcomes)",
+        "quote": "Composite of ischemic cardiovascular events or major bleeding | 25 | 17.8 (11.0-24.0) | 28 | 19.6 (12.7-26.0) | 0.91 (0.53-1.55) | .64 ... All ischemic cardiovascular events | 16 | 11.8 (6.0-17.3) | 20 | 14.2 (8.1-19.9) | 0.81 (0.42-1.56) | .53 ... Ischemic cardiovascular events | 15 | 11.1 (5.4-16.4) | 20 | 14.2 (8.1-19.9) | 0.76 (0.39-1.48) | .41 ... Ischemic stroke | 12 | 9.2 (3.9-14.2) | 18 | 13.0 (7.1-18.5) | 0.67 (0.32-1.39) | .28 ... All-cause mortality | 8 | 5.6 (1.7-9.3) | 10 | 7.3 (2.8-11.7) | 0.81 (0.32-2.04) | .65 ... Myocardial infarction or cardiovascular death | 2 | 1.3 (0.0-3.1) | 2 | 1.8 (0.0-4.3) | 0.98 (0.14-6.97) | .99"
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Results section (Primary Outcome)",
+        "quote": "The primary outcome, a composite of ischemic cardiovascular events and major bleeding, occurred in 25 of 159 patients in the combination therapy group and 28 of 157 patients in the OAC monotherapy group ... (HR, 0.91; 95% CI, 0.53-1.55; P = .64; monotherapy as the reference group) ... In the per-protocol set, 24 of 151 patients in the combination therapy group (cumulative incidence, 17.6%; 95% CI, 10.8%-23.9%) and 24 of 147 patients in the OAC monotherapy group (cumulative incidence, 17.9%; 95% CI, 11.0%-24.2%) met the primary end point (HR, 1.00; 95% CI, 0.57-1.77; P = .50)"
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Methods section (Outcomes)",
+        "quote": "The primary outcome was a composite of ischemic cardiovascular events and major bleeding occurring within 2 years of randomization. Ischemic cardiovascular events included cardiovascular death, ischemic stroke, myocardial infarction, systemic embolism, and ischemic events requiring urgent revascularization. Major bleeding was defined according to the International Society of Thrombosis and Hemostasis (ISTH) criteria."
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Results section (Secondary Outcomes)",
+        "quote": "The incidence of ischemic events tended to be lower in the combination therapy group ( Table 2 )."
+      },
+      {
+        "id": "E5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Methods section (Statistical Analysis)",
+        "quote": "The primary end point was evaluated using a 1-sided log-rank test; all others were 2-sided and unadjusted."
+      },
+      {
+        "id": "E6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Methods section (Sample Size Calculation)",
+        "quote": "to detect a risk reduction in outcome events within 2 years, assuming event rates of 27% and 13% for each group, respectively, with a statistical power of 90% and an overall significance level of 2.5% (1-sided test). ... An interim analysis for efficacy and futility was planned at 50% of the required events."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Table 3 (safety outcomes)",
+        "quote": "ISTH major bleeding and clinically relevant non-major bleeding | 28 | 19.5 (12.6-25.9) | 12 | 8.6 (3.8-13.2) | 2.42 (1.23-4.76) | .008 ... ISTH major bleeding | 13 | 9.4 (4.3-14.2) | 8 | 5.6 (1.8-9.4) | 1.63 (0.68-3.94) | .27 ... Intracranial hemorrhage | 7 | 5.2 (1.2-8.9) | 5 | 3.8 (0.4-6.9) | 1.39 (0.44-4.39) | .57"
+      },
+      {
+        "id": "S2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Results section (Trial Population) and Figure 1 footnotes",
+        "quote": "One patient in the OAC monotherapy group withdrew consent before starting the assigned treatment and was excluded from the safety analysis. ... a One patient assigned to the monotherapy group received combination therapy and was therefore included in the combination therapy group for the safety analysis. b One patient assigned to the combination therapy group received anticoagulant monotherapy and was therefore included in the monotherapy group for the safety analysis."
+      },
+      {
+        "id": "S3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Results section (Adverse Events)",
+        "quote": "The most relevant hemorrhagic event was gastrointestinal bleeding (10 of 159 [6%] and 5 of 156 [3%] in the combination and monotherapy groups, respectively), followed by intracranial hemorrhage (7 of 159 [4%] and 5 of 156 [3%], respectively), nasal bleeding (6 of 159 [4%] and 0 of 156, respectively), and hematuria (3 of 159 [2%] and 0 of 156, respectively)."
+      },
+      {
+        "id": "G1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Results section (Primary Outcome); Methods section (Statistical Analysis)",
+        "quote": "A forest plot of the HRs for the primary outcome, stratified according to the predefined subgroups, is shown in eFigure 1 in Supplement 2 . The primary outcomes did not differ significantly across subgroups. ... the homogeneity of the treatment effects was exploratively evaluated with subgroups based on the following factors: age (<80 years vs ≥80 years); sex; a history of ischemic stroke and major bleeding; the prevalence of carotid or intracranial artery stenosis; hypertension, diabetes, dyslipidemia, and congestive heart failure; CHADS 2 score; anticoagulant drug (warfarin vs direct OAC); body weight (<60 kg vs ≥60 kg); and creatinine clearance"
+      },
+      {
+        "id": "G2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Results section (Sensitivity Analyses)",
+        "quote": "Sensitivity analyses excluding asymptomatic carotid and intracranial artery stenosis or lacunar stroke were conducted. All analyses yielded results consistent with the main findings (eFigures 3 and 4 in Supplement 2 )."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Methods section (Study Design)",
+        "quote": "The ATIS-NVAF trial was an investigator-initiated, multicenter, prospective, open-label, parallel-group phase IV randomized clinical trial conducted at 41 sites across Japan."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Methods section (Randomization and Masking)",
+        "quote": "randomly assigned to the OAC monotherapy group or the combination therapy group with a 1:1 allocation. Randomization was performed using a central web-based module using the Pocock-Simon minimization method, with adjustments for sex, history of ischemic heart disease, and history of acute ischemic stroke. The allocated treatment was open-label, and placebo agents were not used owing to funding constraints. All clinical events were adjudicated by a blinded independent central review committee."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Results section (Trial Population) and Abstract (Design, Setting, and Participants)",
+        "quote": "Between April 6, 2017, and April 30, 2022, a total of 321 patients were enrolled at 41 centers across Japan. Five patients who did not meet the eligibility criteria were excluded, and the remaining 316 patients ... The trial was terminated at the planned interim analysis for futility on July 18, 2023. ... conducted at 41 sites across Japan from November 2016 to March 2025."
+      },
+      {
+        "id": "C4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Methods section (Sample Size Calculation)",
+        "quote": "In a retrospective analysis of 277 patients with NVAF and ASCVD, combination therapy was associated with higher rates of ischemic cardiovascular events and major bleeding compared to OAC monotherapy (33% vs 19% over 2 years; log-rank P = .04). Based on this result, we planned to observe a maximum of 400 patients (equally sized groups, with the maximum number of events set at 74)"
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Article information section (Funding/Support)",
+        "quote": "Funding/Support: This study was partially supported by the Japan Thrombosis Investigator-Initiated Research Program, funded by Bristol Myers Squibb and Pfizer. Role of the Funder/Sponsor: The funders had no role in the design and conduct of the study; collection, management, analysis, and interpretation of the data; preparation, review, or approval of the manuscript; and decision to submit the manuscript for publication."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Limitations section",
+        "quote": "First, the open-label design of the study may have introduced bias, potentially influencing patient adherence, outcome reporting, and clinical decision-making by physicians. However, the use of blind adjudication of clinical events attenuated this risk."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Limitations section",
+        "quote": "Second, the use of specific OACs and antiplatelet agents among the predefined options, as well as their dosages, was left to the discretion of the treating physicians. Screening for clopidogrel resistance, including CYP2C19 genotyping, was not performed. ... this variability led to heterogeneity in the interventions, which might have affected the internal validity of the study."
+      },
+      {
+        "id": "LM3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Limitations section",
+        "quote": "Third, stroke subtypes in this study did not strictly follow the Trial of Org 10172 in Acute Stroke Treatment (TOAST) criteria because all patients had coexisting AF. ... In addition, we did not collect data on whether AF was diagnosed before the index stroke or whether patients experienced stroke despite therapeutic anticoagulation."
+      },
+      {
+        "id": "LM4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Limitations section",
+        "quote": "Finally, the trial enrolled only Japanese patients, limiting generalizability to populations with different genetic, environmental, or health care–related factors."
+      },
+      {
+        "id": "LM5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC12501853; JAMA Neurol 2025;82(12):1227-1234), Discussion section",
+        "quote": "In addition, patients at a particularly high risk of bleeding may have been excluded from enrollment because of prior bleeding events during the acute phase of stroke, potentially influencing our findings."
+      },
+      {
+        "id": "L1",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 2.1 (Reduction of Risk of Stroke and Systemic Embolism in Patients with Nonvalvular Atrial Fibrillation)",
+        "quote": "The recommended dose of ELIQUIS for most patients is 5 mg taken orally twice daily. The recommended dose of ELIQUIS is 2.5 mg twice daily in patients with at least two of the following characteristics: • age greater than or equal to 80 years • body weight less than or equal to 60 kg • serum creatinine greater than or equal to 1.5 mg/dL"
+      },
+      {
+        "id": "L2",
+        "doc": "label",
+        "locus": "XARELTO label (DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, v65, effective 2026-09-10), Section 2.1 (Table 1, Recommended Dosage in Adults)",
+        "quote": "Reduction in Risk of Stroke in Nonvalvular Atrial Fibrillation CrCl >50 mL/min 20 mg once daily Take with evening meal CrCl ≤50 mL/min ... 15 mg once daily Take with evening meal"
+      },
+      {
+        "id": "L3",
+        "doc": "label",
+        "locus": "ELIQUIS label (DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, v39, effective 2026-08-17), Section 5.2 (Bleeding)",
+        "quote": "Concomitant use of drugs affecting hemostasis increases the risk of bleeding. These include aspirin and other antiplatelet agents, other anticoagulants, heparin, thrombolytic agents"
+      }
+    ]
+  },
+  "amulet-ide": {
+    "detail": {
+      "baseline": [
+        {
+          "label": "Randomized",
+          "value": "1878 patients at 108 sites (1598 at 78 US centers, 280 at 30 centers outside the US): Amulet 934, Watchman 944. September 2016 to March 2019.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Screening",
+          "value": "2592 patients consented; the most common screen failure was left atrial appendage anatomy not suitable for one or both devices.",
+          "src": [
+            "B2"
+          ]
+        },
+        {
+          "label": "Age and sex",
+          "value": "Average age 75 years; a majority were men. The paper says baseline characteristics were well matched; per-arm values are in Table 2, which is an image and not in the text.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Stroke and bleeding risk",
+          "value": "Average CHA2DS2-VASc 4.5 and 4.7; average HAS-BLED 3.2 and 3.3 (the text does not say which value belongs to which arm). History of stroke in about 20%.",
+          "src": [
+            "B1"
+          ]
+        },
+        {
+          "label": "Eligibility",
+          "value": "Age 18 or older, nonvalvular atrial fibrillation, CHADS2 2 or more or CHA2DS2-VASc 3 or more; suitable for anticoagulation for 6 months, as required by the Watchman directions for use.",
+          "src": [
+            "B3"
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "title": "Primary and secondary end points (Amulet vs Watchman)",
+          "arms": [
+            "Amulet occluder",
+            "Watchman device"
+          ],
+          "unit": "% (Kaplan-Meier rates for safety and effectiveness)",
+          "comparisons": [
+            "Difference (95% CI)"
+          ],
+          "rows": [
+            {
+              "label": "Primary safety at 12 months: procedure-related complications, all-cause death or major bleeding (per-protocol)",
+              "values": [
+                "14.5",
+                "14.7"
+              ],
+              "effects": [
+                "–0.14 (–3.42 to 3.13); P<0.001 for noninferiority; P=0.47 for superiority"
+              ],
+              "src": [
+                "E1",
+                "E4",
+                "E8"
+              ]
+            },
+            {
+              "label": "Primary effectiveness at 18 months: ischemic stroke or systemic embolism (intention-to-treat)",
+              "values": [
+                "2.8",
+                "2.8"
+              ],
+              "effects": [
+                "0.00 (–1.55 to 1.55); P<0.001 for noninferiority; P=0.50 for superiority"
+              ],
+              "src": [
+                "E2",
+                "E4",
+                "E8"
+              ]
+            },
+            {
+              "label": "Primary mechanism of action: successful device-based occlusion at 45 days (residual jet 5 mm or less)",
+              "values": [
+                "98.9",
+                "96.8"
+              ],
+              "effects": [
+                "2.03 (0.41 to 3.66); P<0.001 for noninferiority; P=0.003 for superiority"
+              ],
+              "src": [
+                "E3",
+                "E4"
+              ]
+            },
+            {
+              "label": "Secondary: all stroke, systemic embolism or cardiovascular/unexplained death at 18 months (noninferiority)",
+              "values": [
+                "5.6",
+                "7.7"
+              ],
+              "effects": [
+                "–2.12 (–4.45 to 0.21); P<0.001 for noninferiority"
+              ],
+              "src": [
+                "E7",
+                "E4"
+              ]
+            },
+            {
+              "label": "Secondary: major bleeding at 18 months (superiority)",
+              "values": [
+                "11.6",
+                "12.3"
+              ],
+              "effects": [
+                "P=0.32; superiority not met"
+              ],
+              "src": [
+                "E7",
+                "E4"
+              ]
+            },
+            {
+              "label": "Major bleeding within the 12-month safety result (component)",
+              "values": [
+                "10.6",
+                "10.0"
+              ],
+              "effects": [
+                "No interval printed"
+              ],
+              "src": [
+                "E1",
+                "E4"
+              ]
+            },
+            {
+              "label": "All-cause death within the 12-month safety result (component)",
+              "values": [
+                "3.9",
+                "5.1"
+              ],
+              "effects": [
+                "No interval printed"
+              ],
+              "src": [
+                "E1",
+                "E4"
+              ]
+            },
+            {
+              "label": "Procedure-related complications (component of safety)",
+              "values": [
+                "4.5",
+                "2.5"
+              ],
+              "effects": [
+                "No interval printed"
+              ],
+              "src": [
+                "P2"
+              ]
+            }
+          ],
+          "note": "Noninferiority margins (Methods): 5.8% for primary safety, 3.2% for primary effectiveness, 3% for occlusion. For safety, the 95% CI upper limit 3.13 is below 5.8; for effectiveness, 1.55 is below 3.2; for occlusion (difference in favor of Amulet), the lower limit 0.41 lies above zero, so it also lies above a −3% boundary, and superiority was met (P=0.003); the paper does not state the direction of the 3% margin, but the conclusion does not depend on it. All 3 primary end points had to be met for the trial to succeed; the 5 secondary end points were then tested with the Hochberg procedure. The secondary composite interval (upper limit 0.21) includes zero, so that result shows noninferiority, not superiority. The safety components (major bleeding, death, procedural complications) have no printed intervals, and the paper calls major bleeding and death similar between groups.",
+          "noteSrc": [
+            "E1",
+            "E2",
+            "E3",
+            "E5",
+            "E6",
+            "E7"
+          ]
+        },
+        {
+          "title": "Key descriptive end points at 18 months (descriptive; no intervals or tests printed)",
+          "arms": [
+            "Amulet occluder",
+            "Watchman device"
+          ],
+          "unit": "%",
+          "comparisons": [
+            "Comparison"
+          ],
+          "rows": [
+            {
+              "label": "Device-related thrombosis",
+              "values": [
+                "3.3",
+                "4.5"
+              ],
+              "effects": [
+                "Descriptive; the paper says rates were similar"
+              ],
+              "src": [
+                "K1"
+              ]
+            },
+            {
+              "label": "Transient ischemic attack",
+              "values": [
+                "1.6",
+                "1.4"
+              ],
+              "effects": [
+                "Descriptive; the paper says rates were similar"
+              ],
+              "src": [
+                "K1"
+              ]
+            },
+            {
+              "label": "Hemorrhagic stroke",
+              "values": [
+                "0.3",
+                "0.7"
+              ],
+              "effects": [
+                "Descriptive; the paper says rates were similar"
+              ],
+              "src": [
+                "K1"
+              ]
+            }
+          ],
+          "note": "These are descriptive end points, not tested for noninferiority or superiority. Most device-related thrombi were found at scheduled visits, and most patients were on antiplatelet therapy when the thrombus was first identified. In the Watchman group, 2 patients with device-related thrombosis had an ischemic stroke or systemic embolism; in the Amulet group, none did.",
+          "noteSrc": [
+            "K1"
+          ]
+        }
+      ],
+      "subgroups": [
+        {
+          "label": "Prespecified subgroups",
+          "value": "The paper reports no evidence that differences between groups varied across subgroup strata for any primary end point; the forest plots are in the supplement, which was not available.",
+          "src": [
+            "S1"
+          ]
+        },
+        {
+          "label": "Procedural success",
+          "value": "Implant attempted as assigned in 915 (Amulet) and 916 (Watchman). Device success 98.4% vs 96.4%; technical success 97.2% vs 95.3%; procedural success 96.0% vs 94.5%. Unsuitable anatomy caused fewer unsuccessful implants with Amulet (9 vs 30).",
+          "src": [
+            "P1"
+          ]
+        },
+        {
+          "label": "Procedure-related complications",
+          "value": "Higher with Amulet (4.5% vs 2.5%), largely pericardial effusion and device embolization. Pericardial effusions resolved without sequelae in all cases; none needed emergency surgery or caused death. Complications occurred early in implanters' Amulet experience.",
+          "src": [
+            "P2",
+            "P3"
+          ]
+        },
+        {
+          "label": "Peri-device leak",
+          "value": "Successful occlusion allowed a residual jet of 5 mm or less. Complete occlusion (no residual jet) was 63.0% with Amulet vs 46.1% with Watchman. The authors say the clinical significance of closure differences needs longer follow-up.",
+          "src": [
+            "E3",
+            "E4",
+            "LM2"
+          ]
+        },
+        {
+          "label": "Device-related thrombosis",
+          "value": "3.3% vs 4.5% at 18 months (descriptive). The authors note the rates were similar despite less postprocedure anticoagulation in the Amulet group.",
+          "src": [
+            "K1",
+            "K2"
+          ]
+        }
+      ],
+      "dosing": [
+        {
+          "label": "After Amulet implant",
+          "text": "Discharged on aspirin plus clopidogrel or aspirin plus oral anticoagulation, at the investigator's discretion: 75.7% left on aspirin and clopidogrel and 20.0% on anticoagulation plus aspirin.",
+          "src": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "label": "After Watchman implant",
+          "text": "Patients assigned to and implanted with the Watchman device received aspirin plus warfarin per the device directions for use; 82.0% were discharged on warfarin plus aspirin. The Introduction states that Watchman requires 6 weeks of postprocedural anticoagulation.",
+          "src": [
+            "D1",
+            "D2",
+            "D3"
+          ]
+        },
+        {
+          "label": "From day 45 and month 6",
+          "text": "When occlusion was confirmed by TEE (residual jet 5 mm or less) at 45 days, oral anticoagulation was stopped for all patients, who were then to receive aspirin and clopidogrel until 6 months, when clopidogrel was stopped and aspirin continued indefinitely. From the 9-month visit onward, about 85% in both groups were on single-antiplatelet therapy.",
+          "src": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "label": "Current U.S. labels",
+          "text": "The Amulet and Watchman occluders are devices, not drugs, and have no DailyMed drug label, so no label comparison is given. The regimens above are those the paper reports.",
+          "src": [
+            "D1"
+          ]
+        }
+      ],
+      "conduct": [
+        {
+          "label": "Design",
+          "value": "Multicenter, open-label, randomized controlled trial; 1:1 allocation stratified by site. Adverse events were adjudicated by a blinded independent committee; an independent core laboratory read the TEE images.",
+          "src": [
+            "C1",
+            "C2",
+            "B3"
+          ]
+        },
+        {
+          "label": "Implanter experience",
+          "value": "All implanters had previous Watchman experience; implanters outside the US were more experienced with Amulet. US implanters could implant up to 3 roll-in Amulet patients each; roll-in patients are not part of the reported main cohort.",
+          "src": [
+            "C1"
+          ]
+        },
+        {
+          "label": "Sample size",
+          "value": "Planned: 1746 for safety (15% assumed rate), 1878 for effectiveness (4.2%), 1258 for occlusion; 90% power, 2.5% significance level. 1878 were randomized.",
+          "src": [
+            "E5",
+            "B1"
+          ]
+        },
+        {
+          "label": "Data cut",
+          "value": "Data collection for this analysis ended on October 26, 2020.",
+          "src": [
+            "C3"
+          ]
+        }
+      ],
+      "funding": {
+        "text": "Funded by Abbott, which designed the trial and was responsible for selecting and monitoring sites, data management and data analysis.",
+        "src": [
+          "F1",
+          "F2"
+        ]
+      },
+      "limitations": [
+        {
+          "text": "The authors note many exclusion criteria and many excluded patients, which may limit generalizability.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The authors note that the echocardiographic core laboratory was not blinded, and that the comparator was the first-generation Watchman device, not Watchman FLX.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The authors note that death as a competing risk for the primary effectiveness end point was not accounted for in the time-to-event analyses.",
+          "src": [
+            "LM1"
+          ]
+        },
+        {
+          "text": "The authors note that it is unknown which antithrombotic regimen best balances stroke and bleeding risk and device-related thrombosis.",
+          "src": [
+            "LM1"
+          ]
+        }
+      ]
+    },
+    "sourceNotes": [
+      {
+        "id": "B1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Patient Characteristics)",
+        "quote": "From September 2016 through March 2019, a total of 1878 patients (1598 at 78 US centers and 280 at 30 centers outside the US) at 108 sites were randomly assigned to receive either an Amulet occluder (934) or Watchman device (944). Baseline characteristics were well-matched between groups (Table 2). The average age was 75 years, and a majority were men. Patients had a high risk for stroke and bleeding as reflected by the average CHA2DS2-VASc (4.5 and 4.7) and HAS-BLED (3.2 and 3.3). History of stroke was present in ≈20% of patients."
+      },
+      {
+        "id": "B2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Patient Characteristics)",
+        "quote": "A total of 2592 patients were consented in the Amulet IDE trial (Figure 1). The most common reason for screen failure was LAA anatomy not being appropriate for one or both devices."
+      },
+      {
+        "id": "B3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Methods section",
+        "quote": "Patients were randomly assigned in a 1:1 ratio to undergo percutaneous LAAO with the Amulet occluder (Abbott) or the Watchman device (Boston Scientific) ... Eligible patients were ≥18 years of age with documented paroxysmal, persistent, or permanent nonvalvular atrial fibrillation and were at increased risk of stroke or systemic embolism defined as CHADS2 score ≥2 or a CHA2DS2-VASc score of ≥3. ... As required by the directions for use for the Watchman device, patients had to be suitable for anticoagulation therapy for 6 months and have appropriate rationale to seek a nonpharmacological alternative."
+      },
+      {
+        "id": "E1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Primary and Secondary End Points)",
+        "quote": "The rate for the primary safety end point was 14.5% for the Amulet occluder and 14.7% for the Watchman device (Figure 3A; difference, –0.14 [95% CI, –3.42 to 3.13]; P<0.001 for noninferiority, P=0.47 for superiority). Similar results were observed for the as-attempted analysis (Table S8 in the Supplemental Material). Major bleeding and all-cause death were similar between groups (10.6% versus 10.0% and 3.9% versus 5.1%, respectively)."
+      },
+      {
+        "id": "E2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Primary and Secondary End Points)",
+        "quote": "The rate for the primary effectiveness end point was 2.8% for both groups (Figure 3B; difference, 0.00 [95% CI, –1.55 to 1.55]; P<0.001 for noninferiority, P=0.50 for superiority). The rates of ischemic stroke and systemic embolism were comparable between groups. Similar results were observed for the per-protocol analysis (Table S8 in the Supplemental Material). The ischemic stroke rate was 1.67%/y for the Amulet occluder and 1.94%/y for the Watchman device."
+      },
+      {
+        "id": "E3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Primary and Secondary End Points)",
+        "quote": "Successful device-based LAA occlusion was observed in 98.9% of patients with the Amulet occluder and 96.8% of patients with the Watchman device (Figure 3C; difference, 2.03 [95% CI], 0.41–3.66]; P<0.001 for noninferiority, P=0.003 for superiority). Complete occlusion (ie, no residual jet around the device) was observed in 63.0% of patients with the Amulet occluder and 46.1% of patients with the Watchman device (Figure S1 in the Supplemental Material)."
+      },
+      {
+        "id": "E4",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Methods section (End Points)",
+        "quote": "The primary safety end point was a composite of procedure-related complications, all-cause death, or major bleeding7 through 12 months. The primary effectiveness end point was a composite of ischemic stroke or systemic embolism through 18 months. The primary mechanism of action end point was successful device-based LAA occlusion (residual jet around the device ≤5 mm) assessed by an independent core laboratory on TEE at the 45-day visit. Prespecified secondary end points included (1) a composite of all stroke (ischemic or hemorrhagic), systemic embolism, or cardiovascular/unexplained death at 18 months (noninferiority); (2) major bleeding at 18 months (superiority); (3) superiority test of the primary mechanism of action end point; (4) superiority test of the primary safety end point; and (5) superiority test of the primary effectiveness end point"
+      },
+      {
+        "id": "E5",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Methods section (Statistical Analysis)",
+        "quote": "Assuming a composite event rate of 15% in both groups for the primary safety end point, the sample size required to provide 90% power to reject a noninferiority margin of 5.8% at the 2.5% significance level was 1746 patients. The prespecified primary analysis of the primary safety end point was based on the per-protocol population. ... Assuming a composite event rate of 4.2% in both groups for the primary effectiveness end point, the sample size required to provide 90% power to reject a noninferiority margin of 3.2% at the 2.5% significance level was 1878 patients. The prespecified primary analysis of the primary effectiveness end point was based on the intention-to-treat population. ... Assuming a device-based LAA occlusion rate of 96% for the Amulet occluder and 95% for the Watchman device, the sample size required to provide 90% power to reject a noninferiority margin of 3% at the 2.5% significance level was 1258 patients"
+      },
+      {
+        "id": "E6",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Methods section (Statistical Analysis)",
+        "quote": "All 3 primary end points were required to be met to conclude that the trial was successful. If all 3 primary end points of noninferiority were met, the 5 secondary end points would be tested using the Hochberg procedure8 to adjust for multiple comparisons."
+      },
+      {
+        "id": "E7",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Primary and Secondary End Points)",
+        "quote": "Among the secondary end points, the Amulet occluder was noninferior to the Watchman device for the composite of stroke, systemic embolism, or cardiovascular/unexplained death (5.6% versus 7.7%; difference, –2.12 [95% CI, –4.45 to 0.21]; P<0.001 for noninferiority; Table 3). The rate of major bleeding was similar between groups (11.6% versus 12.3%; P=0.32); therefore, the secondary end point for superiority of major bleeding was not met."
+      },
+      {
+        "id": "E8",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Figure 3 caption",
+        "quote": "A, Kaplan-Meier estimated rates of the primary safety end point in the prespecified analysis population (per protocol). B, Primary effectiveness end point in the prespecified analysis populations (intention-to-treat). C, Distribution of residual jet at 45 days for the images analyzed by the echocardiography core laboratory in the prespecified analysis population (success as randomized)."
+      },
+      {
+        "id": "P1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Procedural Outcomes)",
+        "quote": "Device implant attempt as randomly assigned occurred in 915 patients with Amulet occluders and 916 patients with Watchman devices. Device success9 as randomly assigned was similar between groups (98.4% versus 96.4%). The most common reason for an unsuccessful implant was unsuitable patient anatomy, which was less common in the Amulet group (9 versus 30; Figure 1). Technical and procedural successes were similar between groups (97.2% versus 95.3% and 96.0% versus 94.5%)."
+      },
+      {
+        "id": "P2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Primary and Secondary End Points)",
+        "quote": "Procedure-related complications were higher for the Amulet occluder (Table 3; 4.5% versus 2.5%), largely related to more frequent pericardial effusion and device embolization (Table S4 in the Supplemental Material). ... Although there was a higher rate of pericardial effusion with the Amulet occluder, the event resolved without sequelae in all cases and none required emergency surgery or resulted in death."
+      },
+      {
+        "id": "P3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Discussion section",
+        "quote": "Procedural complications were nearly twice as high with the Amulet occluder and occurred early in an implanter’s experience driven by pericardial effusion and device embolization. ... US sites had an existing Watchman program and no previous Amulet experience, which may have contributed to higher complication rates in US sites in the Amulet arm."
+      },
+      {
+        "id": "D1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Methods section (Procedures)",
+        "quote": "Patients implanted with the Amulet occluder were discharged on either aspirin plus clopidogrel or aspirin plus OAC at the discretion of the investigator, whereas patients assigned to and implanted with the Watchman device received aspirin plus warfarin per the device directions for use. When LAAO was confirmed by TEE (residual jet ≤5 mm) at the 45-day visit, cessation of OAC was required for all patients. Patients were then instructed to take aspirin and clopidogrel until the 6-month visit when clopidogrel was discontinued and aspirin continued indefinitely."
+      },
+      {
+        "id": "D2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Procedural Outcomes)",
+        "quote": "At hospital discharge, 75.7% of patients with Amulet occluders were on aspirin and clopidogrel and 20.0% were on anticoagulation plus aspirin. Most (82.0%) patients with Watchman devices were discharged on warfarin plus aspirin. At the 9-month follow-up visit and beyond, most patients (≈85%) in both groups were on single-antiplatelet therapy."
+      },
+      {
+        "id": "D3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Introduction section",
+        "quote": "In 2015, the Food and Drug Administration approved the single-seal mechanism Watchman device for LAA occlusion that requires 6 weeks of postprocedural anticoagulation."
+      },
+      {
+        "id": "K1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Key Descriptive End Points at 18 Months)",
+        "quote": "Device-related thrombosis (DRT) rates were similar between groups (3.3% versus 4.5%; Table 4). Most DRT events were identified during scheduled follow-up visits, and most subjects in both groups were on antiplatelet therapy when the DRT was first identified. In the Watchman group, 2 patients with DRT experienced an ischemic stroke or systemic embolism. In the Amulet group, no patients with DRT experienced an ischemic stroke or systemic embolism. The rates of transient ischemic attack (1.6% versus 1.4%) and hemorrhagic stroke (0.3% versus 0.7%) were similar between groups."
+      },
+      {
+        "id": "K2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Discussion section",
+        "quote": "DRT rates were similar between groups despite the reduced rate of postprocedure anticoagulation in the Amulet group."
+      },
+      {
+        "id": "S1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Results section (Primary and Secondary End Points)",
+        "quote": "Prespecified subgroup analyses showed no evidence that the differences in results between groups were different across the different subgroup strata for any of the primary end points (Figures S3–S5 in the Supplemental Material)."
+      },
+      {
+        "id": "C1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Methods section",
+        "quote": "In brief, the trial was a multicenter, open label, randomized, controlled trial evaluating the safety and effectiveness of the Amulet occluder. ... The sponsor (Abbott) selected investigators qualified by training and experience in percutaneous and transseptal procedures to participate in the trial. ... physicians outside the United States were more experienced with the Amulet occluder. All physicians had previous experience with the Watchman device. To provide Amulet implant experience at US sites before randomization, up to 3 patients per sponsor-approved implanter could be implanted with the Amulet occluder as part of the roll-in phase. ... The results in this study represent the main cohort and not the roll-in population."
+      },
+      {
+        "id": "C2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Methods section",
+        "quote": "Adverse events were adjudicated by an independent clinical events committee that was blinded to treatment assignment and device implanted. An independent core laboratory was used to analyze transesophageal echocardiography (TEE) images. ... Randomization was stratified by investigational site in permuted block sizes of 2, 4, and 6."
+      },
+      {
+        "id": "C3",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Methods section (Statistical Analysis)",
+        "quote": "Data collection for this analysis ended on October 26, 2020."
+      },
+      {
+        "id": "F1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Sources of Funding section",
+        "quote": "The Amulet IDE trial was funded by Abbott."
+      },
+      {
+        "id": "F2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Role of the Funding Source section",
+        "quote": "The sponsor (Abbott) designed the trial and was responsible for selecting and monitoring sites, and data management and data analysis, as well."
+      },
+      {
+        "id": "LM1",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Trial Limitations section",
+        "quote": "The trial had many exclusion criteria, and a high number of patients were excluded, which may limit the generalizability of the findings. The echocardiographic core laboratory was not blinded. This trial compared the Amulet occluder with the first-generation Watchman device, not the newer generation of the Watchman FLX. ... At present, it is unknown which antithrombotic regimen provides the best balance between stroke and bleeding risk and the lowest risk for DRT. ... Death as a competing risk for the primary efficacy end point was not accounted for in the primary time-to-event analyses."
+      },
+      {
+        "id": "LM2",
+        "doc": "main",
+        "locus": "Main (PMC full text, PMC8570346; Circulation 2021;144(19):1543-1552), Conclusions section",
+        "quote": "The clinical significance of differences in LAA closure will need to be ascertained through longer-term follow-up."
+      }
+    ]
+  },
   "api-cat": {
     "detail": {
       "baseline": [

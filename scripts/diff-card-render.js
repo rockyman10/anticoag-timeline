@@ -199,6 +199,10 @@ for (const t of baseCards) if (!head.some(x => x.id === t.id)) diffs.push(t.id +
 if (diffs.length) {
   diffs.forEach(d => console.log(d));
   console.log(`diff-card-render: FAILED — ${diffs.length} difference(s) across ${head.length} card(s) vs ${base}`);
-  process.exit(1);
+  // Do not process.exit here. A large pipe buffer can drop this summary
+  // when the process exits before stdout drains, and the accept script then
+  // sees no summary line.
+  process.exitCode = 1;
+} else {
+  console.log(`diff-card-render: IDENTICAL — ${head.length} cards, 0 data diffs, 0 rendered-text diffs vs ${base}`);
 }
-console.log(`diff-card-render: IDENTICAL — ${head.length} cards, 0 data diffs, 0 rendered-text diffs vs ${base}`);

@@ -7,6 +7,27 @@ Newest first. Record site changes here. The site does not render this file.
 - API-CAT, SELECT-D, ARTESiA, NOAH-AFNET 6, ELAN, EPIDAURUS and OPTION now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT only where the paper allows one, trial dosing vs the U.S. label where one applies, conduct, funding, limitations). Each number is tied to a section, table or figure source note from a free full-text PDF (publisher's version from a university repository for API-CAT, SELECT-D, NOAH-AFNET 6 and OPTION; the open-access Nature Medicine article for EPIDAURUS; the author accepted version for ARTESiA and ELAN), or the U.S. label (ELIQUIS v39, XARELTO v65, FRAGMIN v29, SAVAYSA v28). Supplements were not available, so no number comes from one. The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and each card gets a sources list with the PDF link and the labels used.
 - No existing card wording changed. The same strings are in the Capacitor copies. Educational only. Wording stays DOAC. reviewedBy unchanged.
 
+## 2026-12-15 — Deeper detail for seven more trial cards
+
+- ARCADIA, CRISTAL, ANNEXA-4, ATTRACT, HOME-PE, ATIS-NVAF and AMULET IDE now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT only where the paper allows one, trial dosing vs the U.S. label where one applies, conduct, funding, limitations). Each number is tied to a section, table or figure source note from the free full text in PubMed Central, or the U.S. label (ELIQUIS v39, XARELTO v65, LOVENOX v33; ANDEXXA v7, effective 2025-05-23, which predates the U.S. license revocation effective Dec 23, 2025). The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and each card gets a sources list with the PMC link and the labels used.
+- No existing card wording changed. The same strings are in the Capacitor copies. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
+## 2026-12-15 — HALO-SCE
+
+- HALO-SCE: added LAAO card (rivaroxaban 10 mg daily vs antiplatelet therapy after successful left atrial appendage occlusion; primary outcome new silent cerebral embolic lesions on MRI), abstract, design-paper abstract and registry sourced. Wang K, et al. Eur Heart J. Published online August 31, 2026. doi:10.1093/eurheartj/ehag734. PMID 42670954. NCT05671276. Year 2026, status Recent, indication LAAO. The card sits after ASAP-TOO.
+- Numbers are the ones in the PubMed and Eur Heart J abstracts: 164 randomized; new lesions 10/82 (12.2%) vs 26/82 (31.7%), P = 0.005; 365-day MMSE and MoCA differences; composite clinical outcome 2.4% vs 11.0%, P = 0.057. The abstract does not name the antiplatelet regimen, report bleeding on its own, or describe blinding. The registry record was last updated in January 2023, so it is cited only for design details. Guidelines is empty: no guideline citing the trial was verified.
+- The card is a summary card with no Deeper detail record. It is not yet in the LAAO pathway or the LAAO framework.
+- The same strings are in the Capacitor copy. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
+## 2026-12-14 — Deeper detail for seven more trial cards
+
+- BRIDGE, PAUSE, PERIOP2, TIMING, AXADIA-AFNET 8, CANVAS and ALONE-AF now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT where the paper allows one, trial dosing vs the current U.S. label, TTR where reported, conduct, funding, limitations). Each number is tied to a section, table or figure source note from the free full text in PubMed Central (with the BMJ, Circulation or AXADIA supplement where open access), or the current U.S. label (ELIQUIS v39, XARELTO v65, PRADAXA v48, FRAGMIN v29). The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and each card gets a sources list with the PMC link and the labels used.
+- No existing card wording changed. The same strings are in the Capacitor copies. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
+## 2026-12-14 — RE-MEDY guideline entry removed
+
+- RE-MEDY: removed the CHEST 2021 guideline entry. The guideline names the shared RE-MEDY and RE-SONATE paper only as reference 201 (p e608); its text and Table 17 (pp e584–e585) use only the RE-SONATE comparison. RE-SONATE keeps its CHEST entry. No other card text changed. The name RE-MEDY also appears in reference 178 (p e607), a pooled thrombophilia analysis cited in the antiphospholipid Table 12 footnote (p e577).
+
 ## 2026-12-08 — Batch-3 Deeper detail uses the same file
 
 - AVERROES, EINSTEIN-CHOICE, RE-MEDY, RE-SONATE, ADVANCE-3, MAGELLAN and MARINER now live in `js/data/trial-details.js` with the other Deeper detail cards. A-CLOSE stays a card without that block. Wording is unchanged, including the RE-MEDY and MARINER corrections. The Capacitor copy matches.

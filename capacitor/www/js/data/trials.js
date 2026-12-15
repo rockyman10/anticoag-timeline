@@ -3552,6 +3552,54 @@ window.ANTICOAG_TRIALS = [
     ]
   },
   {
+    "id": "halo-sce",
+    "acronym": "HALO-SCE",
+    "year": 2026,
+    "yearLabel": "2026",
+    "indication": "LAAO",
+    "status": "recent",
+    "title": "Half-dose rivaroxaban vs antiplatelet therapy for preventing silent cerebral embolic lesions after left atrial appendage occlusion: the HALO-SCE trial",
+    "population": "164 randomized patients with successful left atrial appendage occlusion (LAAO) confirmed 45 days after the procedure, assigned 1:1 (82 per group, the denominators of the primary result). The abstract describes them as eligible for oral anticoagulation.",
+    "intervention": "Rivaroxaban 10 mg daily, the trial's half-dose regimen, assigned once successful LAAO was confirmed.",
+    "comparator": "Antiplatelet therapy. The abstract does not name the agents or the schedule.",
+    "primaryResult": "New silent cerebral embolic lesions (SCEs) on MRI at any point during follow-up occurred in 10/82 (12.2%) with half-dose rivaroxaban vs 26/82 (31.7%) with antiplatelet therapy (P = 0.005). The primary outcome was an imaging finding, not clinical stroke. In secondary outcomes, at 365 days, model-derived between-group differences in cognitive scores favored rivaroxaban: MMSE 2.56 (95% CI 1.11–4.01; P < 0.001) and MoCA 2.67 (95% CI 1.07–4.26; P = 0.001). The abstract does not say whether these P values were adjusted for multiple comparisons.",
+    "safety": "The abstract does not report bleeding on its own. The composite of all-cause mortality, clinical thromboembolic events and major bleeding occurred in 2.4% with half-dose rivaroxaban vs 11.0% with antiplatelet therapy (P = 0.057). The abstract describes this as numerically fewer events and does not report the components.",
+    "takeaway": "After successful LAAO, half-dose rivaroxaban (10 mg daily) had fewer new silent cerebral embolic lesions on MRI than antiplatelet therapy (12.2% vs 31.7%; P = 0.005) in a randomized trial of 164 patients. The clinical composite (2.4% vs 11.0%; P = 0.057) was numerically lower only. The primary outcome was an imaging finding.",
+    "cite": "Wang K, et al. Eur Heart J. Published online August 31, 2026. doi:10.1093/eurheartj/ehag734",
+    "doi": "10.1093/eurheartj/ehag734",
+    "url": "https://doi.org/10.1093/eurheartj/ehag734",
+    "pmid": "42670954",
+    "expectedResults": null,
+    "background": "The authors state that the optimal long-term antithrombotic strategy after left atrial appendage occlusion remains undetermined. HALO-SCE tested whether half-dose rivaroxaban (10 mg daily) would reduce silent cerebral embolic lesions (SCEs) and preserve cognitive function better than antiplatelet therapy after successful LAAO. The design paper describes silent cerebral embolism as a way the thrombotic risk of AF may persist after the appendage is occluded.",
+    "designNotes": "Investigator-initiated, prospective, multicenter, randomized controlled trial. Patients with successful LAAO confirmed 45 days after the procedure were assigned 1:1 to half-dose rivaroxaban or antiplatelet therapy. Diffusion-weighted MRI and cognitive assessments were repeated at 90, 180 and 365 days after LAAO. The primary outcome was the patient-level incidence of any newly detected SCE during follow-up. Secondary outcomes included cognitive trajectories, SCE burden, and a composite of all-cause mortality, clinical thromboembolic events and major bleeding. Randomization ran from December 2022 to February 2025. ClinicalTrials.gov NCT05671276 (design paper PMID 40664179). The registry record, last updated in January 2023, lists a Watchman device, a planned enrollment of 150, an academic hospital sponsor, an antiplatelet comparator of dual antiplatelet therapy to 6 months and then aspirin alone, and a masked outcomes assessor. The abstract does not state funding. The registry's planned enrollment (150), start date (February 2022) and estimated primary completion (September 2024) differ from the abstract's 164 randomized between December 2022 and February 2025; the abstract gives no reason.",
+    "strengths": "Randomized comparison of an anticoagulant with antiplatelet therapy after successful LAAO, with an imaging primary outcome that matches the registry entry (first submitted January 2023) and MRI repeated at 90, 180 and 365 days. Cognitive scores and a clinical composite are reported alongside it as secondary outcomes.",
+    "limitations": "Small trial (164 patients) with an imaging primary outcome rather than clinical stroke. The composite clinical outcome (2.4% vs 11.0%; P = 0.057) was not statistically significant, and the abstract does not report its components, major bleeding on its own, or event counts. The cognitive differences are model-derived and the abstract does not describe the model. The cognitive scores and the composite were secondary outcomes, and the abstract does not say whether P values were adjusted for multiple comparisons. The abstract gives no baseline characteristics, no confidence interval for the primary comparison, and no number of centers. The abstract does not name the antiplatelet regimen or describe blinding. Patients were eligible for oral anticoagulation, so the trial does not address patients who cannot take it. This card draws on the abstract, the design paper abstract and the registry record, because the full text is not freely available.",
+    "journalClub": "The other LAAO trials on this site compare closure with anticoagulation, antiplatelet therapy, no therapy or no closure, or one device with another. HALO-SCE asks what to give after closure: half-dose rivaroxaban or antiplatelet therapy, with new silent cerebral embolic lesions on MRI as the primary outcome (12.2% vs 31.7%; P = 0.005). The model-derived 365-day cognitive score differences, a secondary outcome, were 2.56 (MMSE) and 2.67 (MoCA), and the secondary clinical composite was 2.4% vs 11.0% (P = 0.057). Discuss whether an imaging outcome and model-derived cognitive scores can support a long-term antithrombotic choice, and what the unreported bleeding component would need to show.",
+    "guidelines": [],
+    "caveats": "Doses are shown only as the trial arms. The primary outcome was silent cerebral embolic lesions on MRI, not clinical stroke. Clinical composite 2.4% vs 11.0% (P = 0.057). The abstract does not name the antiplatelet regimen, report bleeding on its own, or describe blinding. The registry record, last updated in January 2023, is older than the results.",
+    "practiceTakeaway": "In HALO-SCE, among 164 patients with successful LAAO, rivaroxaban 10 mg daily was followed by fewer new silent cerebral embolic lesions on MRI than antiplatelet therapy (12.2% vs 31.7%; P = 0.005). In secondary outcomes, the model-derived MMSE and MoCA differences at 365 days were 2.56 and 2.67, and the composite of all-cause mortality, clinical thromboembolic events and major bleeding was 2.4% vs 11.0% (P = 0.057), numerically lower only. The primary outcome was an imaging finding.",
+    "questionsAnswered": [
+      {
+        "text": "After successful LAAO, did half-dose rivaroxaban reduce new silent cerebral embolic lesions compared with antiplatelet therapy? The abstract reports that it did: 10/82 (12.2%) vs 26/82 (31.7%) had any newly detected lesion during follow-up (P = 0.005). The abstract gives no confidence interval or effect measure for this comparison.",
+        "source": "HALO-SCE"
+      },
+      {
+        "text": "Did cognitive scores, a secondary outcome, differ at 365 days? Model-derived differences favored half-dose rivaroxaban: MMSE 2.56 (95% CI 1.11–4.01; P < 0.001) and MoCA 2.67 (95% CI 1.07–4.26; P = 0.001).",
+        "source": "HALO-SCE"
+      }
+    ],
+    "questionsOpen": [
+      {
+        "text": "Does half-dose rivaroxaban after LAAO lower clinical events? The composite of all-cause mortality, clinical thromboembolic events and major bleeding was 2.4% vs 11.0% (P = 0.057), and the abstract does not report its components or bleeding on its own.",
+        "source": "HALO-SCE"
+      },
+      {
+        "text": "Do fewer silent lesions on MRI translate into less clinical stroke or lasting cognitive decline after LAAO? The primary outcome was imaging, and the 365-day cognitive differences are model-derived.",
+        "source": "HALO-SCE"
+      }
+    ]
+  },
+  {
     "id": "amulet-ide",
     "acronym": "AMULET IDE",
     "year": 2021,

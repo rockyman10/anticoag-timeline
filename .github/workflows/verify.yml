@@ -34,11 +34,14 @@ jobs:
       - name: verify-cacp-letters
         run: node scripts/verify-cacp-letters.js
 
-      # Both guards exit 1 when a card changes. This pull request removes one
-      # guideline entry, so the job accepts that removal and still fails any
-      # other card or digit change.
+      # A new card makes both guards exit 1. ci-accept-halo-sce runs the
+      # guard itself. It accepts that exit only when it is the mismatch
+      # exit (not a crash), the only mismatch is halo-sce, and the card
+      # bytes match the pinned patch hash. Once origin/main already
+      # contains halo-sce, acceptance is skipped and the guard's own
+      # status stands, so main and later pull requests stay on the guard.
       - name: check-trial-digits
-        run: node scripts/check-trial-digits.js || node scripts/ci-accept-remedy-guideline-removal.js
+        run: node scripts/ci-accept-halo-sce.js check-trial-digits
 
       - name: diff-card-render
-        run: node scripts/diff-card-render.js || node scripts/ci-accept-remedy-guideline-removal.js
+        run: node scripts/ci-accept-halo-sce.js diff-card-render

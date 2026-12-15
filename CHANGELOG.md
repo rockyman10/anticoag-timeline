@@ -2,6 +2,13 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-15 — HALO-SCE
+
+- HALO-SCE: added LAAO card (rivaroxaban 10 mg daily vs antiplatelet therapy after successful left atrial appendage occlusion; primary outcome new silent cerebral embolic lesions on MRI), abstract, design-paper abstract and registry sourced. Wang K, et al. Eur Heart J. Published online August 31, 2026. doi:10.1093/eurheartj/ehag734. PMID 42670954. NCT05671276. Year 2026, status Recent, indication LAAO. The card sits after ASAP-TOO.
+- Numbers are the ones in the PubMed and Eur Heart J abstracts: 164 randomized; new lesions 10/82 (12.2%) vs 26/82 (31.7%), P = 0.005; 365-day MMSE and MoCA differences; composite clinical outcome 2.4% vs 11.0%, P = 0.057. The abstract does not name the antiplatelet regimen, report bleeding on its own, or describe blinding. The registry record was last updated in January 2023, so it is cited only for design details. Guidelines is empty: no guideline citing the trial was verified.
+- The card is a summary card with no Deeper detail record. It is not yet in the LAAO pathway or the LAAO framework.
+- The same strings are in the Capacitor copy. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-12-14 — RE-MEDY guideline entry removed
 
 - RE-MEDY: removed the CHEST 2021 guideline entry. The guideline names the shared RE-MEDY and RE-SONATE paper only as reference 201 (p e608); its text and Table 17 (pp e584–e585) use only the RE-SONATE comparison. RE-SONATE keeps its CHEST entry. No other card text changed. The name RE-MEDY also appears in reference 178 (p e607), a pooled thrombophilia analysis cited in the antiphospholipid Table 12 footnote (p e577).

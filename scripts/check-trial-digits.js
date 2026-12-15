@@ -95,6 +95,10 @@ for (const t of baseTrials) if (!head.some(x => x.id === t.id)) mismatches.push(
 if (mismatches.length) {
   mismatches.forEach(m => console.log(`${m.id} ${m.field}: ${m.msg}`));
   console.log(`check-trial-digits: FAILED — ${mismatches.length} mismatch(es) across ${fields} field(s) vs ${base}`);
-  process.exit(1);
+  // Do not process.exit here. A large pipe buffer can drop this summary
+  // when the process exits before stdout drains, and the accept script then
+  // sees no summary line.
+  process.exitCode = 1;
+} else {
+  console.log(`check-trial-digits: 0 digit mismatches across ${fields} fields vs ${base}`);
 }
-console.log(`check-trial-digits: 0 digit mismatches across ${fields} fields vs ${base}`);

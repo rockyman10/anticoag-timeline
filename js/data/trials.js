@@ -2513,6 +2513,23 @@ window.ANTICOAG_TRIALS = [
         "source": "Caravaggio",
         "addressedBy": "Caravaggio"
       }
+    ],
+    "sources": [
+      {
+        "label": "SELECT-D full text (publisher's PDF, Oxford ORA repository)",
+        "citation": "Young AM, et al. J Clin Oncol. 2018;36(20):2017-2023. doi:10.1200/JCO.2018.78.8034. Publisher's PDF, Oxford University Research Archive.",
+        "url": "https://ora.ox.ac.uk/objects/uuid:d90c1698-c095-49d2-9c7a-5ade3a5404f3/files/m6830b2e1038bfacd29154f481bcf1d86"
+      },
+      {
+        "label": "XARELTO U.S. prescribing information (DailyMed)",
+        "citation": "XARELTO (rivaroxaban) prescribing information. DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610, version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
+      },
+      {
+        "label": "FRAGMIN U.S. prescribing information (DailyMed)",
+        "citation": "FRAGMIN (dalteparin sodium) prescribing information. DailyMed setid 23527b8b-9b28-4e6d-9751-33b143975ac7, version 29, effective 2026-12-08.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7"
+      }
     ]
   },
   {
@@ -2730,6 +2747,18 @@ window.ANTICOAG_TRIALS = [
       {
         "text": "What happens beyond the 12-month study period, and how individual cancer and bleeding risk bear on that, remains open.",
         "source": "API-CAT"
+      }
+    ],
+    "sources": [
+      {
+        "label": "API-CAT full text (publisher's PDF, university repository)",
+        "citation": "Mahe I, et al. N Engl J Med. 2025;392(14):1363-1373. doi:10.1056/NEJMoa2416112. Publisher's version, Leiden University repository.",
+        "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/4290160/1?col=81522199330002711"
+      },
+      {
+        "label": "ELIQUIS U.S. prescribing information (DailyMed)",
+        "citation": "ELIQUIS (apixaban) prescribing information. DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
       }
     ]
   },
@@ -3551,6 +3580,13 @@ window.ANTICOAG_TRIALS = [
         "text": "Does this extend beyond patients who had just undergone ablation? CHAMPION-AF later compared device closure with DOAC therapy in a broader AF population.",
         "source": "CHAMPION-AF",
         "addressedBy": "CHAMPION-AF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OPTION full text (publisher's PDF, university repository)",
+        "citation": "Wazni OM, et al. N Engl J Med. 2025;392(13):1277-1287. doi:10.1056/NEJMoa2408308. Publisher's version of record, Amsterdam UMC repository.",
+        "url": "https://pure.amsterdamumc.nl/ws/files/142442092/Left-atrial-appendage-closure-after-ablation-for-atrial-fibrillation.pdf"
       }
     ]
   },
@@ -4570,6 +4606,13 @@ window.ANTICOAG_TRIALS = [
         "source": "OPTIMAS",
         "addressedBy": "OPTIMAS"
       }
+    ],
+    "sources": [
+      {
+        "label": "ELAN full text (author accepted version PDF, University of Glasgow repository)",
+        "citation": "Fischer U, et al. N Engl J Med. 2023;388:2411-2421. doi:10.1056/NEJMoa2303048. Author accepted version, University of Glasgow repository.",
+        "url": "https://eprints.gla.ac.uk/299352/2/299352.pdf"
+      }
     ]
   },
   {
@@ -4780,6 +4823,18 @@ window.ANTICOAG_TRIALS = [
         "text": "Which device-detected AF patients gain more than they lose? With low stroke rates and more bleeding, the net balance for individual patients remains open.",
         "source": "ARTESiA"
       }
+    ],
+    "sources": [
+      {
+        "label": "ARTESiA full text (accepted manuscript PDF, St George's repository)",
+        "citation": "Healey JS, et al. N Engl J Med. 2024;390:107-117. doi:10.1056/NEJMoa2310234. Author accepted manuscript, St George's, University of London repository.",
+        "url": "https://openaccess.sgul.ac.uk/id/eprint/115973/1/nejmoa2310234.pdf"
+      },
+      {
+        "label": "ELIQUIS U.S. prescribing information (DailyMed)",
+        "citation": "ELIQUIS (apixaban) prescribing information. DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0, version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      }
     ]
   },
   {
@@ -4832,6 +4887,18 @@ window.ANTICOAG_TRIALS = [
         "text": "Would a different DOAC and comparator, with stroke as the main endpoint, show benefit? ARTESiA later found apixaban reduced stroke or systemic embolism versus aspirin, with more major bleeding.",
         "source": "ARTESiA",
         "addressedBy": "ARTESiA"
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAH-AFNET 6 full text (publisher's PDF, Amsterdam UMC repository)",
+        "citation": "Kirchhof P, et al. N Engl J Med. 2023;389(13):1167-1179. doi:10.1056/NEJMoa2303062. Publisher's PDF (version of record), Amsterdam UMC repository.",
+        "url": "https://pure.amsterdamumc.nl/ws/files/142442696/Anticoagulation-with-edoxaban-in-patients-with-atrial-high-rate-episodes.pdf"
+      },
+      {
+        "label": "SAVAYSA U.S. prescribing information (DailyMed)",
+        "citation": "SAVAYSA (edoxaban) prescribing information. DailyMed setid e77d3400-56ad-11e3-949a-0800200c9a66, version 28, effective 2025-07-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e77d3400-56ad-11e3-949a-0800200c9a66"
       }
     ]
   },
@@ -5257,6 +5324,13 @@ window.ANTICOAG_TRIALS = [
       {
         "text": "The trial was stopped early for safety concerns raised by its monitoring board, after enrolling far fewer patients than planned, and exploratory BARC 2 or higher and 3 or higher bleeding at 6 weeks was higher with potent agents without a clear ischemic benefit, so the question remains open.",
         "source": "EPIDAURUS"
+      }
+    ],
+    "sources": [
+      {
+        "label": "EPIDAURUS full text (open-access publisher's PDF, Nature Medicine)",
+        "citation": "Rizas KD, et al. Nat Med. 2026;32:4036-4046. doi:10.1038/s41591-026-04629-7. Open-access version of record, publisher PDF.",
+        "url": "https://www.nature.com/articles/s41591-026-04629-7.pdf"
       }
     ]
   },
@@ -6471,5 +6545,12 @@ window.ANTICOAG_TRIAL_DETAIL_IDS = [
   "attract",
   "home-pe",
   "atis-nvaf",
-  "amulet-ide"
+  "amulet-ide",
+  "api-cat",
+  "select-d",
+  "artesia",
+  "noah-afnet-6",
+  "elan",
+  "epidaurus",
+  "option"
 ];

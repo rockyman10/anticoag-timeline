@@ -4870,7 +4870,7 @@ window.ANTICOAG_TRIALS = [
         "url": "https://doi.org/10.1093/eurheartj/ehae176"
       }
     ],
-    "caveats": "Double-blind, double-dummy. Sound blinding, but the primary composite was not reduced (HR 0.81; 95% CI 0.60–1.08; P=0.15), the trial stopped early, and stroke was about 1% per patient-year in both groups. Quoting a standalone major-bleeding percentage is not supported. The published safety contrast is death or major bleeding (HR 1.31).",
+    "caveats": "Double-blind, double-dummy. Sound blinding, but the primary composite was not reduced (HR 0.81; 95% CI 0.60–1.08; P=0.15), the trial stopped early, and stroke was about 1% per patient-year in both groups. The abstract reports the safety composite of death or major bleeding (HR 1.31); Table 3 and the Results also report major bleeding alone (2.1% vs 1.0% per patient-year; adjusted HR 2.10; 95% CI 1.30–3.38; P=0.002).",
     "practiceTakeaway": "In NOAH-AFNET 6, edoxaban did not significantly reduce cardiovascular death, stroke, or systemic embolism versus placebo in device-detected atrial high-rate episodes of at least 6 minutes (3.2% vs 4.0% per patient-year; HR 0.81; 95% CI 0.60–1.08). Death or major bleeding was higher (5.9% vs 4.5% per patient-year; HR 1.31; 95% CI 1.02–1.67), and the trial stopped early.",
     "questionsAnswered": [
       {

@@ -2,6 +2,12 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-15 — NOAH-AFNET 6 caveat and ANDEXXA footnote wording
+
+- The NOAH-AFNET 6 caveats no longer say that a standalone major-bleeding percentage is not supported. Table 3 and the Results report major bleeding alone: 2.1% vs 1.0% per patient-year, adjusted hazard ratio 2.10 (95% CI 1.30–3.38), P=0.002. The abstract's safety composite of death or major bleeding (hazard ratio 1.31) is kept.
+- The Learn graphic footnote for the ANDEXXA sources now says "U.S. market withdrawal of Andexxa (U.S. sales ended Dec 22, 2025)" instead of "effective Dec 22, 2025", because Dec 22 is the date U.S. sales ended and the license was revoked effective Dec 23, 2025.
+- No other wording changed. The Capacitor copies match. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-12-15 — Deeper detail for seven more trial cards (batch 6)
 
 - API-CAT, SELECT-D, ARTESiA, NOAH-AFNET 6, ELAN, EPIDAURUS and OPTION now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT only where the paper allows one, trial dosing vs the U.S. label where one applies, conduct, funding, limitations). Each number is tied to a section, table or figure source note from a free full-text PDF (publisher's version from a university repository for API-CAT, SELECT-D, NOAH-AFNET 6 and OPTION; the open-access Nature Medicine article for EPIDAURUS; the author accepted version for ARTESiA and ELAN), or the U.S. label (ELIQUIS v39, XARELTO v65, FRAGMIN v29, SAVAYSA v28). Supplements were not available, so no number comes from one. The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and each card gets a sources list with the PDF link and the labels used.

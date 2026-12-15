@@ -1298,15 +1298,7 @@ window.ANTICOAG_TRIALS = [
     "strengths": "Double-blind active-control comparison with separate reporting of recurrent VTE, major bleeding, major or clinically relevant bleeding, and acute coronary syndromes.",
     "limitations": "The noninferiority margin was a hazard ratio of 2.85, which the authors call large; the upper confidence limit (2.64) was close to it. More acute coronary syndromes occurred with dabigatran. This is not the placebo trial (see RE-SONATE) and not an acute-treatment trial (see RE-COVER).",
     "journalClub": "A published active-control comparison. Double-blind and randomized. Limited by the wide noninferiority margin (hazard ratio 2.85) and the acute-coronary-syndrome imbalance. RE-MEDY (versus warfarin) stays separate from RE-SONATE (versus placebo). Same paper, different question.",
-    "guidelines": [
-      {
-        "society": "CHEST",
-        "document": "CHEST Guideline on Antithrombotic Therapy for VTE (Second Update)",
-        "year": 2021,
-        "note": "2021 CHEST Guideline on Antithrombotic Therapy for VTE (Second Update) lists the combined RE-MEDY and RE-SONATE report as reference 201, but its text discusses only the placebo-controlled RE-SONATE comparison, so only the reference is given. Active-control extended-treatment comparison of dabigatran with warfarin. RE-SONATE covers the placebo comparison.",
-        "url": "https://journal.chestnet.org/article/S0012-3692(21)01506-3/fulltext"
-      }
-    ],
+    "guidelines": [],
     "caveats": "Double-blind. Recurrent VTE 1.8% vs 1.3% (hazard ratio 1.44; 95% CI 0.78–2.64; P=0.01 for noninferiority) and less major or clinically relevant bleeding (hazard ratio 0.54). Acute coronary syndromes were more frequent with dabigatran (0.9% vs 0.2%). These rates stay separate from RE-SONATE.",
     "practiceTakeaway": "In RE-MEDY, dabigatran 150 mg twice daily was noninferior to warfarin for recurrent VTE after at least 3 months of anticoagulation (1.8% vs 1.3%; HR 1.44; 95% CI 0.78–2.64). Major bleeding was 0.9% vs 1.8% (HR 0.52; 95% CI 0.27–1.02, not significant). Major or clinically relevant nonmajor bleeding had HR 0.54 (95% CI 0.41–0.71), and acute coronary syndromes were 0.9% vs 0.2%.",
     "questionsAnswered": [
@@ -2679,6 +2671,23 @@ window.ANTICOAG_TRIALS = [
         "text": "Because clinicians picked the drug and dose, the trial does not answer how any one named DOAC or dose compares with LMWH.",
         "source": "CANVAS"
       }
+    ],
+    "sources": [
+      {
+        "label": "CANVAS full text (PubMed Central)",
+        "citation": "Schrag D, et al. JAMA. 2023;329(22):1924-1933. Free full text, PMC10265290.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10265290/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      },
+      {
+        "label": "XARELTO (rivaroxaban) U.S. prescribing information",
+        "citation": "XARELTO (rivaroxaban). DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610. Version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
+      }
     ]
   },
   {
@@ -2942,6 +2951,18 @@ window.ANTICOAG_TRIALS = [
         "source": "PAUSE",
         "addressedBy": "PAUSE"
       }
+    ],
+    "sources": [
+      {
+        "label": "BRIDGE full text (PubMed Central author manuscript)",
+        "citation": "Douketis JD, et al. N Engl J Med. 2015;373:823-833. Free author manuscript, PMC4931686.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4931686/"
+      },
+      {
+        "label": "FRAGMIN (dalteparin sodium) U.S. prescribing information",
+        "citation": "FRAGMIN (dalteparin sodium). DailyMed setid 23527b8b-9b28-4e6d-9751-33b143975ac7. Version 29, effective 2026-12-08.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7"
+      }
     ]
   },
   {
@@ -2970,7 +2991,29 @@ window.ANTICOAG_TRIALS = [
     "journalClub": "PAUSE was not randomized. It was a single-strategy management cohort judged against prespecified thresholds, so it shows low event rates with this protocol, not that bridging or a different schedule is worse. The bleeding threshold reads cohort by cohort: excluded only for dabigatran in the primary analysis (apixaban P=.051; rivaroxaban P=.36). In the per-protocol analysis it was met for dabigatran and apixaban, not rivaroxaban. It stands beside BRIDGE (warfarin, randomized).",
     "guidelines": [],
     "caveats": "The study was not randomized (prospective management cohort). Primary-outcome CIs are 1-sided. The arterial thromboembolism threshold (<1.5%) was met in all three cohorts. The 2% major-bleeding threshold was excluded only for dabigatran. Protocol timings are trial protocol. Edoxaban not studied. Patients with VTE not included.",
-    "practiceTakeaway": "In PAUSE, patients with AF who paused apixaban, dabigatran, or rivaroxaban on a standard schedule without heparin bridging had low 30-day major bleeding (1.35%, 0.90%, and 1.85%) and arterial thromboembolism below 1.5% in each group. Only the dabigatran group's upper confidence limit fell below the 2% major-bleeding safety threshold."
+    "practiceTakeaway": "In PAUSE, patients with AF who paused apixaban, dabigatran, or rivaroxaban on a standard schedule without heparin bridging had low 30-day major bleeding (1.35%, 0.90%, and 1.85%) and arterial thromboembolism below 1.5% in each group. Only the dabigatran group's upper confidence limit fell below the 2% major-bleeding safety threshold.",
+    "sources": [
+      {
+        "label": "PAUSE full text (PubMed Central)",
+        "citation": "Douketis JD, et al. JAMA Intern Med. 2019;179(11):1469-1478. Free full text, PMC6686768.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686768/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      },
+      {
+        "label": "XARELTO (rivaroxaban) U.S. prescribing information",
+        "citation": "XARELTO (rivaroxaban). DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610. Version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
+      },
+      {
+        "label": "PRADAXA (dabigatran etexilate) capsules U.S. prescribing information",
+        "citation": "PRADAXA (dabigatran etexilate) capsules. DailyMed setid ba74e3cd-b06f-4145-b284-5fd6b84ff3c9. Version 48, effective 2025-06-25.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9"
+      }
+    ]
   },
   {
     "id": "mariner",
@@ -3599,6 +3642,54 @@ window.ANTICOAG_TRIALS = [
       {
         "text": "How does early major bleeding, which the abstract attributes to the mandated antiplatelet regimen, relate to the thromboembolism estimate? Major bleeding was 22.1% with closure versus 15.7% with control treatment (HR 1.64; 95% CI 0.96–2.81; P = 0.067), concentrated during the first 3 months. An exploratory analysis found disabling or fatal stroke nominally less frequent with closure than with control treatment (2.2% vs 5.7%; HR 0.32; 95% CI 0.10–1.05).",
         "source": "ASAP-TOO"
+      }
+    ]
+  },
+  {
+    "id": "halo-sce",
+    "acronym": "HALO-SCE",
+    "year": 2026,
+    "yearLabel": "2026",
+    "indication": "LAAO",
+    "status": "recent",
+    "title": "Half-dose rivaroxaban vs antiplatelet therapy for preventing silent cerebral embolic lesions after left atrial appendage occlusion: the HALO-SCE trial",
+    "population": "164 randomized patients with successful left atrial appendage occlusion (LAAO) confirmed 45 days after the procedure, assigned 1:1 (82 per group, the denominators of the primary result). The abstract describes them as eligible for oral anticoagulation.",
+    "intervention": "Rivaroxaban 10 mg daily, the trial's half-dose regimen, assigned once successful LAAO was confirmed.",
+    "comparator": "Antiplatelet therapy. The abstract does not name the agents or the schedule.",
+    "primaryResult": "New silent cerebral embolic lesions (SCEs) on MRI at any point during follow-up occurred in 10/82 (12.2%) with half-dose rivaroxaban vs 26/82 (31.7%) with antiplatelet therapy (P = 0.005). The primary outcome was an imaging finding, not clinical stroke. In secondary outcomes, at 365 days, model-derived between-group differences in cognitive scores favored rivaroxaban: MMSE 2.56 (95% CI 1.11–4.01; P < 0.001) and MoCA 2.67 (95% CI 1.07–4.26; P = 0.001). The abstract does not say whether these P values were adjusted for multiple comparisons.",
+    "safety": "The abstract does not report bleeding on its own. The composite of all-cause mortality, clinical thromboembolic events and major bleeding occurred in 2.4% with half-dose rivaroxaban vs 11.0% with antiplatelet therapy (P = 0.057). The abstract describes this as numerically fewer events and does not report the components.",
+    "takeaway": "After successful LAAO, half-dose rivaroxaban (10 mg daily) had fewer new silent cerebral embolic lesions on MRI than antiplatelet therapy (12.2% vs 31.7%; P = 0.005) in a randomized trial of 164 patients. The clinical composite (2.4% vs 11.0%; P = 0.057) was numerically lower only. The primary outcome was an imaging finding.",
+    "cite": "Wang K, et al. Eur Heart J. Published online August 31, 2026. doi:10.1093/eurheartj/ehag734",
+    "doi": "10.1093/eurheartj/ehag734",
+    "url": "https://doi.org/10.1093/eurheartj/ehag734",
+    "pmid": "42670954",
+    "expectedResults": null,
+    "background": "The authors state that the optimal long-term antithrombotic strategy after left atrial appendage occlusion remains undetermined. HALO-SCE tested whether half-dose rivaroxaban (10 mg daily) would reduce silent cerebral embolic lesions (SCEs) and preserve cognitive function better than antiplatelet therapy after successful LAAO. The design paper describes silent cerebral embolism as a way the thrombotic risk of AF may persist after the appendage is occluded.",
+    "designNotes": "Investigator-initiated, prospective, multicenter, randomized controlled trial. Patients with successful LAAO confirmed 45 days after the procedure were assigned 1:1 to half-dose rivaroxaban or antiplatelet therapy. Diffusion-weighted MRI and cognitive assessments were repeated at 90, 180 and 365 days after LAAO. The primary outcome was the patient-level incidence of any newly detected SCE during follow-up. Secondary outcomes included cognitive trajectories, SCE burden, and a composite of all-cause mortality, clinical thromboembolic events and major bleeding. Randomization ran from December 2022 to February 2025. ClinicalTrials.gov NCT05671276 (design paper PMID 40664179). The registry record, last updated in January 2023, lists a Watchman device, a planned enrollment of 150, an academic hospital sponsor, an antiplatelet comparator of dual antiplatelet therapy to 6 months and then aspirin alone, and a masked outcomes assessor. The abstract does not state funding. The registry's planned enrollment (150), start date (February 2022) and estimated primary completion (September 2024) differ from the abstract's 164 randomized between December 2022 and February 2025; the abstract gives no reason.",
+    "strengths": "Randomized comparison of an anticoagulant with antiplatelet therapy after successful LAAO, with an imaging primary outcome that matches the registry entry (first submitted January 2023) and MRI repeated at 90, 180 and 365 days. Cognitive scores and a clinical composite are reported alongside it as secondary outcomes.",
+    "limitations": "Small trial (164 patients) with an imaging primary outcome rather than clinical stroke. The composite clinical outcome (2.4% vs 11.0%; P = 0.057) was not statistically significant, and the abstract does not report its components, major bleeding on its own, or event counts. The cognitive differences are model-derived and the abstract does not describe the model. The cognitive scores and the composite were secondary outcomes, and the abstract does not say whether P values were adjusted for multiple comparisons. The abstract gives no baseline characteristics, no confidence interval for the primary comparison, and no number of centers. The abstract does not name the antiplatelet regimen or describe blinding. Patients were eligible for oral anticoagulation, so the trial does not address patients who cannot take it. This card draws on the abstract, the design paper abstract and the registry record, because the full text is not freely available.",
+    "journalClub": "The other LAAO trials on this site compare closure with anticoagulation, antiplatelet therapy, no therapy or no closure, or one device with another. HALO-SCE asks what to give after closure: half-dose rivaroxaban or antiplatelet therapy, with new silent cerebral embolic lesions on MRI as the primary outcome (12.2% vs 31.7%; P = 0.005). The model-derived 365-day cognitive score differences, a secondary outcome, were 2.56 (MMSE) and 2.67 (MoCA), and the secondary clinical composite was 2.4% vs 11.0% (P = 0.057). Discuss whether an imaging outcome and model-derived cognitive scores can support a long-term antithrombotic choice, and what the unreported bleeding component would need to show.",
+    "guidelines": [],
+    "caveats": "Doses are shown only as the trial arms. The primary outcome was silent cerebral embolic lesions on MRI, not clinical stroke. Clinical composite 2.4% vs 11.0% (P = 0.057). The abstract does not name the antiplatelet regimen, report bleeding on its own, or describe blinding. The registry record, last updated in January 2023, is older than the results.",
+    "practiceTakeaway": "In HALO-SCE, among 164 patients with successful LAAO, rivaroxaban 10 mg daily was followed by fewer new silent cerebral embolic lesions on MRI than antiplatelet therapy (12.2% vs 31.7%; P = 0.005). In secondary outcomes, the model-derived MMSE and MoCA differences at 365 days were 2.56 and 2.67, and the composite of all-cause mortality, clinical thromboembolic events and major bleeding was 2.4% vs 11.0% (P = 0.057), numerically lower only. The primary outcome was an imaging finding.",
+    "questionsAnswered": [
+      {
+        "text": "After successful LAAO, did half-dose rivaroxaban reduce new silent cerebral embolic lesions compared with antiplatelet therapy? The abstract reports that it did: 10/82 (12.2%) vs 26/82 (31.7%) had any newly detected lesion during follow-up (P = 0.005). The abstract gives no confidence interval or effect measure for this comparison.",
+        "source": "HALO-SCE"
+      },
+      {
+        "text": "Did cognitive scores, a secondary outcome, differ at 365 days? Model-derived differences favored half-dose rivaroxaban: MMSE 2.56 (95% CI 1.11–4.01; P < 0.001) and MoCA 2.67 (95% CI 1.07–4.26; P = 0.001).",
+        "source": "HALO-SCE"
+      }
+    ],
+    "questionsOpen": [
+      {
+        "text": "Does half-dose rivaroxaban after LAAO lower clinical events? The composite of all-cause mortality, clinical thromboembolic events and major bleeding was 2.4% vs 11.0% (P = 0.057), and the abstract does not report its components or bleeding on its own.",
+        "source": "HALO-SCE"
+      },
+      {
+        "text": "Do fewer silent lesions on MRI translate into less clinical stroke or lasting cognitive decline after LAAO? The primary outcome was imaging, and the 365-day cognitive differences are model-derived.",
+        "source": "HALO-SCE"
       }
     ]
   },
@@ -4422,7 +4513,19 @@ window.ANTICOAG_TRIALS = [
       }
     ],
     "caveats": "The trial was underpowered, with 97 randomized against a revised target of 108 and an original target of 222, with fewer events than planned. Absence of a significant difference is not evidence of equivalence. The primary safety endpoint includes death from any cause, so it is not a bleeding-only endpoint and is not lined up against RENAL-AF's bleeding-only primary. One apixaban protocol dose (2.5 mg twice daily) was tested against phenprocoumon, which is not warfarin. Open-label. Published in the 2023 issue (Epub 2022).",
-    "practiceTakeaway": "In AXADIA-AFNET 8, apixaban 2.5 mg twice daily did not meet noninferiority versus phenprocoumon for major bleeding, clinically relevant nonmajor bleeding, or death in AF on hemodialysis (45.8% vs 51.0%; HR 0.93; 95% CI 0.53–1.65). The trial enrolled 97 patients."
+    "practiceTakeaway": "In AXADIA-AFNET 8, apixaban 2.5 mg twice daily did not meet noninferiority versus phenprocoumon for major bleeding, clinically relevant nonmajor bleeding, or death in AF on hemodialysis (45.8% vs 51.0%; HR 0.93; 95% CI 0.53–1.65). The trial enrolled 97 patients.",
+    "sources": [
+      {
+        "label": "AXADIA–AFNET 8 full text and supplement (open access, PubMed Central)",
+        "citation": "Reinecke H, et al. Circulation. 2023;147:296-309. Open access, PMC9875840.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9875840/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      }
+    ]
   },
   {
     "id": "elan",
@@ -5506,6 +5609,23 @@ window.ANTICOAG_TRIALS = [
         "text": "Do the results extend to older patients, higher CHA₂DS₂-VASc scores, or populations outside South Korea? The trial enrolled adults aged 19–80 years with a mean score of 2.1.",
         "source": "ALONE-AF"
       }
+    ],
+    "sources": [
+      {
+        "label": "ALONE-AF full text (PubMed Central)",
+        "citation": "Kim D, et al. JAMA. 2025;334(14):1246-1254. Free full text, PMC12400166.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      },
+      {
+        "label": "XARELTO (rivaroxaban) U.S. prescribing information",
+        "citation": "XARELTO (rivaroxaban). DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610. Version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
+      }
     ]
   },
   {
@@ -5886,6 +6006,18 @@ window.ANTICOAG_TRIALS = [
         "text": "The abstract does not give separate event counts for mechanical heart valves, so the size of any effect in that higher-risk group is not shown.",
         "source": "PERIOP2"
       }
+    ],
+    "sources": [
+      {
+        "label": "PERIOP2 full text and supplement (open access, PubMed Central)",
+        "citation": "Kovacs MJ, et al. BMJ. 2021;373:n1205. Open access, PMC8188228.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8188228/"
+      },
+      {
+        "label": "FRAGMIN (dalteparin sodium) U.S. prescribing information",
+        "citation": "FRAGMIN (dalteparin sodium). DailyMed setid 23527b8b-9b28-4e6d-9751-33b143975ac7. Version 29, effective 2026-12-08.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7"
+      }
     ]
   },
   {
@@ -5967,6 +6099,18 @@ window.ANTICOAG_TRIALS = [
         "text": "The abstract does not report stroke severity, so how early starts perform after larger strokes is not shown. ELAN set timing by stroke severity.",
         "source": "TIMING",
         "addressedBy": "ELAN"
+      }
+    ],
+    "sources": [
+      {
+        "label": "TIMING full text and supplement (open access, PubMed Central)",
+        "citation": "Oldgren J, et al. Circulation. 2022;146:1056-1066. Open access, PMC9648987.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9648987/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
       }
     ]
   },
@@ -6314,6 +6458,13 @@ window.ANTICOAG_TRIAL_DETAIL_IDS = [
   "augustus",
   "mariner",
   "magellan",
+  "bridge",
+  "pause",
+  "periop2",
+  "timing",
+  "axadia-afnet-8",
+  "canvas",
+  "alone-af",
   "arcadia",
   "cristal",
   "annexa-4",

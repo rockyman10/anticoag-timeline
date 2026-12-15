@@ -34,11 +34,13 @@ jobs:
       - name: verify-cacp-letters
         run: node scripts/verify-cacp-letters.js
 
-      # Both guards exit 1 when a card changes. This pull request adds Deeper
-      # detail for seven cards, so the job accepts that addition and still
-      # fails any other card, digit, or existing-detail change.
+      # Mismatch code is 2. Exit 1 is a crash or an unreadable file and is never
+      # accepted. The accept path runs only while the base does not already
+      # have Deeper detail for the seven batch-4 cards, and only when every
+      # mismatch is the pinned batch4.patch (sha1 52e8e732f9c208c6ff3fcee2097f8e82b853ed0a).
+      # Once those records are on the base, these steps are the guards alone.
       - name: check-trial-digits
-        run: node scripts/check-trial-digits.js || node scripts/ci-accept-batch4-detail.js
+        run: bash scripts/ci-run-card-guard.sh check-trial-digits
 
       - name: diff-card-render
-        run: node scripts/diff-card-render.js || node scripts/ci-accept-batch4-detail.js
+        run: bash scripts/ci-run-card-guard.sh diff-card-render

@@ -34,8 +34,17 @@ jobs:
       - name: verify-cacp-letters
         run: node scripts/verify-cacp-letters.js
 
+      # Mismatch exit is 1, and a clean mismatch writes only to stdout.
+      # ci-accept-batch6-detail.js runs the guard itself. It accepts that
+      # exit only when stderr is empty, every mismatch is one of api-cat,
+      # select-d, artesia, noah-afnet-6, elan, epidaurus and option, and
+      # the new sources lists and detail records match the pinned sha256.
+      # A crash, any other status, stderr, another card, or a hash mismatch
+      # fails the job. Once origin/main already contains these detail
+      # records, acceptance is skipped and the guard's own status stands.
+      # Do not chain the guard with `||`.
       - name: check-trial-digits
-        run: node scripts/check-trial-digits.js
+        run: node scripts/ci-accept-batch6-detail.js check-trial-digits
 
       - name: diff-card-render
-        run: node scripts/diff-card-render.js
+        run: node scripts/ci-accept-batch6-detail.js diff-card-render

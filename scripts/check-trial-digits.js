@@ -6,10 +6,7 @@
  * an inline card. A mismatch is any field whose digit characters, in order,
  * differ. Ratio tokens such as 1:1 are checked the same way.
  * Usage: node scripts/check-trial-digits.js [--base origin/main]
- * Exit 2 if any field mismatches. That is the mismatch code, and the only
- * code an accept step may treat as a completed comparison. Exit 1 if a file
- * cannot be read. An uncaught throw is a crash and is not exit 2.
- * It never edits files.
+ * Exit 1 if any field mismatches. It never edits files.
  */
 const fs = require("fs");
 const path = require("path");
@@ -98,6 +95,10 @@ for (const t of baseTrials) if (!head.some(x => x.id === t.id)) mismatches.push(
 if (mismatches.length) {
   mismatches.forEach(m => console.log(`${m.id} ${m.field}: ${m.msg}`));
   console.log(`check-trial-digits: FAILED — ${mismatches.length} mismatch(es) across ${fields} field(s) vs ${base}`);
-  process.exit(2);
+  // Do not process.exit here. A large pipe buffer can drop this summary
+  // when the process exits before stdout drains, and the accept script then
+  // sees no summary line.
+  process.exitCode = 1;
+} else {
+  console.log(`check-trial-digits: 0 digit mismatches across ${fields} fields vs ${base}`);
 }
-console.log(`check-trial-digits: 0 digit mismatches across ${fields} fields vs ${base}`);

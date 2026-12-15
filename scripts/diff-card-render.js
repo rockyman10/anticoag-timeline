@@ -7,10 +7,7 @@
  * The text render applies the page's Limitations dedupe on the working copy only
  * (a Deeper detail bullet that repeats the journal Limitations sentence is omitted).
  * Usage: node scripts/diff-card-render.js [--base origin/main]
- * Exit 2 if any card differs. That is the mismatch code, and the only code
- * an accept step may treat as a completed comparison. Exit 1 if a file cannot
- * be read. An uncaught throw is a crash and is not exit 2.
- * It never edits files.
+ * Exit 1 if any card differs. It never edits files.
  */
 const fs = require("fs");
 const path = require("path");
@@ -202,6 +199,10 @@ for (const t of baseCards) if (!head.some(x => x.id === t.id)) diffs.push(t.id +
 if (diffs.length) {
   diffs.forEach(d => console.log(d));
   console.log(`diff-card-render: FAILED — ${diffs.length} difference(s) across ${head.length} card(s) vs ${base}`);
-  process.exit(2);
+  // Do not process.exit here. A large pipe buffer can drop this summary
+  // when the process exits before stdout drains, and the accept script then
+  // sees no summary line.
+  process.exitCode = 1;
+} else {
+  console.log(`diff-card-render: IDENTICAL — ${head.length} cards, 0 data diffs, 0 rendered-text diffs vs ${base}`);
 }
-console.log(`diff-card-render: IDENTICAL — ${head.length} cards, 0 data diffs, 0 rendered-text diffs vs ${base}`);

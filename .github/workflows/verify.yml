@@ -34,13 +34,17 @@ jobs:
       - name: verify-cacp-letters
         run: node scripts/verify-cacp-letters.js
 
-      # Mismatch code is 2. Exit 1 is a crash or an unreadable file and is never
-      # accepted. The accept path runs only while the base does not already
-      # have Deeper detail for the seven batch-4 cards, and only when every
-      # mismatch is the pinned batch4.patch (sha1 52e8e732f9c208c6ff3fcee2097f8e82b853ed0a).
-      # Once those records are on the base, these steps are the guards alone.
+      # Mismatch exit is 1, and a clean mismatch writes only to stdout.
+      # ci-accept-batch5-detail.js runs the guard itself. It accepts that
+      # exit only when stderr is empty, every mismatch is one of arcadia,
+      # cristal, annexa-4, attract, home-pe, atis-nvaf and amulet-ide, and
+      # the new sources lists and detail records match the pinned sha256.
+      # A crash, any other status, stderr, another card, or a hash mismatch
+      # fails the job. Once origin/main already contains these detail
+      # records, acceptance is skipped and the guard's own status stands.
+      # Do not chain the guard with `||`.
       - name: check-trial-digits
-        run: bash scripts/ci-run-card-guard.sh check-trial-digits
+        run: node scripts/ci-accept-batch5-detail.js check-trial-digits
 
       - name: diff-card-render
-        run: bash scripts/ci-run-card-guard.sh diff-card-render
+        run: node scripts/ci-accept-batch5-detail.js diff-card-render

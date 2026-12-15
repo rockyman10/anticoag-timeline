@@ -812,6 +812,13 @@ window.ANTICOAG_TRIALS = [
         "text": "Home treatment still required the physician's agreement, so how either rule performs without that clinical override remains open.",
         "source": "HOME-PE"
       }
+    ],
+    "sources": [
+      {
+        "label": "HOME-PE full text (PubMed Central)",
+        "citation": "Roy PM, et al. Eur Heart J. 2021;42(33):3146-3157. Free full text, PMC8408662.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8408662/"
+      }
     ]
   },
   {
@@ -1063,6 +1070,13 @@ window.ANTICOAG_TRIALS = [
       {
         "text": "Moderate-to-severe post-thrombotic syndrome was lower with thrombolysis as a secondary finding, so whether a selected subgroup benefits remains open.",
         "source": "ATTRACT"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ATTRACT full text (PubMed Central)",
+        "citation": "Vedantham S, et al. N Engl J Med. 2017;377(23):2240-2252. Free full text, PMC5763501.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5763501/"
       }
     ]
   },
@@ -2195,6 +2209,23 @@ window.ANTICOAG_TRIALS = [
         "text": "Do the results apply outside Japan and to specific antiplatelets? Physicians chose the antiplatelet from a predefined list (aspirin 52%, clopidogrel 31%, cilostazol 17%), and all sites were in Japan.",
         "source": "ATIS-NVAF"
       }
+    ],
+    "sources": [
+      {
+        "label": "ATIS-NVAF full text (PubMed Central)",
+        "citation": "Okazaki S, et al. JAMA Neurol. 2025;82(12):1227-1234. Free full text, PMC12501853.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12501853/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      },
+      {
+        "label": "XARELTO (rivaroxaban) U.S. prescribing information",
+        "citation": "XARELTO (rivaroxaban). DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610. Version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
+      }
     ]
   },
   {
@@ -3189,6 +3220,18 @@ window.ANTICOAG_TRIALS = [
         "text": "Because the trial stopped early, a small true difference is not excluded, so the question for atrial cardiopathy remains open.",
         "source": "ARCADIA"
       }
+    ],
+    "sources": [
+      {
+        "label": "ARCADIA full text (PubMed Central)",
+        "citation": "Kamel H, et al. JAMA. 2024;331(7):573-581. Free full text, PMC10851142.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10851142/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      }
     ]
   },
   {
@@ -3600,6 +3643,13 @@ window.ANTICOAG_TRIALS = [
       {
         "text": "The trial compared two devices, not a device with anticoagulation, so it does not answer how Amulet compares with a DOAC.",
         "source": "AMULET IDE"
+      }
+    ],
+    "sources": [
+      {
+        "label": "AMULET IDE full text (PubMed Central)",
+        "citation": "Lakkireddy D, et al. Circulation. 2021;144(19):1543-1552. Free full text, PMC8570346.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8570346/"
       }
     ]
   },
@@ -4779,6 +4829,23 @@ window.ANTICOAG_TRIALS = [
         "source": "ANNEXA-4",
         "addressedBy": "ANNEXA-I"
       }
+    ],
+    "sources": [
+      {
+        "label": "ANNEXA-4 full text (PubMed Central)",
+        "citation": "Connolly SJ, et al. N Engl J Med. 2019;380(14):1326-1335. Free full text, PMC6699827.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6699827/"
+      },
+      {
+        "label": "ANDEXXA (andexanet alfa) U.S. prescribing information",
+        "citation": "ANDEXXA (coagulation factor Xa [recombinant], inactivated-zhzo). DailyMed setid 2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c. Version 7, effective 2025-05-23. Predates the U.S. license revocation effective Dec 23, 2025.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c"
+      },
+      {
+        "label": "Federal Register notice: ANDEXXA biologics license revocation",
+        "citation": "U.S. Food and Drug Administration. AstraZeneca AB: Determination That the License for ANDEXXA (Coagulation Factor Xa (Recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency. 91 FR 79711, Doc. 2026-24603, published December 4, 2026. \"DATES: Revoked as of December 23, 2025.\"",
+        "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24603/astrazeneca-ab-determination-that-the-license-for-andexxa-coagulation-factor-xa-recombinant"
+      }
     ]
   },
   {
@@ -5941,6 +6008,18 @@ window.ANTICOAG_TRIALS = [
         "text": "Whether the difference matters once below-knee DVT is set aside, and whether aspirin is cost-effective despite more events, is not settled by the trial. The authors point to a cost-effectiveness analysis.",
         "source": "CRISTAL"
       }
+    ],
+    "sources": [
+      {
+        "label": "CRISTAL full text (PubMed Central)",
+        "citation": "CRISTAL Study Group; Sidhu VS, et al. JAMA. 2022;328(8):719-727. Free full text, PMC9399863.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399863/"
+      },
+      {
+        "label": "LOVENOX (enoxaparin) U.S. prescribing information",
+        "citation": "LOVENOX (enoxaparin sodium). DailyMed setid 5017a927-2a24-4f27-89f9-27c805bf7d59. Version 33, effective 2026-05-28.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59"
+      }
     ]
   },
   {
@@ -6234,5 +6313,12 @@ window.ANTICOAG_TRIAL_DETAIL_IDS = [
   "re-sonate",
   "augustus",
   "mariner",
-  "magellan"
+  "magellan",
+  "arcadia",
+  "cristal",
+  "annexa-4",
+  "attract",
+  "home-pe",
+  "atis-nvaf",
+  "amulet-ide"
 ];

@@ -34,14 +34,13 @@ jobs:
       - name: verify-cacp-letters
         run: node scripts/verify-cacp-letters.js
 
-      # A new card makes both guards exit 1. ci-accept-halo-sce runs the
-      # guard itself. It accepts that exit only when it is the mismatch
-      # exit (not a crash), the only mismatch is halo-sce, and the card
-      # bytes match the pinned patch hash. Once origin/main already
-      # contains halo-sce, acceptance is skipped and the guard's own
-      # status stands, so main and later pull requests stay on the guard.
+      # Mismatch code is 2. Exit 1 is a crash or an unreadable file and is never
+      # accepted. The accept path runs only while the base does not already
+      # have Deeper detail for the seven batch-4 cards, and only when every
+      # mismatch is the pinned batch4.patch (sha1 52e8e732f9c208c6ff3fcee2097f8e82b853ed0a).
+      # Once those records are on the base, these steps are the guards alone.
       - name: check-trial-digits
-        run: node scripts/ci-accept-halo-sce.js check-trial-digits
+        run: bash scripts/ci-run-card-guard.sh check-trial-digits
 
       - name: diff-card-render
-        run: node scripts/ci-accept-halo-sce.js diff-card-render
+        run: bash scripts/ci-run-card-guard.sh diff-card-render

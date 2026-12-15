@@ -2640,6 +2640,23 @@ window.ANTICOAG_TRIALS = [
         "text": "Because clinicians picked the drug and dose, the trial does not answer how any one named DOAC or dose compares with LMWH.",
         "source": "CANVAS"
       }
+    ],
+    "sources": [
+      {
+        "label": "CANVAS full text (PubMed Central)",
+        "citation": "Schrag D, et al. JAMA. 2023;329(22):1924-1933. Free full text, PMC10265290.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10265290/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      },
+      {
+        "label": "XARELTO (rivaroxaban) U.S. prescribing information",
+        "citation": "XARELTO (rivaroxaban). DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610. Version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
+      }
     ]
   },
   {
@@ -2903,6 +2920,18 @@ window.ANTICOAG_TRIALS = [
         "source": "PAUSE",
         "addressedBy": "PAUSE"
       }
+    ],
+    "sources": [
+      {
+        "label": "BRIDGE full text (PubMed Central author manuscript)",
+        "citation": "Douketis JD, et al. N Engl J Med. 2015;373:823-833. Free author manuscript, PMC4931686.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4931686/"
+      },
+      {
+        "label": "FRAGMIN (dalteparin sodium) U.S. prescribing information",
+        "citation": "FRAGMIN (dalteparin sodium). DailyMed setid 23527b8b-9b28-4e6d-9751-33b143975ac7. Version 29, effective 2026-12-08.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7"
+      }
     ]
   },
   {
@@ -2931,7 +2960,29 @@ window.ANTICOAG_TRIALS = [
     "journalClub": "PAUSE was not randomized. It was a single-strategy management cohort judged against prespecified thresholds, so it shows low event rates with this protocol, not that bridging or a different schedule is worse. The bleeding threshold reads cohort by cohort: excluded only for dabigatran in the primary analysis (apixaban P=.051; rivaroxaban P=.36). In the per-protocol analysis it was met for dabigatran and apixaban, not rivaroxaban. It stands beside BRIDGE (warfarin, randomized).",
     "guidelines": [],
     "caveats": "The study was not randomized (prospective management cohort). Primary-outcome CIs are 1-sided. The arterial thromboembolism threshold (<1.5%) was met in all three cohorts. The 2% major-bleeding threshold was excluded only for dabigatran. Protocol timings are trial protocol. Edoxaban not studied. Patients with VTE not included.",
-    "practiceTakeaway": "In PAUSE, patients with AF who paused apixaban, dabigatran, or rivaroxaban on a standard schedule without heparin bridging had low 30-day major bleeding (1.35%, 0.90%, and 1.85%) and arterial thromboembolism below 1.5% in each group. Only the dabigatran group's upper confidence limit fell below the 2% major-bleeding safety threshold."
+    "practiceTakeaway": "In PAUSE, patients with AF who paused apixaban, dabigatran, or rivaroxaban on a standard schedule without heparin bridging had low 30-day major bleeding (1.35%, 0.90%, and 1.85%) and arterial thromboembolism below 1.5% in each group. Only the dabigatran group's upper confidence limit fell below the 2% major-bleeding safety threshold.",
+    "sources": [
+      {
+        "label": "PAUSE full text (PubMed Central)",
+        "citation": "Douketis JD, et al. JAMA Intern Med. 2019;179(11):1469-1478. Free full text, PMC6686768.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686768/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      },
+      {
+        "label": "XARELTO (rivaroxaban) U.S. prescribing information",
+        "citation": "XARELTO (rivaroxaban). DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610. Version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
+      },
+      {
+        "label": "PRADAXA (dabigatran etexilate) capsules U.S. prescribing information",
+        "citation": "PRADAXA (dabigatran etexilate) capsules. DailyMed setid ba74e3cd-b06f-4145-b284-5fd6b84ff3c9. Version 48, effective 2025-06-25.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ba74e3cd-b06f-4145-b284-5fd6b84ff3c9"
+      }
+    ]
   },
   {
     "id": "mariner",
@@ -4412,7 +4463,19 @@ window.ANTICOAG_TRIALS = [
       }
     ],
     "caveats": "The trial was underpowered, with 97 randomized against a revised target of 108 and an original target of 222, with fewer events than planned. Absence of a significant difference is not evidence of equivalence. The primary safety endpoint includes death from any cause, so it is not a bleeding-only endpoint and is not lined up against RENAL-AF's bleeding-only primary. One apixaban protocol dose (2.5 mg twice daily) was tested against phenprocoumon, which is not warfarin. Open-label. Published in the 2023 issue (Epub 2022).",
-    "practiceTakeaway": "In AXADIA-AFNET 8, apixaban 2.5 mg twice daily did not meet noninferiority versus phenprocoumon for major bleeding, clinically relevant nonmajor bleeding, or death in AF on hemodialysis (45.8% vs 51.0%; HR 0.93; 95% CI 0.53–1.65). The trial enrolled 97 patients."
+    "practiceTakeaway": "In AXADIA-AFNET 8, apixaban 2.5 mg twice daily did not meet noninferiority versus phenprocoumon for major bleeding, clinically relevant nonmajor bleeding, or death in AF on hemodialysis (45.8% vs 51.0%; HR 0.93; 95% CI 0.53–1.65). The trial enrolled 97 patients.",
+    "sources": [
+      {
+        "label": "AXADIA–AFNET 8 full text and supplement (open access, PubMed Central)",
+        "citation": "Reinecke H, et al. Circulation. 2023;147:296-309. Open access, PMC9875840.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9875840/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      }
+    ]
   },
   {
     "id": "elan",
@@ -5479,6 +5542,23 @@ window.ANTICOAG_TRIALS = [
         "text": "Do the results extend to older patients, higher CHA₂DS₂-VASc scores, or populations outside South Korea? The trial enrolled adults aged 19–80 years with a mean score of 2.1.",
         "source": "ALONE-AF"
       }
+    ],
+    "sources": [
+      {
+        "label": "ALONE-AF full text (PubMed Central)",
+        "citation": "Kim D, et al. JAMA. 2025;334(14):1246-1254. Free full text, PMC12400166.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+      },
+      {
+        "label": "XARELTO (rivaroxaban) U.S. prescribing information",
+        "citation": "XARELTO (rivaroxaban). DailyMed setid 10db92f9-2300-4a80-836b-673e1ae91610. Version 65, effective 2026-09-10.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
+      }
     ]
   },
   {
@@ -5859,6 +5939,18 @@ window.ANTICOAG_TRIALS = [
         "text": "The abstract does not give separate event counts for mechanical heart valves, so the size of any effect in that higher-risk group is not shown.",
         "source": "PERIOP2"
       }
+    ],
+    "sources": [
+      {
+        "label": "PERIOP2 full text and supplement (open access, PubMed Central)",
+        "citation": "Kovacs MJ, et al. BMJ. 2021;373:n1205. Open access, PMC8188228.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8188228/"
+      },
+      {
+        "label": "FRAGMIN (dalteparin sodium) U.S. prescribing information",
+        "citation": "FRAGMIN (dalteparin sodium). DailyMed setid 23527b8b-9b28-4e6d-9751-33b143975ac7. Version 29, effective 2026-12-08.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23527b8b-9b28-4e6d-9751-33b143975ac7"
+      }
     ]
   },
   {
@@ -5940,6 +6032,18 @@ window.ANTICOAG_TRIALS = [
         "text": "The abstract does not report stroke severity, so how early starts perform after larger strokes is not shown. ELAN set timing by stroke severity.",
         "source": "TIMING",
         "addressedBy": "ELAN"
+      }
+    ],
+    "sources": [
+      {
+        "label": "TIMING full text and supplement (open access, PubMed Central)",
+        "citation": "Oldgren J, et al. Circulation. 2022;146:1056-1066. Open access, PMC9648987.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9648987/"
+      },
+      {
+        "label": "ELIQUIS (apixaban) U.S. prescribing information",
+        "citation": "ELIQUIS (apixaban). DailyMed setid e9481622-7cc6-418a-acb6-c5450daae9b0. Version 39, effective 2026-08-17.",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
       }
     ]
   },
@@ -6274,5 +6378,12 @@ window.ANTICOAG_TRIAL_DETAIL_IDS = [
   "re-sonate",
   "augustus",
   "mariner",
-  "magellan"
+  "magellan",
+  "bridge",
+  "pause",
+  "periop2",
+  "timing",
+  "axadia-afnet-8",
+  "canvas",
+  "alone-af"
 ];

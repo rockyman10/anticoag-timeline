@@ -9,6 +9,11 @@ Newest first. Record site changes here. The site does not render this file.
 - The card is a summary card with no Deeper detail record. It is not yet in the LAAO pathway or the LAAO framework.
 - The same strings are in the Capacitor copy. Educational only. Wording stays DOAC. reviewedBy unchanged.
 
+## 2026-12-14 — Deeper detail for seven more trial cards
+
+- BRIDGE, PAUSE, PERIOP2, TIMING, AXADIA-AFNET 8, CANVAS and ALONE-AF now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT where the paper allows one, trial dosing vs the current U.S. label, TTR where reported, conduct, funding, limitations). Each number is tied to a section, table or figure source note from the free full text in PubMed Central (with the BMJ, Circulation or AXADIA supplement where open access), or the current U.S. label (ELIQUIS v39, XARELTO v65, PRADAXA v48, FRAGMIN v29). The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and each card gets a sources list with the PMC link and the labels used.
+- No existing card wording changed. The same strings are in the Capacitor copies. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-12-14 — RE-MEDY guideline entry removed
 
 - RE-MEDY: removed the CHEST 2021 guideline entry. The guideline names the shared RE-MEDY and RE-SONATE paper only as reference 201 (p e608); its text and Table 17 (pp e584–e585) use only the RE-SONATE comparison. RE-SONATE keeps its CHEST entry. No other card text changed. The name RE-MEDY also appears in reference 178 (p e607), a pooled thrombophilia analysis cited in the antiphospholipid Table 12 footnote (p e577).

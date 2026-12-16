@@ -1567,6 +1567,13 @@ window.ANTICOAG_TRIALS = [
         "source": "VOYAGER PAD",
         "addressedBy": "VOYAGER PAD"
       }
+    ],
+    "sources": [
+      {
+        "label": "COMPASS full text (publisher's PDF, Utrecht University repository)",
+        "citation": "Eikelboom JW, et al. N Engl J Med. 2017;377(14):1319-1330. doi:10.1056/NEJMoa1709118. Publisher's PDF, Utrecht University repository.",
+        "url": "https://dspace.library.uu.nl/bitstreams/bc95b775-17a0-41e5-b0e4-cc1da4566f17/download"
+      }
     ]
   },
   {
@@ -1948,6 +1955,13 @@ window.ANTICOAG_TRIALS = [
         "text": "Do other DOACs give the same bleeding benefit in this setting? AUGUSTUS (apixaban) and ENTRUST-AF PCI (edoxaban) later tested DOAC-based regimens after PCI.",
         "source": "AUGUSTUS",
         "addressedBy": "ENTRUST-AF PCI"
+      }
+    ],
+    "sources": [
+      {
+        "label": "RE-DUAL PCI full text (publisher's PDF, University of Szeged repository)",
+        "citation": "Cannon CP, et al. N Engl J Med. 2017;377(16):1513-1524. doi:10.1056/NEJMoa1708454. Publisher's PDF, University of Szeged repository.",
+        "url": "https://publicatio.bibl.u-szeged.hu/16905/1/2017_Dual_Antithrombotic_NEJM.pdf"
       }
     ]
   },
@@ -2643,6 +2657,13 @@ window.ANTICOAG_TRIALS = [
         "text": "What happens after the six-month treatment period in active cancer? API-CAT later compared reduced-dose with full-dose apixaban for extended treatment.",
         "source": "API-CAT",
         "addressedBy": "API-CAT"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Caravaggio full text (publisher's PDF, Leiden University repository)",
+        "citation": "Agnelli G, et al. N Engl J Med. 2020;382(17):1599-1607. doi:10.1056/NEJMoa1915103. Publisher's PDF, Leiden University repository.",
+        "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3184872/1?col=81522199330002711"
       }
     ]
   },
@@ -3987,6 +4008,13 @@ window.ANTICOAG_TRIALS = [
         "source": "ATLANTIS",
         "addressedBy": "ATLANTIS"
       }
+    ],
+    "sources": [
+      {
+        "label": "ENVISAGE-TAVI AF full text (publisher's PDF, Erasmus repository)",
+        "citation": "Van Mieghem NM, et al. N Engl J Med. 2021;385(23):2150-2160. doi:10.1056/NEJMoa2111016. Publisher's PDF (version of record), Erasmus University Rotterdam repository.",
+        "url": "https://pure.eur.nl/ws/files/44494434/Edoxaban_versus_Vitamin_K_Antagonist.pdf"
+      }
     ]
   },
   {
@@ -4657,6 +4685,13 @@ window.ANTICOAG_TRIALS = [
         "text": "The trial enrolled patients whose physicians were uncertain about timing, so how the results apply to patients in whom a delay already seemed clearly needed remains open.",
         "source": "OPTIMAS"
       }
+    ],
+    "sources": [
+      {
+        "label": "OPTIMAS full text (publisher's PDF, Oxford ORA repository)",
+        "citation": "Werring DJ, et al. Lancet. 2024;404:1731-1741. doi:10.1016/S0140-6736(24)02197-4. Publisher's PDF, Oxford University Research Archive.",
+        "url": "https://ora.ox.ac.uk/objects/uuid:43201be0-2c5a-4986-882b-a9b95945a997/files/rpg15bh77c"
+      }
     ]
   },
   {
@@ -4699,6 +4734,13 @@ window.ANTICOAG_TRIALS = [
       {
         "text": "With fewer ischemic strokes offset by more recurrent intracerebral hemorrhage, which survivors gain overall remains open.",
         "source": "PRESTIGE-AF"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PRESTIGE-AF full text (publisher's PDF, King's College London repository)",
+        "citation": "Veltkamp R, et al. Lancet. 2025;405(10482):927-936. doi:10.1016/S0140-6736(25)00333-2. Publisher's PDF (version of record), King's College London repository.",
+        "url": "https://kclpure.kcl.ac.uk/ws/files/326507713/Prestige_AF_Lancet.pdf"
       }
     ]
   },
@@ -5198,6 +5240,13 @@ window.ANTICOAG_TRIALS = [
         "text": "Can a lower-dose or catheter-directed approach keep the hemodynamic benefit with less bleeding? PEITHO did not test this. The later HI-PEITHO trial found that ultrasound-facilitated catheter-directed alteplase plus anticoagulation reduced 7-day PE death, decompensation or recurrent PE compared with anticoagulation alone, without significantly higher major bleeding. Whether a lower-dose systemic approach does the same remains open.",
         "source": "PEITHO",
         "addressedBy": "HI-PEITHO"
+      }
+    ],
+    "sources": [
+      {
+        "label": "PEITHO full text (publisher's PDF, UCLouvain DIAL repository)",
+        "citation": "Meyer G, et al. N Engl J Med. 2014;370(15):1402-1411. doi:10.1056/NEJMoa1302097. Publisher's PDF, UCLouvain DIAL repository.",
+        "url": "https://research.dial.uclouvain.be/bitstreams/5d8a8545-535b-432b-85c9-299efa75e6ab/download"
       }
     ]
   },
@@ -6552,5 +6601,12 @@ window.ANTICOAG_TRIAL_DETAIL_IDS = [
   "noah-afnet-6",
   "elan",
   "epidaurus",
-  "option"
+  "option",
+  "re-dual-pci",
+  "caravaggio",
+  "compass",
+  "optimas",
+  "envisage-tavi-af",
+  "peitho",
+  "prestige-af"
 ];

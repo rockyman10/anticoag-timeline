@@ -44,7 +44,7 @@ jobs:
       # records, acceptance is skipped and the guard's own status stands.
       # Do not chain the guard with `||`.
       - name: check-trial-digits
-        run: node scripts/ci-accept-batch6-detail.js check-trial-digits
+        run: node scripts/ci-accept-batch7-detail.js check-trial-digits
 
       - name: diff-card-render
-        run: node scripts/ci-accept-batch6-detail.js diff-card-render
+        run: node scripts/ci-accept-batch7-detail.js diff-card-render

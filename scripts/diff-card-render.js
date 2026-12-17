@@ -24,7 +24,7 @@ const DETAILS = "js/data/trial-details.js";
 function readRev(rev, rel) {
   if (!rev) return fs.readFileSync(path.join(root, rel), "utf8");
   try {
-    return execFileSync("git", ["show", `${rev}:${rel}`], { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    return execFileSync("git", ["show", `${rev}:${rel}`], { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], maxBuffer: 64 * 1024 * 1024 });
   } catch (e) {
     return null;
   }

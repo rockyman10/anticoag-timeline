@@ -2,6 +2,11 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-16 — Deeper detail for seven more trial cards (batch 7)
+
+- RE-DUAL PCI, Caravaggio, COMPASS, OPTIMAS, ENVISAGE-TAVI AF, PEITHO and PRESTIGE-AF now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT only where the paper allows one, trial dosing, TTR where reported, conduct, funding, limitations). Each number is tied to a section, table or figure source note from a free full-text PDF (the publisher's version of record from a university repository: Szeged for RE-DUAL PCI, Leiden for Caravaggio, Utrecht for COMPASS, Oxford ORA for OPTIMAS, Erasmus for ENVISAGE-TAVI AF, UCLouvain DIAL for PEITHO, King's College London for PRESTIGE-AF). Supplements were not available, so no number comes from one. The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and each card gets a sources list with the PDF link.
+- No existing card wording changed. The same strings are in the Capacitor copies. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-12-15 — NOAH-AFNET 6 caveat and ANDEXXA footnote wording
 
 - The NOAH-AFNET 6 caveats no longer say that a standalone major-bleeding percentage is not supported. Table 3 and the Results report major bleeding alone: 2.1% vs 1.0% per patient-year, adjusted hazard ratio 2.10 (95% CI 1.30–3.38), P=0.002. The abstract's safety composite of death or major bleeding (hazard ratio 1.31) is kept.

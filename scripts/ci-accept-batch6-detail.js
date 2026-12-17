@@ -84,7 +84,8 @@ function readRev(rev, rel) {
     return execFileSync("git", ["show", `${rev}:${rel}`], {
       cwd: root,
       encoding: "utf8",
-      stdio: ["ignore", "pipe", "pipe"]
+      stdio: ["ignore", "pipe", "pipe"],
+      maxBuffer: 64 * 1024 * 1024
     });
   } catch (e) {
     return null;

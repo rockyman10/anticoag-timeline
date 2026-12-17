@@ -29,7 +29,7 @@ function load(src, filename) {
 function readRev(rev, relPath) {
   if (!rev) return fs.readFileSync(path.join(root, relPath), "utf8");
   try {
-    return execFileSync("git", ["show", `${rev}:${relPath}`], { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    return execFileSync("git", ["show", `${rev}:${relPath}`], { cwd: root, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], maxBuffer: 64 * 1024 * 1024 });
   } catch (e) {
     return null;
   }

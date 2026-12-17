@@ -2,6 +2,12 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-15 — NOAH-AFNET 6 caveat and ANDEXXA footnote wording
+
+- The NOAH-AFNET 6 caveats no longer say that a standalone major-bleeding percentage is not supported. Table 3 and the Results report major bleeding alone: 2.1% vs 1.0% per patient-year, adjusted hazard ratio 2.10 (95% CI 1.30–3.38), P=0.002. The abstract's safety composite of death or major bleeding (hazard ratio 1.31) is kept.
+- The Learn graphic footnote for the ANDEXXA sources now says "U.S. market withdrawal of Andexxa (U.S. sales ended Dec 22, 2025)" instead of "effective Dec 22, 2025", because Dec 22 is the date U.S. sales ended and the license was revoked effective Dec 23, 2025.
+- No other wording changed. The Capacitor copies match. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-12-15 — ANNEXA-4 withdrawal dates
 
 - The ANNEXA-4 card's background, safety and caveats now give both U.S. dates: sales ended Dec 22, 2025, and FDA revoked the Andexxa biologics license effective Dec 23, 2025, at AstraZeneca's request, citing commercial reasons. The unsourced "United Kingdom/European Union/Japan statements" wording is replaced by the EU status: Ondexxya's conditional authorisation was renewed by European Commission Implementing Decision C(2026) 2218 of Mar 26, 2026. The card's sources list gains the FDA Safety Communication of 12/18/2025 and that Commission decision; the Federal Register notice (91 FR 79711, Doc. 2026-24603) was already listed.

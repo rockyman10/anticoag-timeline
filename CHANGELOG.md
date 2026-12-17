@@ -2,6 +2,11 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-15 — ANNEXA-4 withdrawal dates
+
+- The ANNEXA-4 card's background, safety and caveats now give both U.S. dates: sales ended Dec 22, 2025, and FDA revoked the Andexxa biologics license effective Dec 23, 2025, at AstraZeneca's request, citing commercial reasons. The unsourced "United Kingdom/European Union/Japan statements" wording is replaced by the EU status: Ondexxya's conditional authorisation was renewed by European Commission Implementing Decision C(2026) 2218 of Mar 26, 2026. The card's sources list gains the FDA Safety Communication of 12/18/2025 and that Commission decision; the Federal Register notice (91 FR 79711, Doc. 2026-24603) was already listed.
+- No other field changed: not the Deeper detail, its source notes, or any other card. The Capacitor copy matches. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-12-15 — Deeper detail for seven more trial cards (batch 6)
 
 - API-CAT, SELECT-D, ARTESiA, NOAH-AFNET 6, ELAN, EPIDAURUS and OPTION now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT only where the paper allows one, trial dosing vs the U.S. label where one applies, conduct, funding, limitations). Each number is tied to a section, table or figure source note from a free full-text PDF (publisher's version from a university repository for API-CAT, SELECT-D, NOAH-AFNET 6 and OPTION; the open-access Nature Medicine article for EPIDAURUS; the author accepted version for ARTESiA and ELAN), or the U.S. label (ELIQUIS v39, XARELTO v65, FRAGMIN v29, SAVAYSA v28). Supplements were not available, so no number comes from one. The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and each card gets a sources list with the PDF link and the labels used.

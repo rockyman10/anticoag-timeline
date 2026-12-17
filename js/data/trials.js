@@ -4968,19 +4968,19 @@ window.ANTICOAG_TRIALS = [
     "intervention": "Andexanet alfa for FXa inhibitor–associated major bleeding.",
     "comparator": "Single-cohort efficacy study.",
     "primaryResult": "Effective hemostasis in a high proportion. Anti-FXa activity rapidly reduced.",
-    "safety": "Thrombotic events observed after andexanet. Later ANNEXA-I and FDA review made TE risk central to U.S. market withdrawal of Andexxa (effective Dec 22, 2025).",
+    "safety": "Thrombotic events observed after andexanet. Later ANNEXA-I and FDA review made TE risk central to U.S. market withdrawal of Andexxa (U.S. sales ended Dec 22, 2025; license revoked effective Dec 23, 2025).",
     "takeaway": "Historically important hemostasis cohort for andexanet. ANNEXA-4 is not a basis for using Andexxa in the U.S. after the Dec 22, 2025 market withdrawal.",
     "cite": "Connolly SJ, et al. N Engl J Med. 2019.",
     "doi": "10.1056/NEJMoa1814051",
     "url": "https://doi.org/10.1056/NEJMoa1814051",
     "expectedResults": null,
-    "background": "Andexanet needed clinical hemostasis data for FXa-inhibitor major bleeding. ANNEXA-4 supported labeling and use. Subsequent ANNEXA-I TE signals and FDA review led AstraZeneca to end U.S. sales and withdraw the biologics license application effective Dec 22, 2025. Andexanet (Ondexxya) may remain available outside the U.S. Country availability varies.",
+    "background": "Andexanet needed clinical hemostasis data for FXa-inhibitor major bleeding. ANNEXA-4 supported labeling and use. After ANNEXA-I safety signals and FDA review, AstraZeneca asked FDA to revoke the biologics license, citing commercial reasons; FDA revoked it effective Dec 23, 2025, and AstraZeneca ended U.S. sales on Dec 22, 2025. In the EU, andexanet (Ondexxya) remains conditionally authorised (renewed Mar 26, 2026).",
     "designNotes": "Prospective single-cohort study of andexanet in acute major bleeding on FXa inhibitors (not a randomized vs usual-care design).",
     "strengths": "Showed rapid anti-FXa reduction and high rates of effective hemostasis in a selected major-bleed cohort.",
     "limitations": "No randomized usual-care control. Thrombotic events after treatment. Superseded as a U.S. practice directive by Dec 2025 withdrawal.",
     "journalClub": "ANNEXA-4 explains why andexanet entered practice. It is read as historical evidence. The later context is U.S. Dec 2025 withdrawal and institutional 4F-PCC pathways. The FDA safety communication is the source for current U.S. status.",
     "guidelines": [],
-    "caveats": "Single-cohort design. TE after reversal. U.S. Andexxa withdrawn Dec 22, 2025. Geographic availability differs (United Kingdom/European Union/Japan statements late 2025).",
+    "caveats": "Single-cohort design. TE after reversal. U.S. Andexxa withdrawn (sales ended Dec 22, 2025; license revoked effective Dec 23, 2025). In the EU, Ondexxya remains conditionally authorised (European Commission renewal, Mar 26, 2026).",
     "practiceTakeaway": "In ANNEXA-4, andexanet produced effective hemostasis in a high proportion of patients with acute major bleeding on a factor Xa inhibitor and rapidly reduced anti-factor Xa activity. Andexxa left the U.S. market on Dec 22, 2025.",
     "regulatoryNote": "U.S. withdrawn Dec 2025",
     "questionsAnswered": [
@@ -5015,6 +5015,16 @@ window.ANTICOAG_TRIALS = [
         "label": "Federal Register notice: ANDEXXA biologics license revocation",
         "citation": "U.S. Food and Drug Administration. AstraZeneca AB: Determination That the License for ANDEXXA (Coagulation Factor Xa (Recombinant), Inactivated-zhzo) Was Revoked for Reasons of Safety, Purity or Potency. 91 FR 79711, Doc. 2026-24603, published December 4, 2026. \"DATES: Revoked as of December 23, 2025.\"",
         "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24603/astrazeneca-ab-determination-that-the-license-for-andexxa-coagulation-factor-xa-recombinant"
+      },
+      {
+        "label": "FDA Safety Communication: Update on the safety of ANDEXXA",
+        "citation": "U.S. Food and Drug Administration. FDA Safety Communication, 12/18/2025 (content current as of 12/19/2025). \"... the company has submitted a request to voluntarily withdraw the BLA for the product for commercial reasons. Additionally, the company has confirmed that it will end U.S. commercial sales today, December 22, 2025.\"",
+        "url": "https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication"
+      },
+      {
+        "label": "European Commission Implementing Decision C(2026) 2218: Ondexxya conditional authorisation renewed",
+        "citation": "European Commission. Commission Implementing Decision C(2026) 2218 final of 26.3.2026 on the annual renewal of the conditional marketing authorisation for \"Ondexxya - andexanet alfa\". Article 1: \"The conditional marketing authorisation granted by Decision C(2019) 3335 final of 26 April 2019 is renewed.\" Article 3: \"The period of validity of the renewed authorisation shall be one year from 30 April 2026.\"",
+        "url": "https://ec.europa.eu/health/documents/community-register/2026/20260326168966/dec_168966_en.pdf"
       }
     ]
   },

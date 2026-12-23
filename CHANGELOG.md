@@ -2,6 +2,11 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-23 — Deeper detail for seven more trial cards (batch 8)
+
+- FRAIL-AF, CASSINI, WOEST, ATLAS ACS 2–TIMI 51, PROTECT-AF, ANNEXA-I and GALILEO now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, trial dosing, TTR where reported, conduct, funding, limitations). Each number is tied to a section, table or figure source note from the version-of-record full-text PDF (university repository publisher PDFs for FRAIL-AF [Leiden], CASSINI [UCL Discovery], ANNEXA-I [UCLouvain DIAL], and GALILEO [Amsterdam UMC]; local library publisher PDFs for WOEST, ATLAS ACS 2–TIMI 51, and PROTECT-AF). Supplements were not available, so no number comes from one. The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and the four repository-sourced cards get a sources list with the direct PDF link.
+- No existing card wording changed. The same strings are in the Capacitor copies. Educational only. Wording stays DOAC (FRAIL-AF's "non-vitamin K antagonist oral anticoagulant" wording is attributed as the paper's term). reviewedBy unchanged.
+
 ## 2026-12-16 — Deeper detail for seven more trial cards (batch 7)
 
 - RE-DUAL PCI, Caravaggio, COMPASS, OPTIMAS, ENVISAGE-TAVI AF, PEITHO and PRESTIGE-AF now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, NNT only where the paper allows one, trial dosing, TTR where reported, conduct, funding, limitations). Each number is tied to a section, table or figure source note from a free full-text PDF (the publisher's version of record from a university repository: Szeged for RE-DUAL PCI, Leiden for Caravaggio, Utrecht for COMPASS, Oxford ORA for OPTIMAS, Erasmus for ENVISAGE-TAVI AF, UCLouvain DIAL for PEITHO, King's College London for PRESTIGE-AF). Supplements were not available, so no number comes from one. The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and each card gets a sources list with the PDF link.

@@ -2889,6 +2889,13 @@ window.ANTICOAG_TRIALS = [
         "text": "Can risk tools beyond the Khorana score better pick out who gains more than they lose from primary prophylaxis? This remains open.",
         "source": "CASSINI"
       }
+    ],
+    "sources": [
+      {
+        "label": "CASSINI full text (publisher's PDF, UCL Discovery repository)",
+        "citation": "Khorana AA, et al. N Engl J Med. 2019;380(8):720-728. doi:10.1056/NEJMoa1814630. Publisher's PDF (version of record), UCL Discovery repository.",
+        "url": "https://discovery.ucl.ac.uk/id/eprint/10070604/1/Kakkar_Rivaroxaban%20for%20Thromboprophylaxis%20in%20High-Risk%20Ambulatory%20Patients%20with%20Cancer_VoR.pdf"
+      }
     ]
   },
   {
@@ -3858,6 +3865,13 @@ window.ANTICOAG_TRIALS = [
         "source": "ATLANTIS",
         "addressedBy": "ATLANTIS"
       }
+    ],
+    "sources": [
+      {
+        "label": "GALILEO full text (publisher's PDF, Amsterdam UMC repository)",
+        "citation": "Dangas GD, et al. N Engl J Med. 2020;382(2):120-129. doi:10.1056/NEJMoa1911425. Publisher's PDF (version of record), Amsterdam UMC repository.",
+        "url": "https://pure.amsterdamumc.nl/ws/files/142444863/A-controlled-trial-of-rivaroxaban-after-transcatheter-aortic-valve-replacement.pdf"
+      }
     ]
   },
   {
@@ -4491,6 +4505,13 @@ window.ANTICOAG_TRIALS = [
         "text": "Does this apply to frail patients starting anticoagulation for the first time? FRAIL-AF tested switching, not first-time treatment, so this remains open.",
         "source": "FRAIL-AF"
       }
+    ],
+    "sources": [
+      {
+        "label": "FRAIL-AF full text (publisher's PDF, Leiden University repository)",
+        "citation": "Joosten LPT, et al. Circulation. 2024;149(4):279-289. doi:10.1161/CIRCULATIONAHA.123.066485. Publisher's PDF, Leiden University repository.",
+        "url": "https://scholarlypublications.universiteitleiden.nl/download/1887/3720927/1?col=81522199720002711"
+      }
     ]
   },
   {
@@ -5111,6 +5132,13 @@ window.ANTICOAG_TRIALS = [
       {
         "text": "Does better hemostasis translate into better function or survival? The trial did not show a clear early functional or mortality advantage, so this remains open.",
         "source": "ANNEXA-I"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ANNEXA-I full text (publisher's PDF, UCLouvain DIAL repository)",
+        "citation": "Connolly SJ, et al. N Engl J Med. 2024;390(19):1745-1755. doi:10.1056/NEJMoa2313040. Publisher's PDF, UCLouvain DIAL repository.",
+        "url": "https://research.dial.uclouvain.be/bitstreams/f1b07522-6188-4535-b2c3-89206e5f2bbb/download"
       }
     ]
   },
@@ -6618,5 +6646,12 @@ window.ANTICOAG_TRIAL_DETAIL_IDS = [
   "optimas",
   "envisage-tavi-af",
   "peitho",
-  "prestige-af"
+  "prestige-af",
+  "frail-af",
+  "cassini",
+  "woest",
+  "atlas-acs2",
+  "protect-af",
+  "annexa-i",
+  "galileo"
 ];

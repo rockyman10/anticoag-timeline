@@ -3227,6 +3227,13 @@ window.ANTICOAG_TRIALS = [
         "source": "ARCADIA",
         "addressedBy": "ARCADIA"
       }
+    ],
+    "sources": [
+      {
+        "label": "NAVIGATE ESUS full text (publisher's PDF, University of Szeged repository)",
+        "citation": "Hart RG, et al. N Engl J Med. 2018;378(23):2191-2201. doi:10.1056/NEJMoa1802686. Publisher's PDF, University of Szeged repository.",
+        "url": "https://publicatio.bibl.u-szeged.hu/14061/1/nejmoa1802686.pdf"
+      }
     ]
   },
   {
@@ -3279,6 +3286,13 @@ window.ANTICOAG_TRIALS = [
         "text": "Is there an ESUS subgroup, such as atrial cardiopathy, that benefits from anticoagulation? ARCADIA later tested apixaban against aspirin in atrial cardiopathy.",
         "source": "ARCADIA",
         "addressedBy": "ARCADIA"
+      }
+    ],
+    "sources": [
+      {
+        "label": "RE-SPECT ESUS full text (publisher's PDF, Amsterdam UMC repository)",
+        "citation": "Diener HC, et al. N Engl J Med. 2019;380(20):1906-1917. doi:10.1056/NEJMoa1813959. Publisher's PDF (version of record), Amsterdam UMC repository.",
+        "url": "https://pure.amsterdamumc.nl/ws/files/157435150/Dabigatran-for-prevention-of-stroke-after-embolic-stroke-of-undetermined-source.pdf"
       }
     ]
   },
@@ -3675,7 +3689,7 @@ window.ANTICOAG_TRIALS = [
     "primaryResult": "At up to 5 years, ischemic stroke or systemic embolism occurred in 7.8% with closure and 11.4% with control treatment (HR 0.73; 95% CI 0.35–1.52; P = 0.39). Only 31 of 101 planned primary effectiveness events occurred, fewer than the 34 events required to trigger the first planned interim analysis. Enrollment had stopped early, and the trial was underpowered. The long-term estimate was numerically favorable for thromboembolism but imprecise.",
     "safety": "The primary safety endpoint (death, ischemic stroke, systemic embolism, or 7-day device- or procedure-related events requiring major intervention) occurred in 1.0% of implant-attempted patients and met the prespecified performance goal (P < 0.0001). Three pericardial effusions required intervention. Implantation success was 97.8%. Major bleeding was 22.1% with closure and 15.7% with control treatment (HR 1.64; 95% CI 0.96–2.81; P = 0.067), concentrated during the first 3 months.",
     "takeaway": "In AF unsuitable for OAC, Watchman closure met its safety performance goal (1.0% of implant-attempted patients). The trial stopped early, and the 5-year ischemic stroke or systemic embolism estimate was imprecise. The abstract also reports increased early bleeding.",
-    "cite": "Reddy VY, et al. J Am Coll Cardiol. Published online October 31, 2026. doi:10.1016/j.jacc.2026.10.007",
+    "cite": "Reddy VY, et al. J Am Coll Cardiol. 2026;88(25):2676-2691. doi:10.1016/j.jacc.2026.10.007",
     "doi": "10.1016/j.jacc.2026.10.007",
     "url": "https://doi.org/10.1016/j.jacc.2026.10.007",
     "pmid": "43018511",
@@ -5566,6 +5580,11 @@ window.ANTICOAG_TRIALS = [
         "label": "SUNHARBO (asundexian) U.S. prescribing information",
         "citation": "SUNHARBO (asundexian). DailyMed setid f48aee87-69a8-45a6-afa5-0917807efb70. Effective 2026-11-09. NDA221291.",
         "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f48aee87-69a8-45a6-afa5-0917807efb70"
+      },
+      {
+        "label": "OCEANIC-STROKE full text (publisher's PDF, Amsterdam UMC repository)",
+        "citation": "Sharma M, et al. N Engl J Med. 2026;394(15):1467-1479. doi:10.1056/NEJMoa2513880. Publisher's PDF (version of record), Amsterdam UMC repository.",
+        "url": "https://pure.amsterdamumc.nl/ws/files/215206050/Asundexian-for-secondary-stroke-prevention.pdf"
       }
     ],
     "expectedResults": null,
@@ -6078,6 +6097,13 @@ window.ANTICOAG_TRIALS = [
         "text": "How aspirin compares with extended-duration anticoagulation is not answered by a placebo-controlled trial. EINSTEIN-CHOICE later compared rivaroxaban with aspirin.",
         "source": "WARFASA",
         "addressedBy": "EINSTEIN-CHOICE"
+      }
+    ],
+    "sources": [
+      {
+        "label": "WARFASA full text (publisher's PDF, University of Palermo IRIS repository)",
+        "citation": "Becattini C, et al. N Engl J Med. 2012;366(21):1959-1967. doi:10.1056/NEJMoa1114238. Publisher's PDF, University of Palermo IRIS repository.",
+        "url": "https://iris.unipa.it/bitstream/10447/75301/1/nejmoa1114238.pdf"
       }
     ]
   },
@@ -6596,6 +6622,13 @@ window.ANTICOAG_TRIALS = [
         "source": "APACHE-AF",
         "addressedBy": "PRESTIGE-AF"
       }
+    ],
+    "sources": [
+      {
+        "label": "APACHE-AF full text (publisher's PDF, Erasmus University repository)",
+        "citation": "Schreuder FHBM, et al. Lancet Neurol. 2021;20(11):907-916. doi:10.1016/S1474-4422(21)00298-2. Publisher's PDF (version of record), Erasmus University repository.",
+        "url": "https://pure.eur.nl/ws/files/44126699/pixaban_versus_no_anticoagulation_after_anticoagulation_associated_intracerebral_haemorrhage_in_patients_with.pdf"
+      }
     ]
   }
 ]
@@ -6653,5 +6686,10 @@ window.ANTICOAG_TRIAL_DETAIL_IDS = [
   "atlas-acs2",
   "protect-af",
   "annexa-i",
-  "galileo"
+  "galileo",
+  "navigate-esus",
+  "respect-esus",
+  "apache-af",
+  "warfasa",
+  "oceanic-stroke"
 ];

@@ -2,6 +2,17 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-29 — Existing-card corrections from deeper-detail batches 7–9
+
+- OCEANIC-STROKE: added `pmid` 41985132. The safety field now attributes the overall ISTH major bleeding rate (1.9% vs 1.7%) to the trial publication, so it is no longer read as one series with the U.S. label (DailyMed SUNHARBO) subgroup rates that follow.
+- RE-SPECT ESUS: population, intervention and designNotes no longer carry abstract-only caveats. They now give the full-text mean age (64.2 years), share of women (36.9%), and the dabigatran dose rule (110 mg twice daily for age 75 years or older or estimated creatinine clearance 30 to 50 ml per minute; 2,084 assigned to 150 mg and 611 to 110 mg).
+- Caravaggio: designNotes now states the open-label design with blinded central outcome adjudication, 1170 randomized and 1155 in the modified intention-to-treat analysis. Population now says 1,155 in the modified intention-to-treat analysis (1,170 randomized).
+- OPTIMAS: population now says 3,648 were randomized and that participants were enrolled at 96 of 100 activated United Kingdom hospitals, instead of "randomized at 100 United Kingdom hospitals".
+- ENVISAGE-TAVI AF: intervention now gives the full-paper edoxaban trial dosing (60 mg once daily, adjusted to 30 mg once daily for creatinine clearance 15 to 50 ml per minute, body weight 60 kg or less, or certain P-glycoprotein inhibitors, with the weight and P-glycoprotein criteria not used as indications in U.S. patients), described as trial dosing.
+- PEITHO: intervention now gives the full-paper tenecteplase trial dosing (single weight-based intravenous bolus, 30 mg to 50 mg depending on body weight) plus unfractionated heparin.
+- PRESTIGE-AF: cite gains volume and pages (Lancet. 2025;405:927-936). ANNEXA-I: cite gains volume, issue and pages (N Engl J Med. 2024;390(19):1745-1755), and the safety field drops the "~" before 10.3%, which the paper prints exactly.
+- No Deeper detail record changed. The same strings are in the Capacitor copies. Educational only. Wording stays DOAC. reviewedBy unchanged.
+
 ## 2026-12-29 — Deeper detail for five more trial cards (batch 9) + ASAP-TOO citation update
 
 - NAVIGATE ESUS, RE-SPECT ESUS, APACHE-AF, WARFASA and OCEANIC-STROKE now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, trial dosing, conduct, funding, limitations). Each number is tied to a section, table or figure source note from the version-of-record full-text PDF (university repository publisher PDFs: Szeged for NAVIGATE ESUS, Amsterdam UMC for RE-SPECT ESUS and OCEANIC-STROKE, Erasmus EUR for APACHE-AF, and Palermo IRIS for WARFASA). Supplements were not available, so no number comes from one. The details live in `js/data/trial-details.js`; the five ids are added to the detail list in `trials.js`, and each card gets the direct publisher PDF link in its `sources` list (appended after the existing DailyMed SUNHARBO label entry on OCEANIC-STROKE).

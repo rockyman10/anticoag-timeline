@@ -2,6 +2,12 @@
 
 Newest first. Record site changes here. The site does not render this file.
 
+## 2026-12-29 — Deeper detail for five more trial cards (batch 9) + ASAP-TOO citation update
+
+- NAVIGATE ESUS, RE-SPECT ESUS, APACHE-AF, WARFASA and OCEANIC-STROKE now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, trial dosing, conduct, funding, limitations). Each number is tied to a section, table or figure source note from the version-of-record full-text PDF (university repository publisher PDFs: Szeged for NAVIGATE ESUS, Amsterdam UMC for RE-SPECT ESUS and OCEANIC-STROKE, Erasmus EUR for APACHE-AF, and Palermo IRIS for WARFASA). Supplements were not available, so no number comes from one. The details live in `js/data/trial-details.js`; the five ids are added to the detail list in `trials.js`, and each card gets the direct publisher PDF link in its `sources` list (appended after the existing DailyMed SUNHARBO label entry on OCEANIC-STROKE).
+- Bibliographic update (no clinical rates or wording changed): `asap-too` `cite` updated from online-ahead-of-print (`Published online October 31, 2026`) to print pagination (`J Am Coll Cardiol. 2026;88(25):2676-2691. doi:10.1016/j.jacc.2026.10.007`, per PubMed PMID 43018511 and Crossref).
+- No other existing card wording changed. The same strings are in the Capacitor copies. Educational only. Wording stays DOAC (APACHE-AF's "non-vitamin K oral antagonist" wording is attributed as the paper's term). reviewedBy unchanged.
+
 ## 2026-12-23 — Deeper detail for seven more trial cards (batch 8)
 
 - FRAIL-AF, CASSINI, WOEST, ATLAS ACS 2–TIMI 51, PROTECT-AF, ANNEXA-I and GALILEO now have the collapsible Deeper detail section in the Trial snapshot (baseline, other outcomes, subgroups, trial dosing, TTR where reported, conduct, funding, limitations). Each number is tied to a section, table or figure source note from the version-of-record full-text PDF (university repository publisher PDFs for FRAIL-AF [Leiden], CASSINI [UCL Discovery], ANNEXA-I [UCLouvain DIAL], and GALILEO [Amsterdam UMC]; local library publisher PDFs for WOEST, ATLAS ACS 2–TIMI 51, and PROTECT-AF). Supplements were not available, so no number comes from one. The details live in `js/data/trial-details.js`; the seven ids are added to the detail list in `trials.js`, and the four repository-sourced cards get a sources list with the direct PDF link.

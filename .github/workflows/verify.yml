@@ -35,17 +35,19 @@ jobs:
         run: node scripts/verify-cacp-letters.js
 
       # Mismatch exit is 1, and a clean mismatch writes only to stdout.
-      # ci-accept-batch9-detail.js runs the guard itself. It accepts that
-      # exit only when stderr is empty, every mismatch is one of navigate-esus,
-      # respect-esus, apache-af, warfasa and oceanic-stroke (plus the single
-      # pinned asap-too.cite print-pagination update), and the new sources
-      # lists and detail records match the pinned sha256. A crash, any other
-      # status, stderr, another card, or a hash mismatch fails the job. Once
-      # origin/main already contains these detail records and asap-too.cite,
+      # ci-accept-existing-fixes-1.js runs the guard itself. It accepts that
+      # exit only when stderr is empty, the guard's lines are exactly the pinned
+      # lines for the 13 existing-card field fixes on 8 cards, each pinned field
+      # holds its exact old value on the base and its exact new value on the
+      # head, no other field or detail record differs, and the Capacitor copies
+      # are byte-identical. A crash, any other status, stderr, another card or
+      # field, or a value mismatch fails the job. It is stacked on Batch 9
+      # (PR #89, on Batch 8 PR #88): against origin/main it fails closed until
+      # #88 and #89 merge. Once origin/main already contains all 13 fixes,
       # acceptance is skipped and the guard's own status stands. Do not chain
       # the guard with `||`.
       - name: check-trial-digits
-        run: node scripts/ci-accept-batch9-detail.js check-trial-digits
+        run: node scripts/ci-accept-existing-fixes-1.js check-trial-digits
 
       - name: diff-card-render
-        run: node scripts/ci-accept-batch9-detail.js diff-card-render
+        run: node scripts/ci-accept-existing-fixes-1.js diff-card-render
